@@ -29,7 +29,7 @@ Her bir Arapça fiil; Türkçe ses benzerliği bulunan bir anahtar kelime, zihin
 
 | Seviye Seçimi | Kelime & Çağrışım | Hikaye & Görsel | Ayet Örneği |
 | :---: | :---: | :---: | :---: |
-| <img src="/1.png" width="200"> | <img src="2.png" width="200"> | <img src="HafizaArapca/3.png" width="200"> | <img src="HafizaArapca/4.png" width="200"> |
+| <img src="/1.png" width="200"> | <img src="2.png" width="200"> | <img src="3.png" width="200"> | <img src="4.png" width="200"> |
 
 ---
 
