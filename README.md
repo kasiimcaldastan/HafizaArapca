@@ -1,16 +1,61 @@
-# React + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# 📖 Hafıza Teknikleriyle Kur'an Arapçası Fiilleri
 
-Currently, two official plugins are available:
+**Kur'an-ı Kerim'de en sık geçen fiilleri ses benzerliği, görsel hikayeler ve ayet örnekleriyle kalıcı olarak öğrenin.**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+</div>
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🎯 Uygulama Hakkında
 
-## Expanding the Oxlint configuration
+Kur'an-ı Kerim'i okurken anlamak isteyenler için geliştirilen bu uygulama, ezber yapmayı zorlaştıran klasik kelime listeleri yerine **Hafıza Çağrışım Tekniğini (Mnemonic)** kullanır. 
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Her bir Arapça fiil; Türkçe ses benzerliği bulunan bir anahtar kelime, zihinde canlanan kısa bir hikaye, özel çizilmiş bir illüstrasyon ve Kur'an-ı Kerim'den gerçek bir ayet örneği ile 3 aşamalı kart yapısında sunulur.
+
+### ✨ Öne Çıkan Özellikler
+* **Kilit Yok, Özgür İlerleme:** Tüm seviyeler ve 30'ar kelimelik gruplar başlangıçtan itibaren açıktır. İstediğiniz gruptan başlayabilirsiniz.
+* **3 Aşamalı Öğrenme Döngüsü:**
+  1. **Tanıma ve Çağrışım:** Fiilin harekeli Arapça yazılışı, okunuşu, Türkçe anlamı ve ses benzerliği kurulan çağrışım kelimesi.
+  2. **Görsel ve Hikaye:** Kelimeyi ve anlamını birbirine bağlayan akılda kalıcı kısa hikaye ve özel vektörel çizimi.
+  3. **Kur'an'da Kullanımı:** Fiilin geçtiği ayetin Mushaf hattıyla Arapça metni, Türkçe meali ve sure/ayet bilgisi.
+* **Tamamen Çevrimdışı (Offline):** İnternet bağlantısına ihtiyaç duymadan her yerde çalışır.
+* **Ücretsiz ve Reklamsız:** Tamamen açık kaynak kodludur; reklam, abonelik veya veri takibi içermez.
+
+---
+
+## 📱 Ekran Görüntüleri
+
+| Seviye Seçimi | Kelime & Çağrışım | Hikaye & Görsel | Ayet Örneği |
+| :---: | :---: | :---: | :---: |
+| <img src="screenshots/1.png" width="200"> | <img src="screenshots/2.png" width="200"> | <img src="screenshots/3.png" width="200"> | <img src="screenshots/4.png" width="200"> |
+
+---
+
+## 📥 Android Kurulum Rehberi (APK)
+
+Uygulama henüz Google Play Store'da yer almadığı için doğrudan APK dosyası olarak kurulmaktadır:
+
+1.HafizaArapca.apk dosyaların içinde mevcut indirip kullanabilirsin. 
+2. İndirilen dosyaya tıkladığınızda telefonunuz güvenlik amacıyla *"Bilinmeyen kaynaklardan uygulama yüklemeye izin ver"* uyarısı gösterebilir. **Ayarlar > İzin Ver** seçeneğini onaylayarak kurulumu tamamlayın.
+
+*(Not: Uygulama tamamen açık kaynak kodludur; dileyen herkes kaynak kodlarını bu depo üzerinden inceleyebilir.)*
+*Apk'yı indirmeden kodu indirip kendim derleyip lokalimde kullanmak istiyorum dersen OKU.txt bir göz at, orada gerekli adımları göreceksin. 
+
+---
+
+## 🛠️ Geliştiriciler İçin (Kurulum ve Veri Yapısı)
+
+Projeyi kendi bilgisayarınızda çalıştırmak veya yeni kelime grupları eklemek isterseniz:
+
+```bash
+# Depoyu klonlayın
+git clone [https://github.com/](https://github.com/)kasiimcaldastan/HafizaArapca.git
+
+# Proje dizinine girin ve bağımlılıkları yükleyin
+cd HafizaArapca
+npm install
+
+# Geliştirme sunucusunu başlatın
+npm run dev
