@@ -1,0 +1,152 @@
+{
+ "453": {
+  "meaning": "Suç işledi",
+  "keyword": "Cezalandırma",
+  "story": "Kasap tartıyı şaşırdı; sahibi onu uyardı: bu bir **suç**tu, **cezalandırma**nın sınırı buydu."
+ },
+ "454": {
+  "meaning": "Açığa vurdu",
+  "keyword": "Cehr",
+  "story": "Müdür sonucu **cehr** etti: sınav sonuçları **açığa vuruldu**, herkes duydu."
+ },
+ "455": {
+  "meaning": "Cahillik etti",
+  "keyword": "Cehalet",
+  "story": "Bilmediği konuda uzun konuşan amca **cehalet** etti; **bilmemek** değil sormamak ayıp."
+ },
+ "456": {
+  "meaning": "İffetli kıldı / koruma altına aldı",
+  "keyword": "Hısn",
+  "story": "Baba güvence verdi: **hısn** dağ gibi; kızını iffetle **kuşattı**."
+ },
+ "458": {
+  "meaning": "Mühürledi",
+  "keyword": "Hatim",
+  "story": "Ramazan sonunda **hatim** yapıldı: Kur'an **mühürlendi**, nine gözyaşını tuttu."
+ },
+ "459": {
+  "meaning": "Yerine geçti",
+  "keyword": "Halife",
+  "story": "Eski kaptan ayrılınca yardımcısı **halife** gibi **yerini aldı**; rota değişmedi."
+ },
+ "460": {
+  "meaning": "Vekil tayin etti",
+  "keyword": "Vekalet",
+  "story": "Tatile çıkarken usta **vekalet**name verdi: yerine **bakan** biri seçildi."
+ },
+ "461": {
+  "meaning": "Hainlik etti",
+  "keyword": "Hain",
+  "story": "Ortak gizlice malları sattı: **hain**lik etti; güven bir anda yıkıldı."
+ },
+ "462": {
+  "meaning": "Ezberledi / ezberden okudu",
+  "keyword": "Ders",
+  "story": "Sabaha kadar **ders** çalıştı; ezberini **ezberden okudu**, sınıf alkışladı."
+ },
+ "463": {
+  "meaning": "Kovdu / itti",
+  "keyword": "Def",
+  "story": "Baba **def** ol diye haykırdı: kedi bahçeden **itti, kovuldu**."
+ },
+ "464": {
+  "meaning": "Kesildi (kurban)",
+  "keyword": "Kurban",
+  "story": "Bayram sabahı **kurban kesildi**; eti komşulara bölüştü."
+ },
+ "465": {
+  "meaning": "Taşladı",
+  "keyword": "Recm",
+  "story": "Hacı **recm** taşlarını attı: şeytana **taş atma** sünneti yerine geldi."
+ },
+ "466": {
+  "meaning": "Emzirdi",
+  "keyword": "Emzirme",
+  "story": "Anne bebeğini **emzirme**ye koyuldu; doyan bebek huzur içinde uyudu."
+ },
+ "467": {
+  "meaning": "Secdeye kapandı",
+  "keyword": "Rükû",
+  "story": "Namazda **rükû**dan sonra secdeye **kapandı**; alın yerde, kalp semada."
+ },
+ "468": {
+  "meaning": "Bastırıp eziyordu",
+  "keyword": "Erhaç",
+  "story": "Dalgalar gemiyi **erhaç** ediyordu: **baskın** hücum **üstüne çullanıyordu**."
+ },
+ "469": {
+  "meaning": "Evlendirildi",
+  "keyword": "Zifaf",
+  "story": "**Zifaf** gecesi gelin **evlendirildi**; köyde davul sesi yankılandı."
+ },
+ "470": {
+  "meaning": "Yarışa tutuştu",
+  "keyword": "Saba",
+  "story": "İki tay **saba** yeliyle **yarışa tutuştu**; rüzgâr bile geride kaldı."
+ },
+ "472": {
+  "meaning": "Önceden geldi / öncekiler oldu",
+  "keyword": "Selef",
+  "story": "Babasının yolu **selef** yolu diye anılır: **önce** gelmişlerin izinde yürüdü."
+ },
+ "473": {
+  "meaning": "Kötülük etti",
+  "keyword": "Asâ",
+  "story": "Elindeki **asâ** ile değil kötü sözle **kötülük etti**; söz asadan ağır basar."
+ },
+ "474": {
+  "meaning": "Sevk edildi / yola çıkarıldı",
+  "keyword": "Sürme",
+  "story": "Kervan sabaha karşı **sürme**lendi: **sevk** edildi, kumda iz bıraktı."
+ },
+ "475": {
+  "meaning": "Yardı / açıkladı",
+  "keyword": "Şerh",
+  "story": "Hocanın **şerh**i kapıyı **yardı**: kapanmış anlam bir anda açıldı."
+ },
+ "476": {
+  "meaning": "Aracılık etti",
+  "keyword": "Şefaat",
+  "story": "Nine torunu için **şefaat** etti: **aracılık** yaptı, kapı affa açıldı."
+ },
+ "477": {
+  "meaning": "Yarıldı",
+  "keyword": "İnşikak",
+  "story": "Gökyüzü **inşikak** etti: bulutlar **yarıldı**, ışık aktı."
+ },
+ "478": {
+  "meaning": "Yedi / tattı",
+  "keyword": "Taam",
+  "story": "Sofradaki **taam**dan herkes tattı: **yemek** bereketliydi."
+ },
+ "479": {
+  "meaning": "Örtüldü / kaplandı",
+  "keyword": "Tüms",
+  "story": "Vadi sisle **tüms**andı: her şey **örtüldü**, silüetler kayboldu."
+ },
+ "480": {
+  "meaning": "Arındı / temizlendi",
+  "keyword": "Taharet",
+  "story": "Abdest alıp **taharet**lendi: **arındı**, ibadete hazırlandı."
+ },
+ "481": {
+  "meaning": "Aştı / haddini aştı",
+  "keyword": "Atılgan",
+  "story": "**Atılgan** atlı sınırı **aştı**; haddini aşan yolu şaşırdı."
+ },
+ "482": {
+  "meaning": "Zaafı ortaya çıktı",
+  "keyword": "Zaaf",
+  "story": "Yorgunluk **zaaf**ını ele verdi: adım adım **zaafı** belli oldu."
+ },
+ "483": {
+  "meaning": "Acele etti",
+  "keyword": "Acele",
+  "story": "**Acele** eden yolcu cüzdanını geride bıraktı: sabırsızlık zarar etti."
+ },
+ "485": {
+  "meaning": "Özür diledi",
+  "keyword": "İtiraf",
+  "story": "Hatayı **itiraf** edip **özür diledi**; kapı affa açıldı."
+ }
+}

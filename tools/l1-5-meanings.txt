@@ -1,0 +1,150 @@
+1	قَالَ	Kaale	Dedi
+2	كَانَ	Kaane	Oldu
+3	آمَنَ	Âmene	İnandı
+4	عَلِمَ	Alime	Bildi
+5	جَعَلَ	Ceale	Yaptı
+6	كَفَرَ	Kefere	İnkâr etti
+7	جَاءَ	Câe	Geldi
+8	عَمِلَ	Amile	Amel etti
+9	آتَىٰ	Âtâ	Verdi
+10	رَأَىٰ	Reâ	Gördü
+11	أَتَىٰ	Ete	Geldi
+12	شَاءَ	Şâe	Diledi
+13	خَلَقَ	Halaka	Yarattı
+14	أَنْزَلَ	Enzele	İndirdi
+15	كَذَّبَ	Kezzabe	Yalanladı
+16	دَعَا	Deâ	Dua etti / çağırdı
+17	ٱتَّقَىٰ	İttaka	Korundu / sakındı
+18	هَدَىٰ	Hedâ	Yol gösterdi
+19	أَرَادَ	Erâde	İstedi
+20	ٱتَّبَعَ	İttebea	İzledi
+21	أَرْسَلَ	Ersele	Gönderdi
+22	أَخَذَ	Ehaze	Aldı
+23	ٱتَّخَذَ	İttehaze	Edindi
+24	عَبَدَ	Abede	Kulluk etti
+25	ظَلَمَ	Zaleme	Zulmetti
+26	سَأَلَ	Seele	Sordu
+27	وَجَدَ	Vejede	Buldu
+28	أَخْرَجَ	Ehrece	Çıkardı
+29	أَكَلَ	Ekele	Yedi
+30	لَيْسَ	Leyse	Değildir
+34	فَعَلَ	Feale	Yaptı / etti
+35	نَظَرَ	Nazara	Baktı
+36	ذَكَرَ	Zekere	Andı / anmaya getirdi
+37	خَافَ	Hâfe	Korktu
+38	قَتَلَ	Katele	Öldürdü
+39	رَجَعَ	Recea	Döndü
+40	سَمِعَ	Semie	Duydu
+41	تَوَلَّىٰ	Tevellea	Yüz çevirdi
+42	أَمَرَ	Emere	Emretti
+43	دَخَلَ	Dehale	Girdi
+44	جَزَىٰ	Ceza	Karşılığını verdi
+45	أَطَاعَ	E tâa	İtaat etti
+46	أَوْحَىٰ	Evha	Vahyetti
+47	أَشْرَكَ	Eşreke	Ortak koştu
+48	أَلْقَىٰ	Elka	Attı
+49	وَعَدَ	Veade	Vaat etti
+50	أَنْفَقَ	Enfeka	Harcadı
+51	غَفَرَ	Gafere	Bağışladı
+52	أَحَبَّ	Ehebbe	Sevdi
+53	أَصَابَ	Esâbe	Isabet etti / etti
+54	أَضَلَّ	Edalle	Saptırdı
+55	تَابَ	Tâbe	Tövbe etti
+56	كَسَبَ	Kesabe	Kazandı
+57	نَزَّلَ	Nezzele	Aşama aşama indirdi
+58	تَلَا	Tela	Okudu / tilavet etti
+59	رَزَقَ	Rezeka	Rızık verdi
+60	قَضَىٰ	Kazâ	Hüküm verdi / yerine getirdi
+61	نَصَرَ	Nesere	Yardımcı oldu
+62	صَبَرَ	Sabere	Sabretti
+63	جَرَىٰ	Cera	Aktı / sürdü
+101	مَسَّ	Messe	Dokundu
+102	ضَرَبَ	Darabe	Vurdu / örnek verdi
+103	قَٰتَلَ	Kâtele	Savaştı
+104	أَقَامَ	Ekâme	Dikildi / ayaklandı
+105	خَرَجَ	Harece	Çıktı
+106	ضَلَّ	Dalle	Şaşırdı / yoldan çıktı
+107	بَعَثَ	Bease	Diriltti / kaldırdı
+108	أَحْيَا	Ehyâ	Can verdi / diriltti
+109	تَذَكَّرَ	Tezekkere	Hatırladı / andı
+110	أَهْلَكَ	Ehleke	Yok etti
+111	اِ��ْتَرَىٰ	İfterâ	Uydurdu
+112	زَادَ	Zâde	Artırdı
+113	كَتَبَ	Ketebe	Yazdı
+114	ظَنَّ	Zanne	Sandı / zannetti
+115	شَكَرَ	Şekere	Şükretti
+116	نَبَّأَ	Nebbe'e	Haberi verdi
+117	حَكَمَ	Hekeme	Hükmetti
+118	نَادَىٰ	Nâdâ	Seslendi / çağırdı
+119	أَنْذَرَ	Enzere	Korkuttu / uyardı
+120	سَبَّحَ	Sebbehe	Tespih etti
+121	اِسْتَطَاعَ	İstetâa	Gücü yetti
+122	حَمَلَ	Hemele	Taşıdı
+123	عَلَّمَ	Allemme	Öğretti
+124	بَلَغَ	Belega	Ulaştı / yetişti
+125	تَرَكَ	Tereke	Bıraktı
+126	خَشِيَ	Haşiye	Saygı duydu / çekindi
+127	مَلَكَتْ	Meleket	Sahip oldu / hükmetti
+128	أُدْخِلَ	Udhile	İçeri alındı
+129	اِسْتَغْفَرَ	İstiğfere	Af diledi
+130	اِسْتَكْبَرَ	İstekbere	Kibirlendi
+131	اِهْتَدَىٰ	İhtedâ	Doğru yolu buldu
+132	تَوَكَّلَ	Tevekkele	Güvendi / bağlandı
+133	حَرَّمَ	Harreme	Haram kıldı
+134	مَاتَ	Mâte	Öldü
+135	بُشِّرَ	Buşşire	Müjde aldı
+136	رَضِيَ	Radıye	Razı oldu
+137	حَزِنَ	Hezine	Üzüldü
+138	حَشَرَ	Heşere	Toplandı
+139	نَجَّىٰ	Neccâ	Kurtardı
+140	رَدَّ	Redde	İtiraz etti / çevirdi
+141	اِخْتَلَفَ	Ihtelefe	Ayrıldı / ihtilaf oldu
+142	ذَهَبَ	Zehebe	Gitti / yok oldu
+143	سَجَدَ	Secede	Secde etti
+144	نَسِيَ	Nesiye	Unuttu
+145	اِبْتَغَىٰ	İbtegâ	Aradı / istedi
+146	أَعْرَضَ	E'râzı	Yüz çevirdi
+147	كَفَىٰ	Kefâ	Yetti / kâfi geldi
+148	نَهَىٰ	Nehâ	Yasakladı
+149	نَفَعَ	Nefe'a	Cevap verdi
+150	لَبِثَ	Lebise	Bekledi / kaldı
+151	أَبْصَرَ	Ebsara	Düzeltti / iyileştirdi
+152	اِسْتَجَابَ	İsticebe	Cevap verdi
+153	أَصْبَحَ	Esbeha	Yükseltti
+154	أَصْلَحَ	Eslahe	Hizmete sundu / boyun eğdirdi
+155	أَذَاقَ	Ezâka	Tattırdı
+156	رَفَعَ	Refea	Yükseltti
+157	سَخَّرَ	Sehhare	Armağan etti
+158	أَسْلَمَ	Eslame	Teslim oldu / boyun eğdi
+159	مَكَرَ	Mekere	Tuzak kurdu
+160	وَهَبَ	Vehebe	Bağışladı / hediye etti
+161	أَحْسَنَ	Ehsene	Güzel yaptı / iyilik etti
+162	اِشْتَرَىٰ	İşterâ	Satın aldı
+163	كَتَمَ	Keteme	Gizledi / sakladı
+164	مَشَىٰ	Meşâ	Yürüdü
+165	أَمَاتَ	Emâte	Güvende hissetti
+166	اُسْتُهْزِئَ	Üstehzie	Sınandı
+167	وَضَعَ	Vazaa	Hak oldu / gerçekleşti
+168	أَمِنَ	Emine	Helal kıldı
+169	بَلَوْا۟	Belev	Sınandı
+170	حَقَّ	Hakka	Gerçekleşti / hak oldu
+171	أَحَلَّ	Ehalle	Helal kıldı / açtı
+172	سَبَقَ	Sebeka	Önden gitti / geçti
+173	سَعَىٰ	Seâ	Çalıştı / çaba harcadı
+174	أَعَدَّ	E'adde	Yemin etti
+175	عَرَفَ	Arafe	Tanıdı / bildi
+176	تَعَالَىٰ	Teâlâ	Yüceldi / aşıp geçti
+177	أَقْسَمَ	Ekseme	Yemin etti
+178	قَصَّ	Kassâ	Anlattı / anlattı durdu
+179	كَلَّمَ	Kellemme	Acele etti
+180	أَنْشَأَ	Enşee	Yarattı / var etti
+181	يَضُرَّ	Yedurru	Zarar verdi
+182	اِسْتَعْجَلَ	İsti'cele	Acele etti
+183	يَفْقَهُ	Yefkehu	Anladı / kavradı
+184	نَفَخَ	Nefehe	Üfledi
+185	تَبَيَّنَ	Tebeyyene	Aydınlandı / anlaşıldı
+186	أُخْفِيَ	Ühfiye	Gizlendi / örtüldü
+187	ذُكِّرَ	Zükkire	Hatırlatıldı
+188	أَسَرَّ	Eserre	Gizlice katıldı
+189	عَادَ	Âde	Geri döndü
+190	أُعِيدَ	Üiide	İade edildi / döndürüldü

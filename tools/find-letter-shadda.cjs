@@ -1,0 +1,7 @@
+const { verses } = require('./verse-finder.cjs')
+const h = verses.filter(x => /خ[ّ]ر/.test(x.text))
+console.log('xrr by letter:', h.slice(0, 4).map(x => x.surah + ':' + x.ayah + ' ' + x.text.slice(0, 55)).join('\n'))
+const d2 = verses.filter(x => /د[ّ]ل/.test(x.text))
+console.log('dll by letter:', d2.slice(0, 4).map(x => x.surah + ':' + x.ayah + ' ' + x.text.slice(0, 55)).join('\n'))
+const m2 = verses.filter(x => /م[ّ]ر/.test(x.text))
+console.log('mrr by letter:', m2.slice(0, 4).map(x => x.surah + ':' + x.ayah + ' ' + x.text.slice(0, 55)).join('\n'))

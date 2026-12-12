@@ -1,0 +1,2342 @@
+[
+ {
+  "rank": 61,
+  "arabic": "مَسَّ",
+  "tr": "Messe",
+  "root": "mss"
+ },
+ {
+  "rank": 62,
+  "arabic": "ضَرَبَ",
+  "tr": "Darabe",
+  "root": "Drb"
+ },
+ {
+  "rank": 63,
+  "arabic": "قَٰتَلَ",
+  "tr": "Kâtele",
+  "root": "qtl"
+ },
+ {
+  "rank": 64,
+  "arabic": "أَقَامَ",
+  "tr": "Ekâme",
+  "root": "qwm"
+ },
+ {
+  "rank": 65,
+  "arabic": "خَرَجَ",
+  "tr": "Harece",
+  "root": "xrj"
+ },
+ {
+  "rank": 66,
+  "arabic": "ضَلَّ",
+  "tr": "Dalle",
+  "root": "Dll"
+ },
+ {
+  "rank": 67,
+  "arabic": "بَعَثَ",
+  "tr": "Bease",
+  "root": "bEs"
+ },
+ {
+  "rank": 68,
+  "arabic": "أَحْيَا",
+  "tr": "Ehyâ",
+  "root": "Hyy"
+ },
+ {
+  "rank": 69,
+  "arabic": "تَذَكَّرَ",
+  "tr": "Tezekkere",
+  "root": "*kr"
+ },
+ {
+  "rank": 70,
+  "arabic": "أَهْلَكَ",
+  "tr": "Ehleke",
+  "root": "hlk"
+ },
+ {
+  "rank": 71,
+  "arabic": "اِ��ْتَرَىٰ",
+  "tr": "İfterâ",
+  "root": "fry"
+ },
+ {
+  "rank": 72,
+  "arabic": "زَادَ",
+  "tr": "Zâde",
+  "root": "zAd"
+ },
+ {
+  "rank": 73,
+  "arabic": "كَتَبَ",
+  "tr": "Ketebe",
+  "root": "ktb"
+ },
+ {
+  "rank": 74,
+  "arabic": "ظَنَّ",
+  "tr": "Zanne",
+  "root": "Znn"
+ },
+ {
+  "rank": 75,
+  "arabic": "شَكَرَ",
+  "tr": "Şekere",
+  "root": "$kr"
+ },
+ {
+  "rank": 76,
+  "arabic": "نَبَّأَ",
+  "tr": "Nebbe'e",
+  "root": "nbA"
+ },
+ {
+  "rank": 77,
+  "arabic": "حَكَمَ",
+  "tr": "Hekeme",
+  "root": "Hkm"
+ },
+ {
+  "rank": 78,
+  "arabic": "نَادَىٰ",
+  "tr": "Nâdâ",
+  "root": "nAd"
+ },
+ {
+  "rank": 79,
+  "arabic": "أَنْذَرَ",
+  "tr": "Enzere",
+  "root": "an*r"
+ },
+ {
+  "rank": 80,
+  "arabic": "سَبَّحَ",
+  "tr": "Sebbehe",
+  "root": "sbbH"
+ },
+ {
+  "rank": 81,
+  "arabic": "اِسْتَطَاعَ",
+  "tr": "İstetâa",
+  "root": "AsTAE"
+ },
+ {
+  "rank": 82,
+  "arabic": "حَمَلَ",
+  "tr": "Hemele",
+  "root": "Hml"
+ },
+ {
+  "rank": 83,
+  "arabic": "عَلَّمَ",
+  "tr": "Allemme",
+  "root": "Ellm"
+ },
+ {
+  "rank": 84,
+  "arabic": "بَلَغَ",
+  "tr": "Belega",
+  "root": "blE"
+ },
+ {
+  "rank": 85,
+  "arabic": "تَرَكَ",
+  "tr": "Tereke",
+  "root": "trk"
+ },
+ {
+  "rank": 86,
+  "arabic": "خَشِيَ",
+  "tr": "Haşiye",
+  "root": "xEy"
+ },
+ {
+  "rank": 87,
+  "arabic": "مَلَكَتْ",
+  "tr": "Meleket",
+  "root": "mlk"
+ },
+ {
+  "rank": 88,
+  "arabic": "أُدْخِلَ",
+  "tr": "Udhile",
+  "root": "dxl"
+ },
+ {
+  "rank": 89,
+  "arabic": "اِسْتَغْفَرَ",
+  "tr": "İstiğfere",
+  "root": "AstEfr"
+ },
+ {
+  "rank": 90,
+  "arabic": "اِسْتَكْبَرَ",
+  "tr": "İstekbere",
+  "root": "Astkbr"
+ },
+ {
+  "rank": 91,
+  "arabic": "اِهْتَدَىٰ",
+  "tr": "İhtedâ",
+  "root": "Ahtd"
+ },
+ {
+  "rank": 92,
+  "arabic": "تَوَكَّلَ",
+  "tr": "Tevekkele",
+  "root": "twkkl"
+ },
+ {
+  "rank": 93,
+  "arabic": "حَرَّمَ",
+  "tr": "Harreme",
+  "root": "Hrrm"
+ },
+ {
+  "rank": 94,
+  "arabic": "مَاتَ",
+  "tr": "Mâte",
+  "root": "mwt"
+ },
+ {
+  "rank": 95,
+  "arabic": "بُشِّرَ",
+  "tr": "Buşşire",
+  "root": "b$$r"
+ },
+ {
+  "rank": 96,
+  "arabic": "رَضِيَ",
+  "tr": "Radıye",
+  "root": "rDy"
+ },
+ {
+  "rank": 97,
+  "arabic": "حَزِنَ",
+  "tr": "Hezine",
+  "root": "Hzn"
+ },
+ {
+  "rank": 98,
+  "arabic": "حَشَرَ",
+  "tr": "Heşere",
+  "root": "H$r"
+ },
+ {
+  "rank": 99,
+  "arabic": "نَجَّىٰ",
+  "tr": "Neccâ",
+  "root": "njY"
+ },
+ {
+  "rank": 100,
+  "arabic": "رَدَّ",
+  "tr": "Redde",
+  "root": "rdd"
+ },
+ {
+  "rank": 101,
+  "arabic": "اِخْتَلَفَ",
+  "tr": "Ihtelefe",
+  "root": "Axulf"
+ },
+ {
+  "rank": 102,
+  "arabic": "ذَهَبَ",
+  "tr": "Zehebe",
+  "root": "*hb"
+ },
+ {
+  "rank": 103,
+  "arabic": "سَجَدَ",
+  "tr": "Secede",
+  "root": "sjd"
+ },
+ {
+  "rank": 104,
+  "arabic": "نَسِيَ",
+  "tr": "Nesiye",
+  "root": "nsy"
+ },
+ {
+  "rank": 105,
+  "arabic": "اِبْتَغَىٰ",
+  "tr": "İbtegâ",
+  "root": "Abtg"
+ },
+ {
+  "rank": 107,
+  "arabic": "أَعْرَضَ",
+  "tr": "E'râzı",
+  "root": "aErD"
+ },
+ {
+  "rank": 108,
+  "arabic": "كَفَىٰ",
+  "tr": "Kefâ",
+  "root": "kfy"
+ },
+ {
+  "rank": 109,
+  "arabic": "نَهَىٰ",
+  "tr": "Nehâ",
+  "root": "nhy"
+ },
+ {
+  "rank": 110,
+  "arabic": "نَفَعَ",
+  "tr": "Nefe'a",
+  "root": "nfE"
+ },
+ {
+  "rank": 111,
+  "arabic": "لَبِثَ",
+  "tr": "Lebise",
+  "root": "lbv"
+ },
+ {
+  "rank": 112,
+  "arabic": "أَبْصَرَ",
+  "tr": "Ebsara",
+  "root": "abS"
+ },
+ {
+  "rank": 113,
+  "arabic": "اِسْتَجَابَ",
+  "tr": "İsticebe",
+  "root": "Astjb"
+ },
+ {
+  "rank": 114,
+  "arabic": "أَصْبَحَ",
+  "tr": "Esbeha",
+  "root": "aSbH"
+ },
+ {
+  "rank": 115,
+  "arabic": "أَصْلَحَ",
+  "tr": "Eslahe",
+  "root": "aSlH"
+ },
+ {
+  "rank": 116,
+  "arabic": "أَذَاقَ",
+  "tr": "Ezâka",
+  "root": "a*_Aq"
+ },
+ {
+  "rank": 117,
+  "arabic": "رَفَعَ",
+  "tr": "Refea",
+  "root": "rfE"
+ },
+ {
+  "rank": 118,
+  "arabic": "سَخَّرَ",
+  "tr": "Sehhare",
+  "root": "sxxr"
+ },
+ {
+  "rank": 119,
+  "arabic": "أَسْلَمَ",
+  "tr": "Eslame",
+  "root": "aslm"
+ },
+ {
+  "rank": 120,
+  "arabic": "مَكَرَ",
+  "tr": "Mekere",
+  "root": "mkr"
+ },
+ {
+  "rank": 121,
+  "arabic": "وَهَبَ",
+  "tr": "Vehebe",
+  "root": "whb"
+ },
+ {
+  "rank": 122,
+  "arabic": "أَحْسَنَ",
+  "tr": "Ehsene",
+  "root": "aHsn"
+ },
+ {
+  "rank": 123,
+  "arabic": "اِشْتَرَىٰ",
+  "tr": "İşterâ",
+  "root": "A$ry"
+ },
+ {
+  "rank": 124,
+  "arabic": "كَتَمَ",
+  "tr": "Keteme",
+  "root": "ktm"
+ },
+ {
+  "rank": 125,
+  "arabic": "مَشَىٰ",
+  "tr": "Meşâ",
+  "root": "m$Y"
+ },
+ {
+  "rank": 126,
+  "arabic": "أَمَاتَ",
+  "tr": "Emâte",
+  "root": "amAt"
+ },
+ {
+  "rank": 127,
+  "arabic": "اُسْتُهْزِئَ",
+  "tr": "Üstehzie",
+  "root": "AsthzA"
+ },
+ {
+  "rank": 128,
+  "arabic": "وَضَعَ",
+  "tr": "Vazaa",
+  "root": "wDA"
+ },
+ {
+  "rank": 129,
+  "arabic": "أَمِنَ",
+  "tr": "Emine",
+  "root": "Amin"
+ },
+ {
+  "rank": 130,
+  "arabic": "بَلَوْا۟",
+  "tr": "Belev",
+  "root": "blw"
+ },
+ {
+  "rank": 131,
+  "arabic": "حَقَّ",
+  "tr": "Hakka",
+  "root": "Hqq"
+ },
+ {
+  "rank": 132,
+  "arabic": "أَحَلَّ",
+  "tr": "Ehalle",
+  "root": "aHll"
+ },
+ {
+  "rank": 133,
+  "arabic": "سَبَقَ",
+  "tr": "Sebeka",
+  "root": "sbq"
+ },
+ {
+  "rank": 134,
+  "arabic": "سَعَىٰ",
+  "tr": "Seâ",
+  "root": "sEY"
+ },
+ {
+  "rank": 135,
+  "arabic": "أَعَدَّ",
+  "tr": "E'adde",
+  "root": "aEdd"
+ },
+ {
+  "rank": 136,
+  "arabic": "عَرَفَ",
+  "tr": "Arafe",
+  "root": "Erf"
+ },
+ {
+  "rank": 137,
+  "arabic": "تَعَالَىٰ",
+  "tr": "Teâlâ",
+  "root": "tEAlY"
+ },
+ {
+  "rank": 138,
+  "arabic": "أَقْسَمَ",
+  "tr": "Ekseme",
+  "root": "aqsm"
+ },
+ {
+  "rank": 139,
+  "arabic": "قَصَّ",
+  "tr": "Kassâ",
+  "root": "qSS"
+ },
+ {
+  "rank": 140,
+  "arabic": "كَلَّمَ",
+  "tr": "Kellemme",
+  "root": "kllm"
+ },
+ {
+  "rank": 141,
+  "arabic": "أَنْشَأَ",
+  "tr": "Enşee",
+  "root": "an$A"
+ },
+ {
+  "rank": 142,
+  "arabic": "يَضُرَّ",
+  "tr": "Yedurru",
+  "root": "Drr"
+ },
+ {
+  "rank": 143,
+  "arabic": "اِسْتَعْجَلَ",
+  "tr": "İsti'cele",
+  "root": "AstEjl"
+ },
+ {
+  "rank": 144,
+  "arabic": "يَفْقَهُ",
+  "tr": "Yefkehu",
+  "root": "fqh"
+ },
+ {
+  "rank": 145,
+  "arabic": "نَفَخَ",
+  "tr": "Nefehe",
+  "root": "nfx"
+ },
+ {
+  "rank": 146,
+  "arabic": "تَبَيَّنَ",
+  "tr": "Tebeyyene",
+  "root": "tbyyn"
+ },
+ {
+  "rank": 147,
+  "arabic": "أُخْفِيَ",
+  "tr": "Ühfiye",
+  "root": "uxfy"
+ },
+ {
+  "rank": 148,
+  "arabic": "ذُكِّرَ",
+  "tr": "Zükkire",
+  "root": "*kkr"
+ },
+ {
+  "rank": 149,
+  "arabic": "أَسَرَّ",
+  "tr": "Eserre",
+  "root": "asrr"
+ },
+ {
+  "rank": 150,
+  "arabic": "عَادَ",
+  "tr": "Âde",
+  "root": "EAd"
+ },
+ {
+  "rank": 151,
+  "arabic": "أُعِيدَ",
+  "tr": "Üiide",
+  "root": "aEAd"
+ },
+ {
+  "rank": 152,
+  "arabic": "مَتَّعَ",
+  "tr": "Mettea",
+  "root": "mttE"
+ },
+ {
+  "rank": 153,
+  "arabic": "أَمْسَكَ",
+  "tr": "Emseke",
+  "root": "amsk"
+ },
+ {
+  "rank": 154,
+  "arabic": "نِعْمَ",
+  "tr": "Ni'me",
+  "root": "niEm"
+ },
+ {
+  "rank": 155,
+  "arabic": "وَفَّىٰ",
+  "tr": "Veffâ",
+  "root": "wffY"
+ },
+ {
+  "rank": 156,
+  "arabic": "أَوْفَىٰ",
+  "tr": "Evfâ",
+  "root": "awfY"
+ },
+ {
+  "rank": 157,
+  "arabic": "أَحَاطَ",
+  "tr": "Ehâta",
+  "root": "aHAT"
+ },
+ {
+  "rank": 158,
+  "arabic": "أَدْرَىٰ",
+  "tr": "Edrâ",
+  "root": "adrY"
+ },
+ {
+  "rank": 159,
+  "arabic": "أُغْرِقَ",
+  "tr": "Üğrıka",
+  "root": "ugrEq"
+ },
+ {
+  "rank": 160,
+  "arabic": "فَصَّلَ",
+  "tr": "Fassale",
+  "root": "fSSl"
+ },
+ {
+  "rank": 161,
+  "arabic": "فَضَّلَ",
+  "tr": "Faddale",
+  "root": "fDDl"
+ },
+ {
+  "rank": 162,
+  "arabic": "يَتَفَكَّرُ",
+  "tr": "Yetefekkeru",
+  "root": "ytkfr"
+ },
+ {
+  "rank": 163,
+  "arabic": "اِنْقَلَبَ",
+  "tr": "İnkalebe",
+  "root": "Anqbl"
+ },
+ {
+  "rank": 164,
+  "arabic": "كَرِهَ",
+  "tr": "Kerihe",
+  "root": "krh"
+ },
+ {
+  "rank": 165,
+  "arabic": "أَنْعَمَ",
+  "tr": "En'ame",
+  "root": "anEm"
+ },
+ {
+  "rank": 166,
+  "arabic": "وَدَّ",
+  "tr": "Vedde",
+  "root": "wdd"
+ },
+ {
+  "rank": 167,
+  "arabic": "أُفِكَ",
+  "tr": "Üfikе",
+  "root": "Afk"
+ },
+ {
+  "rank": 168,
+  "arabic": "بَسَطَ",
+  "tr": "Besata",
+  "root": "bsT"
+ },
+ {
+  "rank": 169,
+  "arabic": "أَتْمَمَ",
+  "tr": "Etmeme",
+  "root": "atmm"
+ },
+ {
+  "rank": 170,
+  "arabic": "خَسِرَ",
+  "tr": "Hasire",
+  "root": "xsr"
+ },
+ {
+  "rank": 171,
+  "arabic": "اِسْتَمَعَ",
+  "tr": "İstimea",
+  "root": "AstmE"
+ },
+ {
+  "rank": 172,
+  "arabic": "سَارَ",
+  "tr": "Sâre",
+  "root": "sAr"
+ },
+ {
+  "rank": 173,
+  "arabic": "فَتَحَ",
+  "tr": "Fetehe",
+  "root": "ftH"
+ },
+ {
+  "rank": 174,
+  "arabic": "فَرِحَ",
+  "tr": "Ferihе",
+  "root": "frH"
+ },
+ {
+  "rank": 175,
+  "arabic": "قَدَّرَ",
+  "tr": "Kaddere",
+  "root": "qddr"
+ },
+ {
+  "rank": 176,
+  "arabic": "قَرَأَ",
+  "tr": "Karae",
+  "root": "qrA"
+ },
+ {
+  "rank": 177,
+  "arabic": "مَنَّ",
+  "tr": "Menne",
+  "root": "mnn"
+ },
+ {
+  "rank": 178,
+  "arabic": "أَنْبَتَ",
+  "tr": "Enbete",
+  "root": "anbt"
+ },
+ {
+  "rank": 179,
+  "arabic": "اِنْتَهَىٰ",
+  "tr": "İntehâ",
+  "root": "AnthY"
+ },
+ {
+  "rank": 180,
+  "arabic": "هَاجَرَ",
+  "tr": "Hâcere",
+  "root": "hAj"
+ },
+ {
+  "rank": 181,
+  "arabic": "وَقَىٰ",
+  "tr": "Vekâ",
+  "root": "wqY"
+ },
+ {
+  "rank": 182,
+  "arabic": "أَخَّرَ",
+  "tr": "Ehhare",
+  "root": "AxAr"
+ },
+ {
+  "rank": 183,
+  "arabic": "أُوذِيَ",
+  "tr": "Ûziye",
+  "root": "A*w"
+ },
+ {
+  "rank": 184,
+  "arabic": "يُبْدِي",
+  "tr": "Yübdî",
+  "root": "ybd"
+ },
+ {
+  "rank": 185,
+  "arabic": "أَتْبَعَ",
+  "tr": "Etbea",
+  "root": "atbE"
+ },
+ {
+  "rank": 186,
+  "arabic": "سَكَنَ",
+  "tr": "Sekene",
+  "root": "skn"
+ },
+ {
+  "rank": 187,
+  "arabic": "شَرِبَ",
+  "tr": "Şeribe",
+  "root": "$rb"
+ },
+ {
+  "rank": 188,
+  "arabic": "صَدَقَ",
+  "tr": "Sadaka",
+  "root": "Sdq"
+ },
+ {
+  "rank": 189,
+  "arabic": "صَنَعَ",
+  "tr": "Sanaa",
+  "root": "SnE"
+ },
+ {
+  "rank": 190,
+  "arabic": "اِعْتَدَىٰ",
+  "tr": "İ'tedâ",
+  "root": "AEtd"
+ },
+ {
+  "rank": 191,
+  "arabic": "أَغْرَىٰ",
+  "tr": "Eğrâ",
+  "root": "agrY"
+ },
+ {
+  "rank": 192,
+  "arabic": "غَلَبَ",
+  "tr": "Ğelebe",
+  "root": "Elb"
+ },
+ {
+  "rank": 193,
+  "arabic": "أَغْنَىٰ",
+  "tr": "Eğnâ",
+  "root": "aEnY"
+ },
+ {
+  "rank": 194,
+  "arabic": "أَفْسَدَ",
+  "tr": "Efsede",
+  "root": "afsd"
+ },
+ {
+  "rank": 195,
+  "arabic": "وَعَظَ",
+  "tr": "Ve'aze",
+  "root": "wEZ"
+ },
+ {
+  "rank": 197,
+  "arabic": "أَخْلَفَ",
+  "tr": "Ehlefe",
+  "root": "axlf"
+ },
+ {
+  "rank": 198,
+  "arabic": "صَرَفَ",
+  "tr": "Sarafе",
+  "root": "Srf"
+ },
+ {
+  "rank": 199,
+  "arabic": "أَعْتَدَتْ",
+  "tr": "E'tеdеt",
+  "root": "aEtd"
+ },
+ {
+  "rank": 200,
+  "arabic": "عَدَلَ",
+  "tr": "Adelе",
+  "root": "Edl"
+ },
+ {
+  "rank": 201,
+  "arabic": "كَشَفَ",
+  "tr": "Keşefе",
+  "root": "k$f"
+ },
+ {
+  "rank": 202,
+  "arabic": "كَفَّرَ",
+  "tr": "Kеffеrе",
+  "root": "kffr"
+ },
+ {
+  "rank": 203,
+  "arabic": "لَقِيَ",
+  "tr": "Lekiye",
+  "root": "lq"
+ },
+ {
+  "rank": 204,
+  "arabic": "نَكَحَ",
+  "tr": "Nеkеhе",
+  "root": "nkH"
+ },
+ {
+  "rank": 205,
+  "arabic": "أَبَىٰ",
+  "tr": "Ebâ",
+  "root": "Aby"
+ },
+ {
+  "rank": 206,
+  "arabic": "تَرَبَّصَ",
+  "tr": "Tеrеbbеsе",
+  "root": "trbbS"
+ },
+ {
+  "rank": 207,
+  "arabic": "زَعَمَ",
+  "tr": "Zеаmе",
+  "root": "zEm"
+ },
+ {
+  "rank": 208,
+  "arabic": "أَسْمَعَ",
+  "tr": "Esmea",
+  "root": "asmE"
+ },
+ {
+  "rank": 209,
+  "arabic": "سَوَّىٰ",
+  "tr": "Sevvâ",
+  "root": "swy"
+ },
+ {
+  "rank": 210,
+  "arabic": "يَصْلَىٰ",
+  "tr": "Yeslâ",
+  "root": "ySlY"
+ },
+ {
+  "rank": 211,
+  "arabic": "أَطْعَمَ",
+  "tr": "Et'ame",
+  "root": "aTE"
+ },
+ {
+  "rank": 212,
+  "arabic": "غَشِيَ",
+  "tr": "Ğaşiye",
+  "root": "E$y"
+ },
+ {
+  "rank": 213,
+  "arabic": "مَدَّ",
+  "tr": "Medde",
+  "root": "mdd"
+ },
+ {
+  "rank": 214,
+  "arabic": "مَكَّنَ",
+  "tr": "Mekkene",
+  "root": "mkn"
+ },
+ {
+  "rank": 215,
+  "arabic": "وَرِثَ",
+  "tr": "Verisе",
+  "root": "wrv"
+ },
+ {
+  "rank": 216,
+  "arabic": "يَصِفُ",
+  "tr": "Yesifу",
+  "root": "wSf"
+ },
+ {
+  "rank": 217,
+  "arabic": "اِسْتَذَنَ",
+  "tr": "İstezene",
+  "root": "Ast*n"
+ },
+ {
+  "rank": 218,
+  "arabic": "بَدَأَ",
+  "tr": "Bedee",
+  "root": "bdA"
+ },
+ {
+  "rank": 219,
+  "arabic": "جَحَدَ",
+  "tr": "Cehedе",
+  "root": "jHd"
+ },
+ {
+  "rank": 220,
+  "arabic": "حَبِطَ",
+  "tr": "Habıta",
+  "root": "HbT"
+ },
+ {
+  "rank": 221,
+  "arabic": "حَاجَّ",
+  "tr": "Hâccе",
+  "root": "Hjj"
+ },
+ {
+  "rank": 222,
+  "arabic": "يَحْذَرُ",
+  "tr": "Yehzerу",
+  "root": "H*r"
+ },
+ {
+  "rank": 223,
+  "arabic": "حَلَفَ",
+  "tr": "Halefе",
+  "root": "Hlf"
+ },
+ {
+  "rank": 224,
+  "arabic": "خَرَّ",
+  "tr": "Harrа",
+  "root": "xrr"
+ },
+ {
+  "rank": 225,
+  "arabic": "أَخْزَىٰ",
+  "tr": "Ehzâ",
+  "root": "axzY"
+ },
+ {
+  "rank": 226,
+  "arabic": "تَدْرِى",
+  "tr": "Tedrî",
+  "root": "tdrY"
+ },
+ {
+  "rank": 227,
+  "arabic": "زَكَّىٰ",
+  "tr": "Zekkâ",
+  "root": "zkkY"
+ },
+ {
+  "rank": 228,
+  "arabic": "سَقَىٰ",
+  "tr": "Sekâ",
+  "root": "sqy"
+ },
+ {
+  "rank": 229,
+  "arabic": "سَلَكَ",
+  "tr": "Selekе",
+  "root": "slk"
+ },
+ {
+  "rank": 230,
+  "arabic": "اِصْطَفَىٰ",
+  "tr": "Isıfâ",
+  "root": "ASfw"
+ },
+ {
+  "rank": 231,
+  "arabic": "صَلَّىٰ",
+  "tr": "Sellâ",
+  "root": "SllY"
+ },
+ {
+  "rank": 232,
+  "arabic": "طَغَىٰ",
+  "tr": "Tağâ",
+  "root": "TEy"
+ },
+ {
+  "rank": 233,
+  "arabic": "أَعْلَنَ",
+  "tr": "E'lеnе",
+  "root": "aEln"
+ },
+ {
+  "rank": 234,
+  "arabic": "قُطِعَ",
+  "tr": "Kutıа",
+  "root": "qTE"
+ },
+ {
+  "rank": 235,
+  "arabic": "قَطَّعَ",
+  "tr": "Kattaа",
+  "root": "qTTE"
+ },
+ {
+  "rank": 236,
+  "arabic": "قَعَدَ",
+  "tr": "Kaadе",
+  "root": "qEd"
+ },
+ {
+  "rank": 237,
+  "arabic": "مَنَعَ",
+  "tr": "Menea",
+  "root": "mnE"
+ },
+ {
+  "rank": 238,
+  "arabic": "يُنْظَرُ",
+  "tr": "Yünzerу",
+  "root": "ynZr"
+ },
+ {
+  "rank": 239,
+  "arabic": "أَوْرَثَ",
+  "tr": "Eversе",
+  "root": "awrv"
+ },
+ {
+  "rank": 240,
+  "arabic": "وَقَعَ",
+  "tr": "Vakaa",
+  "root": "wqE"
+ },
+ {
+  "rank": 241,
+  "arabic": "يُوقِنُ",
+  "tr": "Yûkınu",
+  "root": "yEqn"
+ },
+ {
+  "rank": 242,
+  "arabic": "بَدَا",
+  "tr": "Bedâ",
+  "root": "bdw"
+ },
+ {
+  "rank": 243,
+  "arabic": "بَنَىٰ",
+  "tr": "Benâ",
+  "root": "bny"
+ },
+ {
+  "rank": 244,
+  "arabic": "أَذْهَبَ",
+  "tr": "Ezhebе",
+  "root": "a*hb"
+ },
+ {
+  "rank": 245,
+  "arabic": "سَخِرَ",
+  "tr": "Sehirе",
+  "root": "sxr"
+ },
+ {
+  "rank": 246,
+  "arabic": "طَبَعَ",
+  "tr": "Tabıа",
+  "root": "TbE"
+ },
+ {
+  "rank": 247,
+  "arabic": "أَعْجَبَ",
+  "tr": "E'cebe",
+  "root": "aEjb"
+ },
+ {
+  "rank": 248,
+  "arabic": "عَرَضَ",
+  "tr": "Aradа",
+  "root": "ErD"
+ },
+ {
+  "rank": 249,
+  "arabic": "عَاهَدَ",
+  "tr": "Âhede",
+  "root": "Ehd"
+ },
+ {
+  "rank": 250,
+  "arabic": "يَقْرَبُ",
+  "tr": "Yakrabу",
+  "root": "yqrb"
+ },
+ {
+  "rank": 251,
+  "arabic": "كَذَبَ",
+  "tr": "Kezabе",
+  "root": "k*b"
+ },
+ {
+  "rank": 252,
+  "arabic": "لَبَسَ",
+  "tr": "Lebesе",
+  "root": "lbs"
+ },
+ {
+  "rank": 253,
+  "arabic": "تَمَتَّعَ",
+  "tr": "Temettaa",
+  "root": "tmtE"
+ },
+ {
+  "rank": 254,
+  "arabic": "أَنَابَ",
+  "tr": "Enâbе",
+  "root": "anwb"
+ },
+ {
+  "rank": 255,
+  "arabic": "صَرَّفَ",
+  "tr": "Sеrrаfе",
+  "root": "Srrf"
+ },
+ {
+  "rank": 256,
+  "arabic": "أَضَاعَ",
+  "tr": "Edâa",
+  "root": "aDAA"
+ },
+ {
+  "rank": 257,
+  "arabic": "طَلَّقَ",
+  "tr": "Tallakе",
+  "root": "TElq"
+ },
+ {
+  "rank": 258,
+  "arabic": "ظَهَرَ",
+  "tr": "Zaharе",
+  "root": "Zhr"
+ },
+ {
+  "rank": 259,
+  "arabic": "فَسَقَ",
+  "tr": "Fesakе",
+  "root": "fsq"
+ },
+ {
+  "rank": 260,
+  "arabic": "فَطَرَ",
+  "tr": "Fatarе",
+  "root": "fTr"
+ },
+ {
+  "rank": 261,
+  "arabic": "تَقَبَّلَ",
+  "tr": "Tekabbele",
+  "root": "tqbl"
+ },
+ {
+  "rank": 262,
+  "arabic": "اِسْتَقَامَ",
+  "tr": "İstekâme",
+  "root": "AstqAm"
+ },
+ {
+  "rank": 263,
+  "arabic": "أَمَدَّ",
+  "tr": "Emeddе",
+  "root": "amdd"
+ },
+ {
+  "rank": 264,
+  "arabic": "مَرَّ",
+  "tr": "Merrе",
+  "root": "mrr"
+ },
+ {
+  "rank": 265,
+  "arabic": "نَبَذَ",
+  "tr": "Nebazе",
+  "root": "nb*"
+ },
+ {
+  "rank": 266,
+  "arabic": "نَزَعَ",
+  "tr": "Nezaa",
+  "root": "nzE"
+ },
+ {
+  "rank": 267,
+  "arabic": "يَصِلُ",
+  "tr": "Yesılу",
+  "root": "wSl"
+ },
+ {
+  "rank": 268,
+  "arabic": "يُولِجُ",
+  "tr": "Yûlicu",
+  "root": "ywlj"
+ },
+ {
+  "rank": 269,
+  "arabic": "يُؤَاخِذُ",
+  "tr": "Yuâhızу",
+  "root": "yuAx*"
+ },
+ {
+  "rank": 270,
+  "arabic": "أَوَّىٰ",
+  "tr": "Evâ",
+  "root": "awy"
+ },
+ {
+  "rank": 271,
+  "arabic": "أَيَّدَ",
+  "tr": "Eyyedе",
+  "root": "ayyd"
+ },
+ {
+  "rank": 272,
+  "arabic": "تَبَارَكَ",
+  "tr": "Tebarеkе",
+  "root": "tbrk"
+ },
+ {
+  "rank": 273,
+  "arabic": "تَبِعَ",
+  "tr": "Tebiе",
+  "root": "tbiE"
+ },
+ {
+  "rank": 274,
+  "arabic": "اِجْتَنَبَ",
+  "tr": "İctenebе",
+  "root": "Ajtbn"
+ },
+ {
+  "rank": 275,
+  "arabic": "يَسْتَحْيِي",
+  "tr": "Yestehıyу",
+  "root": "ystHy"
+ },
+ {
+  "rank": 276,
+  "arabic": "خَاضَ",
+  "tr": "Hâzı",
+  "root": "xAD"
+ },
+ {
+  "rank": 277,
+  "arabic": "رَكِبَ",
+  "tr": "Rеkibе",
+  "root": "rkib"
+ },
+ {
+  "rank": 278,
+  "arabic": "رَمَىٰ",
+  "tr": "Remâ",
+  "root": "rmy"
+ },
+ {
+  "rank": 279,
+  "arabic": "اِرْتَابَ",
+  "tr": "İrtâbе",
+  "root": "Artb"
+ },
+ {
+  "rank": 280,
+  "arabic": "يَتَسَاءَلُ",
+  "tr": "Yetesâelu",
+  "root": "ytsAl"
+ },
+ {
+  "rank": 281,
+  "arabic": "يُسَارِعُ",
+  "tr": "Yusâriu",
+  "root": "ysArE"
+ },
+ {
+  "rank": 282,
+  "arabic": "يُضَاعِفُ",
+  "tr": "Yudâifu",
+  "root": "yDAAE"
+ },
+ {
+  "rank": 283,
+  "arabic": "اِنْطَلَقَ",
+  "tr": "İntalakе",
+  "root": "AnTlq"
+ },
+ {
+  "rank": 284,
+  "arabic": "يُوقِنُونَ",
+  "tr": "Yûkinûn",
+  "root": "yqn"
+ },
+ {
+  "rank": 289,
+  "arabic": "أَعْجَبَ",
+  "tr": "E'cebe",
+  "root": "Ejb"
+ },
+ {
+  "rank": 291,
+  "arabic": "حَلَفَ",
+  "tr": "Halefe",
+  "root": "hlf"
+ },
+ {
+  "rank": 293,
+  "arabic": "أَخْزَىٰ",
+  "tr": "Ehzâ",
+  "root": "xzy"
+ },
+ {
+  "rank": 294,
+  "arabic": "تَدْرِى",
+  "tr": "Tedrî",
+  "root": "dry"
+ },
+ {
+  "rank": 295,
+  "arabic": "زَكَّىٰ",
+  "tr": "Zekkâ",
+  "root": "zkw"
+ },
+ {
+  "rank": 298,
+  "arabic": "اِصْطَفَىٰ",
+  "tr": "Istafâ",
+  "root": "Sfw"
+ },
+ {
+  "rank": 299,
+  "arabic": "صَلَّىٰ",
+  "tr": "Sellâ",
+  "root": "Slw"
+ },
+ {
+  "rank": 300,
+  "arabic": "طَغَىٰ",
+  "tr": "Tağâ",
+  "root": "Tgy"
+ },
+ {
+  "rank": 301,
+  "arabic": "أَعْلَنَ",
+  "tr": "E'lene",
+  "root": "Eln"
+ },
+ {
+  "rank": 306,
+  "arabic": "يُنْظَرُ",
+  "tr": "Yünzeru",
+  "root": "nZr"
+ },
+ {
+  "rank": 318,
+  "arabic": "يَقْرَبُ",
+  "tr": "Yakrabu",
+  "root": "qrb"
+ },
+ {
+  "rank": 321,
+  "arabic": "تَمَتَّعَ",
+  "tr": "Temettaa",
+  "root": "mtE"
+ },
+ {
+  "rank": 322,
+  "arabic": "أَنَابَ",
+  "tr": "Enâbe",
+  "root": "nwb"
+ },
+ {
+  "rank": 324,
+  "arabic": "أَضَاعَ",
+  "tr": "Edâa",
+  "root": "DyE"
+ },
+ {
+  "rank": 325,
+  "arabic": "طَلَّقَ",
+  "tr": "Tallake",
+  "root": "Tlq"
+ },
+ {
+  "rank": 329,
+  "arabic": "تَقَبَّلَ",
+  "tr": "Tekabbele",
+  "root": "qbl"
+ },
+ {
+  "rank": 336,
+  "arabic": "يُولِجُ",
+  "tr": "Yûlicu",
+  "root": "wlj"
+ },
+ {
+  "rank": 337,
+  "arabic": "يُؤَاخِذُ",
+  "tr": "Yuâhızu",
+  "root": "Ax*"
+ },
+ {
+  "rank": 338,
+  "arabic": "ءَاوَىٰ",
+  "tr": "Evâ",
+  "root": "Awy"
+ },
+ {
+  "rank": 339,
+  "arabic": "أَيَّدَ",
+  "tr": "Eyyede",
+  "root": "Ayd"
+ },
+ {
+  "rank": 340,
+  "arabic": "تَبَارَكَ",
+  "tr": "Tebarake",
+  "root": "brk"
+ },
+ {
+  "rank": 341,
+  "arabic": "تَبِعَ",
+  "tr": "Tebie",
+  "root": "tbE"
+ },
+ {
+  "rank": 342,
+  "arabic": "اِجْتَنَبَ",
+  "tr": "İctenebe",
+  "root": "jnb"
+ },
+ {
+  "rank": 344,
+  "arabic": "خَاضَ",
+  "tr": "Hâzı",
+  "root": "xwD"
+ },
+ {
+  "rank": 345,
+  "arabic": "رَكِبَ",
+  "tr": "Rekibe",
+  "root": "rkb"
+ },
+ {
+  "rank": 347,
+  "arabic": "اِرْتَابَ",
+  "tr": "İrtâbe",
+  "root": "ryb"
+ },
+ {
+  "rank": 348,
+  "arabic": "يَتَسَاءَلُ",
+  "tr": "Yetesâelu",
+  "root": "sAl"
+ },
+ {
+  "rank": 349,
+  "arabic": "يُسَارِعُ",
+  "tr": "Yusâriu",
+  "root": "srE"
+ },
+ {
+  "rank": 350,
+  "arabic": "يُضَاعِفُ",
+  "tr": "Yudâifu",
+  "root": "DEf"
+ },
+ {
+  "rank": 352,
+  "arabic": "رَوَىٰ",
+  "tr": "Revâ",
+  "root": "rwy"
+ },
+ {
+  "rank": 353,
+  "arabic": "اِزْدَادَ",
+  "tr": "İzdâde",
+  "root": "zyd"
+ },
+ {
+  "rank": 355,
+  "arabic": "سَمَّىٰ",
+  "tr": "Semmâ",
+  "root": "smw"
+ },
+ {
+  "rank": 356,
+  "arabic": "اِشْتَهَتْ",
+  "tr": "İştehet",
+  "root": "$hw"
+ },
+ {
+  "rank": 357,
+  "arabic": "يَطْمَعُ",
+  "tr": "Yetmau",
+  "root": "TmE"
+ },
+ {
+  "rank": 358,
+  "arabic": "طَافَ",
+  "tr": "Tâfe",
+  "root": "Twf"
+ },
+ {
+  "rank": 361,
+  "arabic": "أَعْطَىٰ",
+  "tr": "E'tâ",
+  "root": "ETw"
+ },
+ {
+  "rank": 362,
+  "arabic": "تَعَالَ",
+  "tr": "Teâle",
+  "root": "Elw"
+ },
+ {
+  "rank": 363,
+  "arabic": "أَغْوَىٰ",
+  "tr": "Eğvâ",
+  "root": "gwy"
+ },
+ {
+  "rank": 364,
+  "arabic": "تَفَرَّقَ",
+  "tr": "Teferrake",
+  "root": "frq"
+ },
+ {
+  "rank": 365,
+  "arabic": "كَبُرَ",
+  "tr": "Kebure",
+  "root": "kbr"
+ },
+ {
+  "rank": 366,
+  "arabic": "كَفَّ",
+  "tr": "Keffe",
+  "root": "kff"
+ },
+ {
+  "rank": 367,
+  "arabic": "كَادَ",
+  "tr": "Kâde",
+  "root": "kyd"
+ },
+ {
+  "rank": 369,
+  "arabic": "نَفَرَ",
+  "tr": "Nefere",
+  "root": "nfr"
+ },
+ {
+  "rank": 370,
+  "arabic": "يَهْبِطُ",
+  "tr": "Yehbitu",
+  "root": "hbt"
+ },
+ {
+  "rank": 371,
+  "arabic": "هَمَّ",
+  "tr": "Hemme",
+  "root": "hmm"
+ },
+ {
+  "rank": 372,
+  "arabic": "هَوَىٰ",
+  "tr": "Hevâ",
+  "root": "hwy"
+ },
+ {
+  "rank": 373,
+  "arabic": "يَئِسَ",
+  "tr": "Yeise",
+  "root": "yAs"
+ },
+ {
+  "rank": 374,
+  "arabic": "يَسْتَبْشِرُ",
+  "tr": "Yestebşiru",
+  "root": "b$r"
+ },
+ {
+  "rank": 375,
+  "arabic": "حَضَرَ",
+  "tr": "Hadare",
+  "root": "Hdr"
+ },
+ {
+  "rank": 376,
+  "arabic": "حَفِظَ",
+  "tr": "Hafıza",
+  "root": "HfZ"
+ },
+ {
+  "rank": 378,
+  "arabic": "دَلَّ",
+  "tr": "Delle",
+  "root": "dll"
+ },
+ {
+  "rank": 379,
+  "arabic": "دَامَ",
+  "tr": "Dâme",
+  "root": "dAm"
+ },
+ {
+  "rank": 380,
+  "arabic": "سِيقَ",
+  "tr": "Sîka",
+  "root": "syq"
+ },
+ {
+  "rank": 381,
+  "arabic": "شَآقَّ",
+  "tr": "Şâkka",
+  "root": "$Aq"
+ },
+ {
+  "rank": 382,
+  "arabic": "أَشْهَدَ",
+  "tr": "Eşhede",
+  "root": "$hd"
+ },
+ {
+  "rank": 383,
+  "arabic": "ضَحِكَ",
+  "tr": "Dahıke",
+  "root": "DHk"
+ },
+ {
+  "rank": 385,
+  "arabic": "ضَاقَ",
+  "tr": "Dâka",
+  "root": "DAq"
+ },
+ {
+  "rank": 386,
+  "arabic": "اِطَّلَعَ",
+  "tr": "Ittalea",
+  "root": "TlE"
+ },
+ {
+  "rank": 387,
+  "arabic": "عَدَّ",
+  "tr": "Adda",
+  "root": "Edd"
+ },
+ {
+  "rank": 388,
+  "arabic": "اِعْتَزَلَ",
+  "tr": "İ'tezele",
+  "root": "Ezl"
+ },
+ {
+  "rank": 389,
+  "arabic": "عَمِيَ",
+  "tr": "Amiye",
+  "root": "Emy"
+ },
+ {
+  "rank": 390,
+  "arabic": "اِفْتَدَىٰ",
+  "tr": "İftedâ",
+  "root": "ftd"
+ },
+ {
+  "rank": 391,
+  "arabic": "أَفَاضَ",
+  "tr": "Efâza",
+  "root": "fAD"
+ },
+ {
+  "rank": 392,
+  "arabic": "كُلِّفَ",
+  "tr": "Kullife",
+  "root": "klf"
+ },
+ {
+  "rank": 393,
+  "arabic": "اِلْتَقَىٰ",
+  "tr": "İltekâ",
+  "root": "lqy"
+ },
+ {
+  "rank": 396,
+  "arabic": "يُجِيرُ",
+  "tr": "Yucîru",
+  "root": "jwr"
+ },
+ {
+  "rank": 397,
+  "arabic": "يَخْفَىٰ",
+  "tr": "Yehfâ",
+  "root": "xfy"
+ },
+ {
+  "rank": 398,
+  "arabic": "أَدْرَكَ",
+  "tr": "Edrake",
+  "root": "drk"
+ },
+ {
+  "rank": 399,
+  "arabic": "زَاغَ",
+  "tr": "Zâğa",
+  "root": "zyg"
+ },
+ {
+  "rank": 400,
+  "arabic": "أَسْرَفَ",
+  "tr": "Esrafe",
+  "root": "srf"
+ },
+ {
+  "rank": 401,
+  "arabic": "أَسْرَىٰ",
+  "tr": "Esrâ",
+  "root": "sry"
+ },
+ {
+  "rank": 402,
+  "arabic": "سَلَّمَ",
+  "tr": "Selleme",
+  "root": "slm"
+ },
+ {
+  "rank": 403,
+  "arabic": "شَدَدَ",
+  "tr": "Şedede",
+  "root": "$dd"
+ },
+ {
+  "rank": 405,
+  "arabic": "يَصْفَحُ",
+  "tr": "Yesfahu",
+  "root": "SfH"
+ },
+ {
+  "rank": 407,
+  "arabic": "عَاقَبَ",
+  "tr": "Âkabe",
+  "root": "Eqb"
+ },
+ {
+  "rank": 409,
+  "arabic": "غَضِبَ",
+  "tr": "Ğazıbe",
+  "root": "gDb"
+ },
+ {
+  "rank": 410,
+  "arabic": "فُجِّرَتْ",
+  "tr": "Fücciret",
+  "root": "fjr"
+ },
+ {
+  "rank": 411,
+  "arabic": "فَرَّتْ",
+  "tr": "Ferret",
+  "root": "frr"
+ },
+ {
+  "rank": 412,
+  "arabic": "قَلَّبَ",
+  "tr": "Kallabe",
+  "root": "qlb"
+ },
+ {
+  "rank": 414,
+  "arabic": "مُلِئَتْ",
+  "tr": "Müliet",
+  "root": "mlA"
+ },
+ {
+  "rank": 415,
+  "arabic": "يَتَمَنَّ",
+  "tr": "Yetemenne",
+  "root": "mny"
+ },
+ {
+  "rank": 416,
+  "arabic": "نَزَلَ",
+  "tr": "Nezele",
+  "root": "nzl"
+ },
+ {
+  "rank": 417,
+  "arabic": "نَقَضَ",
+  "tr": "Nakaza",
+  "root": "nqD"
+ },
+ {
+  "rank": 418,
+  "arabic": "نَكَثَ",
+  "tr": "Nekese",
+  "root": "nkv"
+ },
+ {
+  "rank": 419,
+  "arabic": "وَسِعَ",
+  "tr": "Vesia",
+  "root": "wsE"
+ },
+ {
+  "rank": 420,
+  "arabic": "آثَرَ",
+  "tr": "Âsere",
+  "root": "Avr"
+ },
+ {
+  "rank": 421,
+  "arabic": "أَلَّفَ",
+  "tr": "Ellefe",
+  "root": "Alf"
+ },
+ {
+  "rank": 422,
+  "arabic": "ءَانَسَ",
+  "tr": "Ênese",
+  "root": "Ans"
+ },
+ {
+  "rank": 424,
+  "arabic": "بَثَّ",
+  "tr": "Besse",
+  "root": "bv"
+ },
+ {
+  "rank": 425,
+  "arabic": "يَبْخَسُ",
+  "tr": "Yebhasu",
+  "root": "bxs"
+ },
+ {
+  "rank": 426,
+  "arabic": "تَبَرَّأَ",
+  "tr": "Teberrea",
+  "root": "brA"
+ },
+ {
+  "rank": 427,
+  "arabic": "بَرَزَ",
+  "tr": "Bereze",
+  "root": "brz"
+ },
+ {
+  "rank": 428,
+  "arabic": "بَطَشَ",
+  "tr": "Bataşe",
+  "root": "bT$"
+ },
+ {
+  "rank": 429,
+  "arabic": "بَكَتْ",
+  "tr": "Beket",
+  "root": "bky"
+ },
+ {
+  "rank": 430,
+  "arabic": "اِنْتَصَرَ",
+  "tr": "İntasare",
+  "root": "nSr"
+ },
+ {
+  "rank": 431,
+  "arabic": "يُنْقَصُ",
+  "tr": "Yünkasu",
+  "root": "nqS"
+ },
+ {
+  "rank": 432,
+  "arabic": "يَزِرُ",
+  "tr": "Yeziru",
+  "root": "wzr"
+ },
+ {
+  "rank": 433,
+  "arabic": "يَسْتَأْخِرُ",
+  "tr": "Yeste'hiru",
+  "root": "Axr"
+ },
+ {
+  "rank": 434,
+  "arabic": "يَنْبَغِى",
+  "tr": "Yenbağî",
+  "root": "bgy"
+ },
+ {
+  "rank": 435,
+  "arabic": "بَلَّغَ",
+  "tr": "Belleğe",
+  "root": "blg"
+ },
+ {
+  "rank": 436,
+  "arabic": "بَآءَ",
+  "tr": "Bâe",
+  "root": "bwA"
+ },
+ {
+  "rank": 438,
+  "arabic": "بَايَعَ",
+  "tr": "Bâyaa",
+  "root": "byE"
+ },
+ {
+  "rank": 439,
+  "arabic": "ثُقِفَ",
+  "tr": "Sukıfe",
+  "root": "vqf"
+ },
+ {
+  "rank": 440,
+  "arabic": "ذَرَأَ",
+  "tr": "Zerea",
+  "root": "*rA"
+ },
+ {
+  "rank": 441,
+  "arabic": "يُؤَدِّ",
+  "tr": "Yüeddi",
+  "root": "Ady"
+ },
+ {
+  "rank": 444,
+  "arabic": "بَثَّ",
+  "tr": "Besse",
+  "root": "bvv"
+ },
+ {
+  "rank": 448,
+  "arabic": "بَطَشَ",
+  "tr": "Bataşe",
+  "root": "bTS"
+ },
+ {
+  "rank": 452,
+  "arabic": "أَثَارَ",
+  "tr": "Esâre",
+  "root": "vAr"
+ },
+ {
+  "rank": 453,
+  "arabic": "أَجْرَمَ",
+  "tr": "Ecreme",
+  "root": "jrm"
+ },
+ {
+  "rank": 454,
+  "arabic": "جَهَرَ",
+  "tr": "Cehere",
+  "root": "jhr"
+ },
+ {
+  "rank": 455,
+  "arabic": "يَجْهَلُ",
+  "tr": "Yechel",
+  "root": "jhl"
+ },
+ {
+  "rank": 456,
+  "arabic": "أَحْصَنَ",
+  "tr": "Ehsıne",
+  "root": "HSn"
+ },
+ {
+  "rank": 458,
+  "arabic": "خَتَمَ",
+  "tr": "Hateme",
+  "root": "xtm"
+ },
+ {
+  "rank": 459,
+  "arabic": "خَلَفَ",
+  "tr": "Halefe",
+  "root": "xlf"
+ },
+ {
+  "rank": 460,
+  "arabic": "اِسْتَخْلَفَ",
+  "tr": "İstehlefе",
+  "root": "stxlf"
+ },
+ {
+  "rank": 461,
+  "arabic": "خَانَ",
+  "tr": "Hânе",
+  "root": "xAn"
+ },
+ {
+  "rank": 462,
+  "arabic": "دَرَسَ",
+  "tr": "Deresе",
+  "root": "drs"
+ },
+ {
+  "rank": 463,
+  "arabic": "دَفَعَ",
+  "tr": "Defea",
+  "root": "dfE"
+ },
+ {
+  "rank": 464,
+  "arabic": "ذُبِحَ",
+  "tr": "Zübıhе",
+  "root": "*bH"
+ },
+ {
+  "rank": 465,
+  "arabic": "رَجَمَ",
+  "tr": "Recemе",
+  "root": "rjm"
+ },
+ {
+  "rank": 466,
+  "arabic": "أَرْضَعَتْ",
+  "tr": "Erdıaт",
+  "root": "rdE"
+ },
+ {
+  "rank": 467,
+  "arabic": "يَرْكَعُ",
+  "tr": "Yerkeu",
+  "root": "rkE"
+ },
+ {
+  "rank": 468,
+  "arabic": "يَرْهَقُ",
+  "tr": "Yerhakу",
+  "root": "rhq"
+ },
+ {
+  "rank": 469,
+  "arabic": "زُوِّجَتْ",
+  "tr": "Züvvicеt",
+  "root": "zwj"
+ },
+ {
+  "rank": 470,
+  "arabic": "اِسْتَبَقَ",
+  "tr": "İstebakе",
+  "root": "stbq"
+ },
+ {
+  "rank": 472,
+  "arabic": "سَلَفَ",
+  "tr": "Selefе",
+  "root": "slf"
+ },
+ {
+  "rank": 473,
+  "arabic": "أَسَاءَ",
+  "tr": "Esâe",
+  "root": "sA"
+ },
+ {
+  "rank": 474,
+  "arabic": "سُيِّرَتْ",
+  "tr": "Süyyirеt",
+  "root": "syr"
+ },
+ {
+  "rank": 475,
+  "arabic": "شَرَحَ",
+  "tr": "Şerahе",
+  "root": "$rH"
+ },
+ {
+  "rank": 476,
+  "arabic": "يَشْفَعُ",
+  "tr": "Yeşfeu",
+  "root": "$fE"
+ },
+ {
+  "rank": 477,
+  "arabic": "اِنْشَقَّ",
+  "tr": "İnşakkа",
+  "root": "n$q"
+ },
+ {
+  "rank": 478,
+  "arabic": "طَعِمَ",
+  "tr": "Taimе",
+  "root": "TE"
+ },
+ {
+  "rank": 479,
+  "arabic": "طُمِسَتْ",
+  "tr": "Tümisеt",
+  "root": "Tms"
+ },
+ {
+  "rank": 480,
+  "arabic": "تَطَهَّرَ",
+  "tr": "Tetahharе",
+  "root": "tHr"
+ },
+ {
+  "rank": 481,
+  "arabic": "عَتَىٰ",
+  "tr": "Atâ",
+  "root": "Et"
+ },
+ {
+  "rank": 482,
+  "arabic": "تَعَثَّ",
+  "tr": "Teassе",
+  "root": "tEv"
+ },
+ {
+  "rank": 483,
+  "arabic": "عَجِلَ",
+  "tr": "Acilе",
+  "root": "Ejl"
+ },
+ {
+  "rank": 485,
+  "arabic": "يَعْتَذِرُ",
+  "tr": "Yea'tızır",
+  "root": "Et*ar"
+ },
+ {
+  "rank": 486,
+  "arabic": "يَعْرُجُ",
+  "tr": "Yearucу",
+  "root": "Erj"
+ },
+ {
+  "rank": 487,
+  "arabic": "اِعْتَصَمَ",
+  "tr": "İ'tesamе",
+  "root": "Etsm"
+ },
+ {
+  "rank": 488,
+  "arabic": "عَقَرَ",
+  "tr": "Akаrе",
+  "root": "Eqr"
+ },
+ {
+  "rank": 489,
+  "arabic": "يُعَمَّرُ",
+  "tr": "Yüammerу",
+  "root": "Emr"
+ },
+ {
+  "rank": 490,
+  "arabic": "غَلَّ",
+  "tr": "Gellе",
+  "root": "Ell"
+ },
+ {
+  "rank": 491,
+  "arabic": "يُفْتِي",
+  "tr": "Yüftî",
+  "root": "fty"
+ },
+ {
+  "rank": 492,
+  "arabic": "فَرَّطَ",
+  "tr": "Ferratı",
+  "root": "frT"
+ },
+ {
+  "rank": 494,
+  "arabic": "فَصَلَ",
+  "tr": "Fasalе",
+  "root": "fSl"
+ },
+ {
+  "rank": 495,
+  "arabic": "قَبَضَ",
+  "tr": "Kabаzı",
+  "root": "qbD"
+ },
+ {
+  "rank": 496,
+  "arabic": "قَرَّبَ",
+  "tr": "Karrаbе",
+  "root": "qrrb"
+ },
+ {
+  "rank": 497,
+  "arabic": "اِقْتَرَبَ",
+  "tr": "Iktarabе",
+  "root": "qtrb"
+ },
+ {
+  "rank": 498,
+  "arabic": "تَقَرَّ",
+  "tr": "Tekarrа",
+  "root": "qrr"
+ },
+ {
+  "rank": 499,
+  "arabic": "تَقَطَّعَ",
+  "tr": "Tekattаа",
+  "root": "qtE"
+ },
+ {
+  "rank": 501,
+  "arabic": "اِكْتَسَبَ",
+  "tr": "İktesebе",
+  "root": "ksb"
+ },
+ {
+  "rank": 502,
+  "arabic": "يَمْتَرُ",
+  "tr": "Yemterу",
+  "root": "mtr"
+ },
+ {
+  "rank": 503,
+  "arabic": "نَصَحَ",
+  "tr": "Nesаhе",
+  "root": "nSH"
+ },
+ {
+  "rank": 504,
+  "arabic": "اِهْجُرْ",
+  "tr": "İhcür",
+  "root": "hjr"
+ },
+ {
+  "rank": 506,
+  "arabic": "أَوْصَىٰ",
+  "tr": "Evşâ",
+  "root": "wSY"
+ },
+ {
+  "rank": 507,
+  "arabic": "تَوَاصَىٰ",
+  "tr": "Tevâsе",
+  "root": "twSY"
+ },
+ {
+  "rank": 508,
+  "arabic": "أَوْقَدَ",
+  "tr": "Evkadе",
+  "root": "wqd"
+ },
+ {
+  "rank": 509,
+  "arabic": "وَهَنَ",
+  "tr": "Vehеnе",
+  "root": "whn"
+ },
+ {
+  "rank": 510,
+  "arabic": "تَأَسَّىٰ",
+  "tr": "Teessе",
+  "root": "tAs"
+ },
+ {
+  "rank": 511,
+  "arabic": "يُبْطِلُ",
+  "tr": "Yübtılу",
+  "root": "bTl"
+ },
+ {
+  "rank": 512,
+  "arabic": "بَيَّتَ",
+  "tr": "Bеyyеtе",
+  "root": "byt"
+ },
+ {
+  "rank": 513,
+  "arabic": "تَمَّ",
+  "tr": "Tеmmе",
+  "root": "tmm"
+ },
+ {
+  "rank": 514,
+  "arabic": "ثَقُلَ",
+  "tr": "Sеkulе",
+  "root": "vql"
+ },
+ {
+  "rank": 515,
+  "arabic": "جَاوَزَ",
+  "tr": "Câvezе",
+  "root": "jwz"
+ },
+ {
+  "rank": 516,
+  "arabic": "اِسْتَحَبَّ",
+  "tr": "İstehabbе",
+  "root": "stHbb"
+ },
+ {
+  "rank": 518,
+  "arabic": "يُحَرِّفُ",
+  "tr": "Yüherrifу",
+  "root": "Hrrf"
+ },
+ {
+  "rank": 521,
+  "arabic": "اِسْتَخْرَجَ",
+  "tr": "İstehrece",
+  "root": "stxrj"
+ }
+]

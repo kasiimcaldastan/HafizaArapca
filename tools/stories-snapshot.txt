@@ -1,0 +1,899 @@
+id 1 L1 | Kaale (قَالَ) = Dedi | KW: Kale | STORY: Taş kale gibi sağlamdır: bir şey **dedi** mi sözü dönmez, **kale** duvarına kazınmış gibidir.
+
+id 2 L1 | Kaane (كَانَ) = Oldu | KW: Kanat | STORY: Kağıttan uçurtmanın **kanat**ları düzeldi; rüzgâr girince ne mi **oldu**? Uçtu işte!
+
+id 3 L1 | Âmene (آمَنَ) = İnandı | KW: Amin | STORY: Dua bitince hep birlikte '**Amin**!' dedik; amin diyen, duanın kabul olduğuna **inandı**.
+
+id 4 L1 | Alime (عَلِمَ) = Bildi | KW: Ali | STORY: Sınıfın en meraklısı **Ali**'dir: her soruya el kaldırır, çünkü cevapların hepsini çoktan **bildi**.
+
+id 5 L1 | Ceale (جَعَلَ) = Yaptı | KW: Cila | STORY: Usta masaya **cila** sürdü; eski masa pırıl pırıl oldu, sanki ustası onu yeniden **yaptı**.
+
+id 6 L1 | Kefere (كَفَرَ) = İnkâr etti | KW: Kefen | STORY: Beyaz **kefen** giymiş biri meydana çıktı: 'Her şey bir laf oyunu!' diyor, gerçeği **inkâr etti**.
+
+id 7 L1 | Câe (جَاءَ) = Geldi | KW: Cama | STORY: Kapıdan 'tık' sesi geldi; misafir **cama** çarpmış gibi aceleyle içeri **geldi**.
+
+id 8 L1 | Amile (عَمِلَ) = Amel etti | KW: Ameliyat | STORY: Cerrah **ameliyat** masasında titizlikle çalışır: her hareket bir **amel**dir, hesaba gelir.
+
+id 9 L1 | Âtâ (آتَىٰ) = Verdi | KW: Ata | STORY: **Ata**lardan kalan mirası büyükbaba torununa **verdi**: dedenin emaneti yeni kuşağa geçti.
+
+id 10 L1 | Reâ (رَأَىٰ) = Gördü | KW: Ray | STORY: **Ray** boyunca uzanan treni ilk kez **gördü**: gözleri o yolda kaldı, alamadı gözünü.
+
+id 11 L1 | Ete (أَتَىٰ) = Geldi | KW: Ete | STORY: Sofraya sıcak **ete** göz dikti; ancak **ete** gelmeden tabak doldu: davetsiz misafir kendiliğinden **geldi**.
+
+id 12 L1 | Şâe (شَاءَ) = Diledi | KW: Şah | STORY: Sahnedeki **şah** taşına baktı, bir hamle kala '**dilersem** mat olur' diye düşündü; her şey onun dilemesine bağlıydı.
+
+id 13 L1 | Halaka (خَلَقَ) = Yarattı | KW: Halat | STORY: Usta elindeki **halat**la örerek gökyüzünü **yarattı**; her düğümü bir yıldız oldu.
+
+id 14 L1 | Enzele (أَنْزَلَ) = İndirdi | KW: Ezin | STORY: Köylü, ineklerden **ezin** sesi duyunca kuyudan suyu yukarı **indirdi**; halat gıcırdadı, kova doldu.
+
+id 15 L1 | Kezzabe (كَذَّبَ) = Yalanladı | KW: Kezzap | STORY: Saçına **kezzap** sürüp 'Ben gençleştim!' diye övünen amca, aynaya bakanların 'Olmaz öyle şey!' sözlerini **yalanladı**.
+
+id 16 L1 | Deâ (دَعَا) = Dua etti / çağırdı | KW: Deva | STORY: Hasta, şifasını '**deva**' diye aradı; her kapıyı çaldı, en sonunda Rabbine **dua etti**: devayı O verdi.
+
+id 17 L1 | İttaka (ٱتَّقَىٰ) = Korundu / sakındı | KW: Takı | STORY: Gelin adayının **takı**ları sandığa kilitlendi; kimse dokunamadı, hepsi **korundu**. İttaka da budur: kıymetlisini sakla.
+
+id 18 L1 | Hedâ (هَدَىٰ) = Yol gösterdi | KW: Hayde | STORY: Kaybolan çocuklara '**hayde** gelin!' diye seslendi; sesin geldiği yöne doğru onları **yol gösterdi**.
+
+id 19 L1 | Erâde (أَرَادَ) = İstedi | KW: Arzu | STORY: Gözü tatlıda kaldı; **arzu**suz bakış olmaz. Çocuk tatlıyı çok **istedi**, ama önce çorba şartı vardı.
+
+id 20 L1 | İttebea (ٱتَّبَعَ) = İzledi | KW: Tabi | STORY:  '**Tabi** beni!' diyen rehber önde, grup arkasından: bir iz sürücü gibi her adımını **izledi**.
+
+id 21 L1 | Ersele (أَرْسَلَ) = Gönderdi | KW: Eldiven | STORY: Soğukta eldiveni unutan anne, çocuğuna eldiveni **gönderdi**: bir **el** sıcaklığı yolda bile ulaşır.
+
+id 22 L1 | Ehaze (أَخَذَ) = Aldı | KW: Ecza | STORY: Gece yarısı ateşlenen çocuk için baba nöbetçi **eczacı**ya koştu ve ilacı **aldı**. Almak, bazen gece yarısı koşusudur.
+
+id 23 L1 | İttehaze (ٱتَّخَذَ) = Edindi | KW: Tetik | STORY: Vardiya başında '**tetik**teyim' diyen bekçi o uyanıklığı kendine **edindi**; kapılar onun sayesinde güvende.
+
+id 24 L1 | Abede (عَبَدَ) = Kulluk etti | KW: Abdest | STORY:  **Abdest**ini alan çocuk, namaza durdu: temizlenip **kulluk etti**; abdest, kulluğun anahtarıdır.
+
+id 25 L1 | Zaleme (ظَلَمَ) = Zulmetti | KW: Zalim | STORY: Oyun parkında büyük çocuk küçüğün oyuncağını aldı: hepimiz haykırdık '**Zalim**!'. Kimseye **zulmetti** mi unutulmaz.
+
+id 26 L1 | Seele (سَأَلَ) = Sordu | KW: Selam | STORY: Yolcu, dükkâna girip '**selam**ünaleyküm' dedi, yolu **sordu**: iyi bir soru iyi bir yolculuğun başlangıcıdır.
+
+id 27 L1 | Vejede (وَجَدَ) = Buldu | KW: Vedâ | STORY: Şoför **vedâ**laşırken cebini yokladı: anahtar yok! Park yerinde onu **buldu**; vedâ, buluşu ertelemekti.
+
+id 28 L1 | Ehrece (أَخْرَجَ) = Çıkardı | KW: Arıcı | STORY: **Arıcı** kovandan balı özenle **çıkardı**; kovan mührünü açınca altın gibi aktı.
+
+id 29 L1 | Ekele (أَكَلَ) = Yedi | KW: Ekmek | STORY: Fırından çıkan sıcak **ekmek**ü misafir gelmeden **yedi**; tabağı öylece sıfırladı.
+
+id 30 L1 | Leyse (لَيْسَ) = Değildir | KW: Leylak | STORY: Pencereden görünen **leylak**lar komşunundu. 'Benim **değildir**' dedi nine, 'ama kokusu hepimize yeter'.
+
+id 34 L2 | Feale (فَعَلَ) = Yaptı / etti | KW: Falan | STORY: Öğretmen sorunu yazdı: '**Falan** maddeyi kim **yaptı**?' Herkes bir **fiil** işlemişti ama kimse parmak kaldırmadı.
+
+id 35 L2 | Nazara (نَظَرَ) = Baktı | KW: Nazar | STORY: Kıskanç bakan komşu başını salladı: '**Nazar** değdirdi herhalde'. Oysa Ahmed yalnızca uzun uzun **bakmıştı**.
+
+id 36 L2 | Zekere (ذَكَرَ) = Andı / anmaya getirdi | KW: Zikir | STORY: Tespihi gözünden düşürmeyen dede her solumda bir tane sayıyordu: '**zikir**' denince anılan O'na ulaşıyordu.
+
+id 37 L2 | Hâfe (خَافَ) = Korktu | KW: Kafe | STORY: **Kafe**de otururken cam birden sallandı; herkes zangır zangır **korktu**. Fırtına, tatlı sohbeti bir anda kâbusa çevirdi.
+
+id 38 L2 | Katele (قَتَلَ) = Öldürdü | KW: Katil | STORY: Polis dedektifine '**Katil**i bulduk' dedi; her cinayetin bir hikayesi vardı, ama suç her zaman tek kişilik değildir.
+
+id 39 L2 | Recea (رَجَعَ) = Döndü | KW: Rücu | STORY: Karlı yolda gaza yüklenince geri kaydı; '**rücu** et' diye bağırdılar ve adam **döndü**.
+
+id 40 L2 | Semie (سَمِعَ) = Duydu | KW: Sema | STORY: Konser salonunda **sema** sessizdi; ilk nota çalındığında herkes duydu: müzik bazen dua gibidir.
+
+id 41 L2 | Tevellea (تَوَلَّىٰ) = Yüz çevirdi | KW: Teferrüc | STORY:  '**Teferrüç** gezisinde şehri tepeden seyrettiler; ama sur kapısından **yüz çevirdi**: gitmeye gönlü razı değildi.
+
+id 42 L2 | Emere (أَمَرَ) = Emretti | KW: Emir | STORY: Patron '**emir** verdi': rapor yarın hazır olacak. Kim ne derse desin, söz sahibi konuştu.
+
+id 43 L2 | Dehale (دَخَلَ) = Girdi | KW: Dahil | STORY: Sınav netleri açıklandı; ismi listede görünce '**dahil**im!' diye sevindi: listeye **girdi**.
+
+id 44 L2 | Ceza (جَزَىٰ) = Karşılığını verdi | KW: Ceza | STORY: Şampiyon kupayı kaldırdı; '**ceza**sız** sevindim' dedi şakacı sporcu. Emek, en güzel **karşılığı**nı buldu.
+
+id 45 L2 | E tâa (أَطَاعَ) = İtaat etti | KW: Tâat | STORY:  '**Tâat** buyruk' dede kapıyı açtı; bilerek ve isteyerek **itaat etti**.
+
+id 46 L2 | Evha (أَوْحَىٰ) = Vahyetti | KW: Ev hamısı | STORY: Ninem '**ev hamısı**' sununu taatta; elini kulağına götürüp fısıldadı: 'Bunu Rabbim bana söyledi' dedi. Tıpkı bir **vahiy** gibi.
+
+id 47 L2 | Eşreke (أَشْرَكَ) = Ortak koştu | KW: Eş | STORY:  '**Eş**ini buldum!' der gibi: her şeye bir ortak arayan adam, sonunda **şirk**e düştü. Ama Allah'ın eşi yoktur.
+
+id 48 L2 | Elka (أَلْقَىٰ) = Attı | KW: El kaka | STORY: **El**ini savurup taşı **kaka**ladı: **el kaka**, attı gitti! Hedefi bir çırpıda tutturdu.
+
+id 49 L2 | Veade (وَعَدَ) = Vaat etti | KW: Vadeli | STORY: Markette '**vadeli** kampanya: 3 al 2 öde!'. İndirim bile **vaat**le satılır; ama Allah'ın vaadi hesapsızdır.
+
+id 50 L2 | Enfeka (أَنْفَقَ) = Harcadı | KW: Enflasyon | STORY: Hesabı görünce içini çekti: '**enflasyon** bütçeyi bitirmiş'. Ama sadaka verdikçe cüzdan küçülmezmiş, öğrenmişti.
+
+id 51 L2 | Gafere (غَفَرَ) = Bağışladı | KW: Gafur | STORY: Arkadaşı özür dileyince tersini çevirmedi: '**Gafur** gibi bağışladı'. Küstahlık değil, büyüklük.
+
+id 52 L2 | Ehebbe (أَحَبَّ) = Sevdi | KW: Hababam | STORY:  '**Hababam** sınıfı' en çok '**haber**'le meşhurdur; öğretmen onları yıllardır **sevdi**.
+
+id 53 L2 | Esâbe (أَصَابَ) = Isabet etti / etti | KW: Asap | STORY:  '**Asap**lar bozuk bir günde bile** her musibet bir yerini **isabet** ettirir: ne tesadüf ne kabus, hep yazılmıştı.
+
+id 54 L2 | Edalle (أَضَلَّ) = Saptırdı | KW: Dala | STORY: Yürekleri **dala** kafa tutan delikanlı, doğru yoldan **saptıran** her teklife 'yok' dedi: saptıran, iyi yoldan ayırandır.
+
+id 55 L2 | Tâbe (تَابَ) = Tövbe etti | KW: Tövbe | STORY: **Tövbe** kapısı hep açıktır' dedi nine; kusurunu itiraf eden **döndü**: tövbe, geri dönüşün adıdır.
+
+id 56 L2 | Kesabe (كَسَبَ) = Kazandı | KW: Kasa | STORY: Bakkal **kasa**sını sayarken güldü: dürüstçülük her şeyden çok **kazandırmış**. Anahtar: helâlinden iş.
+
+id 57 L2 | Nezzele (نَزَّلَ) = Aşama aşama indirdi | KW: Nezle | STORY: **Nezle** olan antibiyotiği 3'er günlük kürle **indirdi**: az az, düzenli, sabırla. Kur'an da böyle inmişti: parça parça.
+
+id 58 L2 | Tela (تَلَا) = Okudu / tilavet etti | KW: Talih | STORY: **Talih** kuşu kondu da kitabı açtı; ayet ayet **okudu**. Tilavet, talihin en güzel hâli.
+
+id 59 L2 | Rezeka (رَزَقَ) = Rızık verdi | KW: Rezerv | STORY: **Rezerv** doldu kiler; nine ekmek bölüştü: **rızık** paylaştıkça çoğalır.
+
+id 60 L2 | Kazâ (قَضَىٰ) = Hüküm verdi / yerine getirdi | KW: Kaza | STORY: **Kaza**sı biten halıya "tamamdır" dedi ustası: emri **yerine getirdi**. Her işin bir kararı, her kararın bir zamanı vardır.
+
+id 61 L2 | Nesere (نَصَرَ) = Yardımcı oldu | KW: Nasırlı | STORY: **Nasırlı** elleriyle küreği tuttu ve kürek çekti: **yardım** etmek, elini taşlatmektir.
+
+id 62 L2 | Sabere (صَبَرَ) = Sabretti | KW: Sabır | STORY: Kuyruk uzundu; '**sabır** taşına' yapışan adam sırayı iple çekti: sabreden derviş, muradına erdi.
+
+id 63 L2 | Cera (جَرَىٰ) = Aktı / sürdü | KW: Cereme | STORY: **Cereme** para cebinden **aktı**; musluk da faturaya akın etti. Cera: akmak, sürüp gitmek.
+
+id 101 L3 | Messe (مَسَّ) = Dokundu | KW: Masa | STORY: Karanlıkta yürürken **masa**ya çarptı; elini uzatınca sert bir şey **dokundu** ve ne olduğunu anladı.
+
+id 102 L3 | Darabe (ضَرَبَ) = Vurdu / örnek verdi | KW: Örnek | STORY: Hoca konuyu bir **örnek**le açıkladı; meseli **vurdu** ve herkes anladı.
+
+id 103 L3 | Kâtele (قَٰتَلَ) = Savaştı | KW: Katliam | STORY: Tarih dersinde **katliam**dan kaçınılmasını anlatan öğretmen sordu: 'Peki kim, niçin **savaştı**? Cevap hep hak içinmiş.'
+
+id 104 L3 | Ekâme (أَقَامَ) = Dikildi / ayaklandı | KW: Kaymakam | STORY:  **Kaymakam** içeri girince herkes ayağa **dikildi**: saygı, doğrulmakla başlar.
+
+id 105 L3 | Harece (خَرَجَ) = Çıktı | KW: Harç | STORY:  **Harç**ını ödemeden müzeden **çıkamayacağını** öğrendi; bilet, kapının anahtarıydı.
+
+id 106 L3 | Dalle (ضَلَّ) = Şaşırdı / yoldan çıktı | KW: Dallama | STORY: At **dallama** yapıverdi; sahibi dizginleri sıktı ve at yoldan **çıkmadı**.
+
+id 107 L3 | Bease (بَعَثَ) = Diriltti / kaldırdı | KW: Bayram | STORY: **Bayram** sabahı anne herkesi yatağından **kaldırdı**: 'Kalkın, gün doğdu!'
+
+id 108 L3 | Ehyâ (أَحْيَا) = Can verdi / diriltti | KW: Havalandırma | STORY: Kapalı odada **havalandırma** yapınca oda yeniden **canlandı**; taze hava ruhunu iade etti.
+
+id 109 L3 | Tezekkere (تَذَكَّرَ) = Hatırladı / andı | KW: Zikir | STORY: Eski defteri karıştırınca **zikir** tazelendi; unuttuğu her şeyi **hatırladı**.
+
+id 110 L3 | Ehleke (أَهْلَكَ) = Yok etti | KW: Helak | STORY: Tufan mahalleyi **helak** etti; her şey **yok oldu**, sadece hatıralar kaldı.
+
+id 111 L3 | İfterâ (اِ��ْتَرَىٰ) = Uydurdu | KW: Fitil | STORY: **Fitil** gibi kışkırtan çocuk hiç olmayan bir olayı **uydurdu**; gerçeği herkes biliyordu.
+
+id 112 L3 | Zâde (زَادَ) = Artırdı | KW: Zayiat | STORY: **Zayiat**ı azaltanın kârı **artı**rdı; esnaf tasarrufun sırrını öğretti.
+
+id 113 L3 | Ketebe (كَتَبَ) = Yazdı | KW: Ketebesi | STORY: Kitabın **ketebesi**nde usta imzası vardı: 'Ben bu eseri **yazdım**' diyor gibiydi.
+
+id 114 L3 | Zanne (ظَنَّ) = Sandı / zannetti | KW: Zan | STORY: Sınavda bakan çocuk suçlu **zannetti** sanıldı; herkes ona **zan** altında baktı, sonra temizlendi.
+
+id 115 L3 | Şekere (شَكَرَ) = Şükretti | KW: Şükür | STORY: Sofra kurulunca '**Şükür** olsun' dedi; nimete **şükretti**.
+
+id 116 L3 | Nebbe'e (نَبَّأَ) = Haberi verdi | KW: Nebi | STORY: **Nebi**, ümmetine Allah'ın mesajını **haber veren** elçidir; haber getiren, emanet taşır.
+
+id 117 L3 | Hekeme (حَكَمَ) = Hükmetti | KW: Hüküm | STORY: **Hüküm** okunduğunda salon sessizleşti; hâkim delile bakıp kararı **hükmetti**.
+
+id 118 L3 | Nâdâ (نَادَىٰ) = Seslendi / çağırdı | KW: Nida | STORY: Bahçeden bir **nida** yükseldi; sesini duyan koştu. Her nida, bir çağrıdır!
+
+id 119 L3 | Enzere (أَنْذَرَ) = Korkuttu / uyardı | KW: Nezir | STORY: Fener **nezir** gibidir: gemiye tehlikeyi **uyarı**r. Uyaran, seven demektir.
+
+id 120 L3 | Sebbehe (سَبَّحَ) = Tespih etti | KW: Tespih | STORY: **Tespih** taneleri tek tek sayıldı; her tane bir **tesbih**, her nefes bir övgüydü.
+
+id 121 L3 | İstetâa (اِسْتَطَاعَ) = Gücü yetti | KW: İktidar | STORY: **İktidar** yetkisini kötüye kullanmadı; gücü yettiği halde hep adaletle hareket etti.
+
+id 122 L3 | Hemele (حَمَلَ) = Taşıdı | KW: Hamal | STORY: **Hamal** çuvalı omzuna vurup **taşıdı**; ağır yük, hafif yüreklenince kolaydı.
+
+id 123 L3 | Allemme (عَلَّمَ) = Öğretti | KW: Allame | STORY: **Allame** hoca herkese bir şeyler **öğretti**: bilgi, paylaştıkça çoğalır.
+
+id 124 L3 | Belega (بَلَغَ) = Ulaştı / yetişti | KW: Bülent | STORY: **Bülent**, otobüsü son anda yakaladı: vakte **ulaştı**.
+
+id 125 L3 | Tereke (تَرَكَ) = Bıraktı | KW: Terk | STORY: Kavga '**Terk**' dedi ve alışkanlığını **bıraktı**; vazgeçmek, yenilgi değil zaferdir.
+
+id 126 L3 | Haşiye (خَشِيَ) = Saygı duydu / çekindi | KW: Haşyet | STORY: Büyüklerinin karşısında **haşyet** duyar: korku değil, derin bir **saygı**.
+
+id 127 L3 | Meleket (مَلَكَتْ) = Sahip oldu / hükmetti | KW: Mülk | STORY: '**Mülk** benim!' diyen çocuk kum kalesini kaptı; ama her mülk, gerçek sahibine aittir.
+
+id 128 L3 | Udhile (أُدْخِلَ) = İçeri alındı | KW: Dahil | STORY: Listede adını görünce '**dahil** oldum!' dedi; o gün **içeri alındı**.
+
+id 129 L3 | İstiğfere (اِسْتَغْفَرَ) = Af diledi | KW: İstigfar | STORY: Hatayı anlayınca **istigfar** etti: bir **af** dileği yükseldi gökyüzüne.
+
+id 130 L3 | İstekbere (اِسْتَكْبَرَ) = Kibirlendi | KW: Kibriya | STORY: **Kibriya** sıfatı Allah'ındır; insan **kibirlendi** mi küçülür. Büyüklenmek, en&sessiz düşüştür.
+
+id 131 L4 | İhtedâ (اِهْتَدَىٰ) = Doğru yolu buldu | KW: Hidayet | STORY: Kaybolduğunda '**Hidayet**' dede bir pusula çıkardı: doğrusu budur, deyip doğru yolu **gösterdi**.
+
+id 132 L4 | Tevekkele (تَوَكَّلَ) = Güvendi / bağlandı | KW: Tevekkül | STORY: İp uzundu; çocuk **tevekkül** etti ve kendini **güvendiği** ustaya bıraktı.
+
+id 133 L4 | Harreme (حَرَّمَ) = Haram kıldı | KW: Haram | STORY: Baba masaya '**Haram** olsun!' deyince sofradaki o yemek **yasak** oldu: herkes dikkat çekti.
+
+id 134 L4 | Mâte (مَاتَ) = Öldü | KW: Meyit | STORY: Yaşlı çınar fırtınada devrildi; bahçıvan '**meyit** gibi yere serildi' dedi: her şeyin bir ömrü var.
+
+id 135 L4 | Buşşire (بُشِّرَ) = Müjde aldı | KW: Müjde | STORY: Baba kapıda '**Müjde** var!' diye bağırdı; oğlunun işe girdiğini hemen **müjdeledi**.
+
+id 136 L4 | Radıye (رَضِيَ) = Razı oldu | KW: Rıza | STORY: Çocuğu okuldan almak için öğretmene **rıza** gösterdi: **razı** olduğunda gülümsedi.
+
+id 137 L4 | Hezine (حَزِنَ) = Üzüldü | KW: Hüzün | STORY: Yağmur camda **hüzün** resmetti; kaybettiği oyunu **üzüldü** ama toparladı.
+
+id 138 L4 | Heşere (حَشَرَ) = Toplandı | KW: Mahşer | STORY: Kazaydı, herkes **mahşer** gibi meydana **toplandı**; dayanışma sahne oldu.
+
+id 139 L4 | Neccâ (نَجَّىٰ) = Kurtardı | KW: Neccar | STORY: **Neccar** amca odunu tırnaklarıyla çekip **kurtardı**: zor durumdan çıkarmak da böyle olur.
+
+id 140 L4 | Redde (رَدَّ) = İtiraz etti / çevirdi | KW: Red | STORY: Dilekçe kapıda **red** edildi; herkes beklerken onu **geri çevirdiler**.
+
+id 141 L4 | Ihtelefe (اِخْتَلَفَ) = Ayrıldı / ihtilaf oldu | KW: İhtilaf | STORY: Karargâhta **ihtilaf** çıktı; ekibin yarısı bir yöne, yarısı öteye **ayrıldı**.
+
+id 142 L4 | Zehebe (ذَهَبَ) = Gitti / yok oldu | KW: Zehir | STORY: **Zehir** gibi acı ama etkisi çabuk **yok oldu**: dertler de böyle geçer.
+
+id 143 L4 | Secede (سَجَدَ) = Secde etti | KW: Secde | STORY: Namazda alnını yere koydu; **secde** etti ve kalbi **yatıştı**.
+
+id 144 L4 | Nesiye (نَسِيَ) = Unuttu | KW: Nisyan | STORY:  **Nisyan** kapıda: 'Unuttum!' dedi; anahtarını da **unutmuş**. Beyin bazen süzgeçtir.
+
+id 145 L4 | İbtegâ (اِبْتَغَىٰ) = Aradı / istedi | KW: İbte | STORY: Kayıp ilanını gören amca '**ibte**na ettim de buldum' dercesine cüzdanını **aradı**, en sonunda yerde buldu.
+
+id 146 L4 | E'râzı (أَعْرَضَ) = Yüz çevirdi | KW: Erzurum | STORY: Davet'e 'Hayır!' deyip **yüz çevirdi**; yolcolduğu gibi arkasına bakmadan **Erzurum** yolunu tuttu.
+
+id 147 L4 | Kefâ (كَفَىٰ) = Yetti / kâfi geldi | KW: Kâfi | STORY: Cüzdanını açtı; içindeki para bakımına tam **kâfi** geldi: 'Bu yetti' dedi, rahatladı.
+
+id 148 L4 | Nehâ (نَهَىٰ) = Yasakladı | KW: Nehir | STORY: Çocuk sahilde koşarken annesi 'Suya girmek **yasak**!' dedi; çocuğun yüzü **nehir** kenarı kumu gibi oldu.
+
+id 149 L4 | Nefe'a (نَفَعَ) = Cevap verdi | KW: İcabet | STORY: Çağrıya **icabet** etti; soruya hemen **cevap** verdi.
+
+id 150 L4 | Lebise (لَبِثَ) = Bekledi / kaldı | KW: Lebis | STORY: Vapur kalkmadan son üç dakika: iskelede **lebis** kalmış gibi bekledi; 'Biraz daha **bekledim**, yetiştirdim.
+
+id 151 L4 | Ebsara (أَبْصَرَ) = Düzeltti / iyileştirdi | KW: Islahat | STORY: **Islahat** geldi: bozulan sistemi **düzelttiler**. Onarmak, yıkmaktan yeğdir.
+
+id 152 L4 | İsticebe (اِسْتَجَابَ) = Cevap verdi | KW: İcabet | STORY: Çağrıya **icabet** etti; soruya hemen **cevap** verdi.
+
+id 153 L4 | Esbeha (أَصْبَحَ) = Yükseltti | KW: Rütbe | STORY: **Rütbe** alan asker omuzdaki yıldızı yukarı **taşıdı**: terfi, yükseliştir.
+
+id 154 L4 | Eslahe (أَصْلَحَ) = Hizmete sundu / boyun eğdirdi | KW: Sefer | STORY:  **Sefer** yolda atın gücünü **hizmete** sundu; kontrol, amaçtır.
+
+id 155 L4 | Ezâka (أَذَاقَ) = Tattırdı | KW: Zevk | STORY: Annesi lokmayı **zevk**le **tattırdı**; tadı damağında kaldı.
+
+id 156 L4 | Refea (رَفَعَ) = Yükseltti | KW: Refe | STORY: Barfiks sehpasını **refe** yaptırmış gibi **yükseltti**; terfi haberi üzerine sevinçten zıpladı.
+
+id 157 L4 | Sehhare (سَخَّرَ) = Armağan etti | KW: Vehbi | STORY: **Vehbi** amca her yıl bayramda torunlarına kitap **armağan eder**; hediye, sevginin zarfıdır.
+
+id 158 L4 | Eslame (أَسْلَمَ) = Teslim oldu / boyun eğdi | KW: Teslim | STORY: Şaşkın çocuk hatasını kabul edip **teslim** oldu; Allah'a **eslem** olarak gönül rahatlığına erdi.
+
+id 159 L4 | Mekere (مَكَرَ) = Tuzak kurdu | KW: Makara | STORY: Kurnaz tilki **makara** gibi bir tuzak **kurdu**; ama sonunda kendi kuyusuna düştü.
+
+id 160 L4 | Vehebe (وَهَبَ) = Bağışladı / hediye etti | KW: Vehbi | STORY: **Vehbi** amca her yıl bayramda torunlarına kitap **bağışlar**; hediye, sevenlerin dilidir.
+
+id 161 L5 | Ehsene (أَحْسَنَ) = Güzel yaptı / iyilik etti | KW: İhsan | STORY: **İhsan** budur: iyi yap, daha iyisini yap. Ressam tuvali güzelleştirdi, jüri hayran kaldı.
+
+id 162 L5 | İşterâ (اِشْتَرَىٰ) = Satın aldı | KW: İşter | STORY: Vitrindeki saat 'al beni' dedi sanki; Ali onu **işter** gibi **satın aldı**, cüzdanı boşaldı ama keyfi yerinde.
+
+id 163 L5 | Keteme (كَتَمَ) = Gizledi / sakladı | KW: Katkı | STORY: Sürpriz partiyi sakladı; pastanın **katkı**sını **gizledi** ama kokusunu değil.
+
+id 164 L5 | Meşâ (مَشَىٰ) = Yürüdü | KW: Meşk | STORY: Hattat her sabah **meşk** yapar gibi parkta **yürüdü**; adımları düz çizgi gibi dosdoğruydu.
+
+id 165 L5 | Emâte (أَمَاتَ) = Güvende hissetti | KW: Emin | STORY: Kapıyı kilitledi, '**İçim **emin**' dedi; güven duygusu, uykunun en tatlısıdır.
+
+id 166 L5 | Üstehzie (اُسْتُهْزِئَ) = Sınandı | KW: İmtihan | STORY: **İmtihan** sabahı elini yıkadı, dua etti: her sınav bir **deneme**dir.
+
+id 167 L5 | Vazaa (وَضَعَ) = Hak oldu / gerçekleşti | KW: Hakikat | STORY: **Hakikat** ortaya çıktı: söylediği **hak** olmuştu.
+
+id 168 L5 | Emine (أَمِنَ) = Helal kıldı | KW: Ehli | STORY: **Ehli** olmadığı işe girmeyi helal görmedi: yetkinlik önce gelir.
+
+id 169 L5 | Belev (بَلَوْا۟) = Sınandı | KW: Bilmece | STORY: İmtihan sabahı çocuğa zor bir **bilmece** soruldu: her soru bir **imtihan**dır, çözen kazanır.
+
+id 170 L5 | Hakka (حَقَّ) = Gerçekleşti / hak oldu | KW: Hakikat | STORY: Tahmin ettiği gibi sınava girdi; **hakikat** ortaya çıktı, söylediği **hak** olmuştu.
+
+id 171 L5 | Ehalle (أَحَلَّ) = Helal kıldı / açtı | KW: Ehli | STORY: Kapıyı **ehli** olmayan açmadı; anahtar sahibi gelip kilidi açtı, kapıyı **helal** etti.
+
+id 172 L5 | Sebeka (سَبَقَ) = Önden gitti / geçti | KW: Sebap | STORY: Yarışta **sebep** hazırlığı erken biten önden **gitti**; herkes ona yetişmeye çalıştı.
+
+id 173 L5 | Seâ (سَعَىٰ) = Çalıştı / çaba harcadı | KW: Sevgi | STORY: **Sevgi** emektir: annesi için her gün biraz daha **çalıştı**, karşılığını gülüşünde buldu.
+
+id 174 L5 | E'adde (أَعَدَّ) = Yemin etti | KW: Kaside | STORY: **Kaside** okuyan şair, sözüne **yemin** edercesine and içti.
+
+id 175 L5 | Arafe (عَرَفَ) = Tanıdı / bildi | KW: İrfan | STORY: **İrfan**lı nine kapı sesinden kim geldiğini **tanır**; yıllar insana kem göz katmıştır.
+
+id 176 L5 | Teâlâ (تَعَالَىٰ) = Yüceldi / aşıp geçti | KW: Teala | STORY: Balon **Teala** tepesine doğru **yükseldi**; herkes yukarı bakakladı, aşıp geçti bulutları.
+
+id 177 L5 | Ekseme (أَقْسَمَ) = Yemin etti | KW: Kasem | STORY: Hukuk dersinde öğrendiler: yemin ettirmeye 'kasem' denir. '**Kasem** etti, doğruları söyleyeceğine **yemin etti**' dede güldü.
+
+id 178 L5 | Kassâ (قَصَّ) = Anlattı / anlattı durdu | KW: Kasap | STORY: **Kasap** amca tezgâh başında günün olaylarını **anlattı**; herkes dinlerken güldü.
+
+id 179 L5 | Kellemme (كَلَّمَ) = Acele etti | KW: Acele | STORY: **Acele** eden sofrayı döktü: 'Sabreden dermiş gibi acele etme!'
+
+id 180 L5 | Enşee (أَنْشَأَ) = Yarattı / var etti | KW: Enşa | STORY: Boş kağıda çizdi çizdi, bir kale **var etti**: çocuk, resmiyle dünyaya **enşâ** etti yeni bir şey.
+
+id 181 L5 | Yedurru (يَضُرَّ) = Zarar verdi | KW: Zarar | STORY: Sigara her nefeste **zarar** verir: zararlı olan, bırakmayı öğrenmektir.
+
+id 182 L5 | İsti'cele (اِسْتَعْجَلَ) = Acele etti | KW: Acele | STORY: **Acele** eden çayırı biçtikçe döktü; sabreden ise en güzel çiçekleri topladı.
+
+id 183 L5 | Yefkehu (يَفْقَهُ) = Anladı / kavradı | KW: Fıkıh | STORY: **Fıkıh** hocası konuyu sadeleştirince herkes **kavradı**; anlamak, içselleştirmektir.
+
+id 184 L5 | Nefehe (نَفَخَ) = Üfledi | KW: Nefes | STORY: Mumları üfleyerek söndürdü: her **nefes**, küçük bir **üfleme**dir.
+
+id 185 L5 | Tebeyyene (تَبَيَّنَ) = Aydınlandı / anlaşıldı | KW: Beyan | STORY: Şüphe sis gibi dağıldı; açıklama yapıldı, her şey **beyan** olundu ve gerçek **aydınlandı**.
+
+id 186 L5 | Ühfiye (أُخْفِيَ) = Gizlendi / örtüldü | KW: Hafi | STORY: **Hafi** kalan gerçek sonunda ortaya çıktı: gizli kalan her şey bir gün görünür.
+
+id 187 L5 | Zükkire (ذُكِّرَ) = Hatırlatıldı | KW: Zikir | STORY: Tespih çekip her seste bir anış: **zikir**, unutan kalbi **hatırlatır**.
+
+id 188 L5 | Eserre (أَسَرَّ) = Gizlice katıldı | KW: Sersem | STORY: Sinema salonunda **sersem** gibi oturan adam aslında gizli misafirdi: sırrını kimseye söylemeden gizlice katıldı.
+
+id 189 L5 | Âde (عَادَ) = Geri döndü | KW: Adet | STORY: Her sene **âdet** olduğu gibi köye **geri döndü**: dönüş, köklerdedir.
+
+id 190 L5 | Üiide (أُعِيدَ) = İade edildi / döndürüldü | KW: İade | STORY: Yanlış gelen paket kasada **iade** edildi; gönderen kargoyu geri aldı.
+
+id 191 L6 | Mettea (مَتَّعَ) = Ödedi / eksiksiz verdi | KW: Vefa | STORY: Emekli olduktan sonra şirket primini **vefa** ile **ödedi**; son kuruşuna kadar hakkını verdi.
+
+id 192 L6 | Emseke (أَمْسَكَ) = Tutup alıkoydu | KW: Emseme | STORY: Topu elinde **alıkoyan** kaleci '!**Emse** onu!' diye bağırdı; kimse gidemedi. **Tutup alıkoydu** işte.
+
+id 193 L6 | Ni'me (نِعْمَ) = Nimet verdi / ikram etti | KW: Nimet | STORY: Sofra **nimet**le doldu; nine misafire en güzel lokmayı **ikram etti**: bereket paylaşınca çoğalır.
+
+id 194 L6 | Veffâ (وَفَّىٰ) = Bildirdi / gösterdi | KW: Dedektif | STORY: **Dedektif** ipuçlarını topladı; parmak izi failleri **bildirdi**. Sır artık gizli kalmadı.
+
+id 195 L6 | Evfâ (أَوْفَىٰ) = Eksiksiz ödedi / vefâ etti | KW: Vefâ | STORY: Şirket emekliye son primini **vefâ** ile **eksiksiz ödedi**; verilen söz, son kuruşuna kadar tutuldu.
+
+id 196 L6 | Ehâta (أَحَاطَ) = Kuşattı / sardı | KW: Hâta | STORY: Sabah sisi vadiyi **kuşattı**; '**hâta** gibi her yanı sardı' dedi çoban, güneşi bekledi.
+
+id 197 L6 | Edrâ (أَدْرَىٰ) = Haber verdi | KW: Deri | STORY:  '**Deri**ni yakan!' cümlesini duyan makine deri ustasına durumu **haber verdi**: haber deriden hızlıydı.
+
+id 198 L6 | Üğrıka (أُغْرِقَ) = Saptırdı | KW: Eğri | STORY: Bozuk tabela yolcuları **eğri** yola **saptırdı**; rehber doğruya çevirdi.
+
+id 199 L6 | Fassale (فَصَّلَ) = Ayrıntılarıyla anlattı | KW: Fasl | STORY: Kitaptaki her bölüm bir '**fasl**'dır; yazar hikayeyi bölüm bölüm **ayrıntılarıyla anlattı**.
+
+id 200 L6 | Faddale (فَضَّلَ) = Üstün kıldı | KW: Fazlı | STORY:  '**Fazlı** abi kardeşinden hem büyük hem akıllıydı; yaşça da **üstün kıldı** onu.
+
+id 201 L6 | Yetefekkeru (يَتَفَكَّرُ) = Derin düşünür | KW: Fikir | STORY: Kafedeki adam her ' **fikir** ' dediğinde saatlerce **derin düşünür**; kafası asla durmaz.
+
+id 202 L6 | İnkalebe (اِنْقَلَبَ) = İstedi / arzu etti | KW: Vedat | STORY: **Vedat** bey gizli gizli **istedi**: bir gün o işi mutlaka yapacağını söyledi.
+
+id 203 L6 | Kerihe (كَرِهَ) = Nefret etti | KW: Kireç | STORY: Boyacı **kireç** kokusundan **nefret etti**; burnunu kısıp hızlı hızlı işini bitirdi.
+
+id 204 L6 | En'ame (أَنْعَمَ) = Nimetlendirip gezdirdi | KW: Neşat | STORY: Baba yeni alınan bisikletle oğlunu **neşat**la gezdirdi: **nimet** paylaştıkça güzel.
+
+id 205 L6 | Vedde (وَدَّ) = İstedi / arzu etti | KW: Veddi | STORY: **Veddi**'nin tek dileği vardı: büyüyünce pilot olmak için gece gündüz **isteyip** çalıştı.
+
+id 206 L6 | Üfikе (أُفِكَ) = İğfal edildi | KW: Fıkra | STORY: **Fıkra** okurken kanmış; gazetedeki yalan habere kanıp **iğfal edilmiş**.
+
+id 207 L6 | Besata (بَسَطَ) = Zarar etti / kaybetti | KW: Zarar | STORY: Borsada son **zarar**ını da alınca pes etti; '**zarar**ın kapanmayınca yenisi gelir' öğrendi.
+
+id 208 L6 | Etmeme (أَتْمَمَ) = Yolculuk etti | KW: Sefer | STORY:  '**Sefer** vakti geldi' dedi rehber; kervan Mekke'ye doğru **yolculuk etti**.
+
+id 209 L6 | Hasire (خَسِرَ) = Açtı / fethetti | KW: Fatura | STORY: Ay sonu **fatura** zarfını kesip **açtı**; kilitli zarfın içinde sürpriz: borç sıfırlanmıştı.
+
+id 210 L6 | İstimea (اِسْتَمَعَ) = Dinledi | KW: İstima | STORY: Müzik dersi **istima** saatiydi; çocuklar kulaklıkla sayıları **dinledi**, ritme uymayı öğrendi.
+
+id 211 L6 | Sâre (سَارَ) = Yolculuk etti | KW: Sefer | STORY: '**Sefer** vakti geldi' dedi rehber; kervan yola **yürüdü**, yıldızlar yol gösterdi.
+
+id 212 L6 | Fetehe (فَتَحَ) = Açtı / fethetti | KW: Fethiye | STORY: Yelkenli **Fethiye** koyunu **fethetti**: açılan zarfta tatil biletini **açtı**, sevinçti.
+
+id 213 L6 | Ferihе (فَرِحَ) = Sevindi / neşelendi | KW: Ferah | STORY: Bahar geldi ev **ferah**ladı; paketi görünce çocuk **sevindi**, neşeyle zıpladı.
+
+id 214 L6 | Kaddere (قَدَّرَ) = Takdir etti / ölçtü | KW: Kader | STORY: '**Kader**ini kendin yazarsın' dedi nine; her emek **ölçü**lüp **takdir** ile karşılık bulur.
+
+id 215 L6 | Karae (قَرَأَ) = Okudu | KW: Kırkambar | STORY: Bilge kişi '**Kırkambar** masalı'nı sesli **okudu**; çocuklar büyülenmiş gibi dinledi.
+
+id 216 L6 | Menne (مَنَّ) = Kerem gösterdi | KW: Menne | STORY:  '**Menn**et senden kalsın' dediler; kuru fasulyeyi kimseye göstermeden **kerem gösterdi**.
+
+id 217 L6 | Enbete (أَنْبَتَ) = Bitirdi | KW: Nebe | STORY: Büyük '**nebe**' — büyük haberi duyurdu: müjdeyi bitirdi, işi **bitirdi**.
+
+id 218 L6 | İntehâ (اِنْتَهَىٰ) = Geciktirdi / erteledi | KW: Ehliyatsız | STORY: Trafikte '**ehliyatsız** araç' durduruldu; polis ceza yazıp yolculuğu **geciktirdi**.
+
+id 219 L6 | Hâcere (هَاجَرَ) = Göç etti / taşındı | KW: Hicret | STORY: Köyden şehre **hicret** eden aile yol boyunca eski günleri **anlattı**; yurt değiştirmek, yeni umutla başlar.
+
+id 220 L6 | Vekâ (وَقَىٰ) = Korudu / siper etti | KW: Vakıf | STORY: Şehrin eski çınarı **vakıf** ağacıydı; herkes onu **korudu**, gölgesinde serinledi.
+
+id 221 L7 | Ehhare (أَخَّرَ) = Geciktirdi / erteledi | KW: Ehliyat | STORY: Karnesi geç geldi; baba ödülü **ehliyat** gibi **geciktirdi** ama verdi: bekleyen kıymetlenir.
+
+id 222 L7 | Ûziye (أُوذِيَ) = Ezâ gördü / incindi | KW: Eziyet | STORY: '**Eziyet** etmeyin' dedi nine; incinen torununa sarılıp **ezâ**sını dindirdi.
+
+id 223 L7 | Yübdî (يُبْدِي) = Ortaya çıkardı / gösterdi | KW: Beden | STORY: Ayna, gururunu **beden** diliyle **ortaya çıkardı**; dik duruş her şeyi anlatıyordu.
+
+id 224 L7 | Etbea (أَتْبَعَ) = Tâbi etti / uydurdu | KW: Tabi | STORY: '**Tabi** ol' diyen rehber önde yürüdü; grup sıraya girdi ve onu **takip etti**.
+
+id 225 L7 | Sekene (سَكَنَ) = Yerleşti / durdu | KW: İskân | STORY: Depremzedeler yeni sitelere **iskân** edildi; hayatları yavaş yavaş **yerleşti**.
+
+id 226 L7 | Şeribe (شَرِبَ) = Saldırdı / tecavüz etti | KW: Eti | STORY: Komşunun kedisi bahçeye girdi; horoz **eti** kapıp kaçtı: saldırgan, başkasının hakkına **saldırdı**.
+
+id 227 L7 | Sadaka (صَدَقَ) = Doğru dedi / tasdik etti | KW: Sadakat | STORY: '**Sadakat** yıldönümü' kutlamasında eşini **doğruladı**: 'Yıllardır bana sadıktır' dedi.
+
+id 228 L7 | Sanaa (صَنَعَ) = Yaptı | KW: Sınai | STORY:  '**Sınai** kalkınma' dedi hocası: fabrikada ne **yaptıysan** kalkınmadır. Sanaa da budur: eline iş almak.
+
+id 229 L7 | İ'tedâ (اِعْتَدَىٰ) = Saldırdı / sınırı aştı | KW: Etiden | STORY: Komşunun kedisi bahçeye girdi; horoz **etiden** öteye **saldırdı** kendini: sınır tanımaz oldu.
+
+id 230 L7 | Eğrâ (أَغْرَىٰ) = Kışkırttı / saptırdı | KW: Eğri | STORY: '**Eğri** yola saptırma beni' dedi çocuk; arkadaşı şakaya koydu ama o direndi.
+
+id 231 L7 | Ğelebe (غَلَبَ) = Galip geldi | KW: Galeb | STORY: Oyunu kazanan '**Galeb**' oldu; herkes ona saygı gösterdi, çünkü **galip geldi**.
+
+id 232 L7 | Eğnâ (أَغْنَىٰ) = Zengin etti | KW: Eğnede | STORY: '**Eğnede** para yok ama gönül zengin' dedi nine; kimseyi asla **zengin etmedi** cimrilik.
+
+id 233 L7 | Efsede (أَفْسَدَ) = Bozdu | KW: Fesat | STORY:  '**Fesat** çıkaran komşu tüm mahalleyi **bozdu**; barış yerine kavga kaldı.
+
+id 234 L7 | Ve'aze (وَعَظَ) = Öğüt verdi | KW: Vasiyet | STORY: Dede **vasiyet**ini okudu: **öğüt**ü tek cümleydi — doğruyu söyleyin, emanete hıyanet etmeyin.
+
+id 235 L7 | Ehlefe (أَخْلَفَ) = Sözünden döndü / ihlal etti | KW: Halef | STORY: Kontratı imzalayan firma **halef**i gibi davrandı: sözünden döndü, cezayı kabul etti.
+
+id 236 L7 | Sarafе (صَرَفَ) = Sözünden döndü / ihlal etti | KW: Halef | STORY: Kontratı imzalayan firma sözünü tutmadı: **halef**ine ihlal mirası kaldı, cezayı kabul etti.
+
+id 237 L7 | E'tеdеt (أَعْتَدَتْ) = Hazırladı | KW: I'tad | STORY: Sınav öncesi '**I'tad** yapalım' dedi öğretmen; herkes tekrarı **hazırladı**, hazır oldular.
+
+id 238 L7 | Adelе (عَدَلَ) = Saptı / eğildi | KW: Adi | STORY:  '**Adi** davranıştan kaçın; adaletten **sapma**, eğilme doğruya değil.
+
+id 239 L7 | Keşefе (كَشَفَ) = Kaldırdı / giderdi | KW: Kaşif | STORY:  '**Kaşif** basmakalıp duvarları; her sırrı **kaldırdı** ortaya.
+
+id 240 L7 | Kеffеrе (كَفَّرَ) = Örttü / kefaret etti | KW: Kefaret | STORY: Hatayı anlayınca **kefaret**ini ödedi: kötülüğüyle kapladığını iyilikle **örttü**.
+
+id 241 L7 | Lekiye (لَقِيَ) = Karşılaştı / rastladı | KW: Lokma | STORY: '**Lokma** dağıtımında' esnaf ile **karşılaştı**; sıcak tatlı, kalbe dokundu.
+
+id 242 L7 | Nеkеhе (نَكَحَ) = Evlendi | KW: Nikahta | STORY: **Nikahta** kalpler birleşti; dua ile **evlendi**, yuva kuruldu.
+
+id 243 L7 | Ebâ (أَبَىٰ) = Baş çevirdi | KW: Abi | STORY:  '**Abi** dedim, al şu işi!' dedi ama adam **baş çevirdi**: istemedi.
+
+id 244 L7 | Tеrеbbеsе (تَرَبَّصَ) = Gözetledi / bekledi | KW: Tetikte | STORY:  '**Tetikte** bekleyen bekçi', kapıyı **gözetledi**; bir hareket duyunca püfür püfür yürüdü.
+
+id 245 L7 | Zеаmе (زَعَمَ) = İdda etti | KW: Zan | STORY:  '**Zan** altında' dedi mahkeme: kimse kanıtsız **iddia etti** mi, kanıt isteriz.
+
+id 246 L7 | Esmea (أَسْمَعَ) = Güçlendirdi / sağladı | KW: Makam | STORY: Yeni şirket **makam**ını güçlendirdi: koltuk sağlam, yetki tam, sorumluluk ağırdı.
+
+id 247 L7 | Sevvâ (سَوَّىٰ) = Miras aldı | KW: Veraset | STORY: **Veraset** ilamı geldi; torun dedesinden evi **miras aldı**.
+
+id 248 L7 | Yeslâ (يَصْلَىٰ) = Miras aldı | KW: Veraset | STORY: **Veraset** ilamı geldi; torun dedesinden evi **miras aldı**.
+
+id 249 L7 | Et'ame (أَطْعَمَ) = Yedirdi | KW: Etli | STORY:  '**Etli** pilav misafire yedirilir' deyip komşusuna **yedirdi**; tabak sofranın ortasında açtı.
+
+id 250 L7 | Ğaşiye (غَشِيَ) = İzin aldı / soru sordu | KW: İzin | STORY: Okul gezisi için müdürden **izin** aldı; kapıyı kimseye çaldırmadı, kendisi sordu.
+
+id 251 L8 | Medde (مَدَّ) = İnkar etti / bilmedi | KW: Cehd | STORY:  '**Cehd** etmene rağmen sırrı saklayamadın' dedi dedektif; şüpheli her şeyi **inkâr etti**, kanıt konuştu.
+
+id 252 L8 | Mekkene (مَكَّنَ) = Yurt verdi / sağlam kıldı | KW: Makam | STORY: Şehirdeki en sağlam bina '**makam**' binasıydı; sultan oraya yerleşti, oraya **yurt verdi**.
+
+id 253 L8 | Verisе (وَرِثَ) = Miras aldı | KW: Veraset | STORY:  '**Veraset** ilamını alan çocuk, dedesinden evi **miras aldı**.
+
+id 254 L8 | Yesifу (يَصِفُ) = Sayıp anlatır / betimler | KW: Vasıf | STORY: İlan metni '**vasıf** listesi'ni tek tek **betimler**: renk, boy, numara.
+
+id 255 L8 | İstezene (اِسْتَذَنَ) = Ezâ verdi | KW: Ezâ | STORY: Ağır sözleriyle kardeşine **ezâ** verdi; pişman olup özür diledi, incinmiş gönül yumuşadı.
+
+id 256 L8 | Bedee (بَدَأَ) = Başladı | KW: Bedel | STORY:  '**Bedel**ini ödemekle her iş **başlar**: bilet yoksa maç yok.
+
+id 257 L8 | Cehedе (جَحَدَ) = Yedi (safına geçti) | KW: Hadım | STORY: Eski serviceperson **hadım** gibi görevine bağlıydı; ekibe **katıldı**, hiçe indi gururu.
+
+id 258 L8 | Habıta (حَبِطَ) = Bastı / baskı yaptı | KW: Hacız | STORY: Kredi **haciz** haberi kapıya geldi; borcunu kapatıp **baskı**dan kurtuldu.
+
+id 259 L8 | Hâccе (حَاجَّ) = Çekişti / tartıştı | KW: Hiciv | STORY: Yazar rakibini **hicvetti**, söz savaşı başladı: **çekişti** durdular.
+
+id 260 L8 | Yehzerу (يَحْذَرُ) = Yemin etti | KW: Halef | STORY: Bayram sabahı **halef** gibi and içti: 'Bir daha asla!' dedi, sözünü tuttu.
+
+id 261 L8 | Halefе (حَلَفَ) = Yığıldı / serildi | KW: Har | STORY: '**Har** olduğum yerde' dedi güreşçi; rakip karşısında dizlerinin üstüne **serildi**.
+
+id 262 L8 | Harrа (خَرَّ) = Utandırdı / rezil etti | KW: Hızar | STORY: '**Hızar** gibi ağzından yılan akıttı' dedirten dedikoducu; kimseyi **utandırmadan** duramıyordu.
+
+id 263 L8 | Ehzâ (أَخْزَىٰ) = Rezil etti | KW: Haz | STORY:  '**Haz**ına dokundu' dediler: arkadaşının önünde **rezil etti**.
+
+id 264 L8 | Tedrî (تَدْرِى) = Saflığını artırdı / temizledi | KW: Zekât | STORY: **Zekât**ını verdi; malı **temizlendi**, kalbi büyüdü.
+
+id 265 L8 | Zekkâ (زَكَّىٰ) = Arıttı / arındı | KW: Zekat | STORY:  '**Zekat** verince mal arındı'; cüzdan hafifledi, gönlü rahatladı — **arıttı** kendini.
+
+id 266 L8 | Sekâ (سَقَىٰ) = Yürüdü / ilerledi | KW: Seluk | STORY: **Seluk** Yolu boyunca kervan **ilerledi**; taş taş yol kat edildi.
+
+id 267 L8 | Selekе (سَلَكَ) = Yol tuttu | KW: Sülük | STORY:  '**Sülük** gibi yola yapıştı; doğru yolu tuttu, kendi yoluna **girdi**.
+
+id 268 L8 | Isıfâ (اِصْطَفَىٰ) = Seçkinleştirdi | KW: Asıf | STORY:  '**Asıf** seçilmiş armut; bahçıvan en iyileri **seçkinleştirdi**, gerisini bıraktı.
+
+id 269 L8 | Sellâ (صَلَّىٰ) = Namaz kıldı | KW: Salat | STORY:  '**Salat** vakti geldi; imam cemaate kıldırdı, herkes **namaz kıldı**.
+
+id 270 L8 | Tağâ (طَغَىٰ) = Azdı | KW: Tağut | STORY:  '**Tağut**a uymak, haddini aşmaktır: kim sınırları geçerse **azdı**.
+
+id 271 L8 | E'lеnе (أَعْلَنَ) = İlan etti | KW: İlan | STORY: Kapıya asılan **ilan** haberi **açıkladı**: yarın su kesintisi olacak.
+
+id 272 L8 | Kutıа (قُطِعَ) = Pare pare kesti | KW: Kıta | STORY: Şair şiiri **kıta**lara böldü; dörtlük dörtlük **kesti**, her dize bir mesaj taşıdı.
+
+id 273 L8 | Kattaа (قَطَّعَ) = Yakînen bilir | KW: Yakın | STORY: En **yakın** arkadaşının sesini gözü kapalı tanır; kalbi şüphesiz **yakînen bilir**.
+
+id 274 L8 | Kaadе (قَعَدَ) = Ortaya çıktı | KW: Bedava | STORY: Vitrindeki '**bedava**' tabelasına kanıp girdi; kasada gerçek yüzü **ortaya çıktı**: her şey ücretliymiş.
+
+id 275 L8 | Menea (مَنَعَ) = Baktı / göz önüne alındı | KW: Nazar | STORY: **Nazar** boncuğu kapıya asıldı; gelen geçen herkes o gözle **bakıldı**.
+
+id 276 L8 | Yünzerу (يُنْظَرُ) = Giderdi, yok etti | KW: Zehir | STORY: Panzehir ekmeği '**zehir**i **giderdi**'; şiddetli ağrısı bir anda **yok oldu**.
+
+id 277 L8 | Eversе (أَوْرَثَ) = Alay etti | KW: Seher | STORY: **Seher** vakti kalkıp garip maskeler yapan çocuklar gün boyu başkalarıyla **alay etti**; akşam tek başına kaldı.
+
+id 278 L8 | Vakaa (وَقَعَ) = Damgasını vurdu | KW: Tabiat | STORY: **Tabiat**, dağların yüzüne kendi damgasını **vurdu**; her tepe ayrı bir desen.
+
+id 279 L8 | Yûkınu (يُوقِنُ) = Yakın bilir / inandı | KW: Yakin | STORY:  '**Yakin** — yakınen inanmak' dedi nine: 'Görmesem de **inandı**m'.
+
+id 280 L8 | Bedâ (بَدَا) = Göründü / ortaya çıktı | KW: Bedahet | STORY:  '**Bedahet**en belli' dedi öğretmen: cevap gizli değil, **ortaya çıktı** zaten.
+
+id 281 L9 | Benâ (بَنَىٰ) = İnşa etti | KW: Bina | STORY: '**Bina** ustası temeli attı; yüksek gökdeleni tek tek **inşa etti**.' diye anlattı dede.
+
+id 282 L9 | Ezhebе (أَذْهَبَ) = Götürüp yok etti | KW: Zehir | STORY:  '**Zehir**li fare yayıldı: Sülün dadanından birkaç **götürüp yok etti**.
+
+id 283 L9 | Sehirе (سَخِرَ) = Alay etti | KW: Seker | STORY:  '**Seker** gibi tatlı konuştu, sonra koca çınarı alay etti: **alay etmeye** doyamadı.
+
+id 284 L9 | Tabıа (طَبَعَ) = Giyindi / karıştırdı | KW: Leblebi | STORY: **Leblebi** çuvalını kafasına geçirdi; kim ne **giydi** belli değil, her şey **karıştı**.
+
+id 285 L9 | E'cebe (أَعْجَبَ) = Beğendirdi | KW: Acep | STORY:  '**Acep** nasıl yapıldı?' diye düşündü; yeni oyuncak ona **beğendirdi** kendini: hayran kaldı.
+
+id 286 L9 | Aradа (عَرَضَ) = Arz etti / sundu | KW: Arza | STORY:  '**Arza** çıkan ürünü bütün köy gördü; tüccar malını **arz etti**, sundu herkese.
+
+id 287 L9 | Âhede (عَاهَدَ) = Ahit etti | KW: Ahit | STORY:  '**Ahit**leşmek dedikleri budur: iki dost sözleşti, birbirine **ahit etti**.
+
+id 288 L9 | Yakrabу (يَقْرَبُ) = Zayi etti | KW: Zayi | STORY: Sınavdan önceki geceyi maç izleyerek **zayi** etti; sabah **zayi** olan vakti aradı taradı.
+
+id 289 L9 | Kezabе (كَذَبَ) = Bıraktı, boşadı | KW: Talak | STORY: '**Talak** nedir?' diye sorduğunda dedesi '**boşamak** demek; Kuranda suresi bile var' dedi.
+
+id 290 L9 | Lebesе (لَبَسَ) = Giydi / karıştırdı | KW: Lebus | STORY:  '**Lebus** olan bir iş gibi: ipucu **karıştırdı**, gerçek saklandı.
+
+id 291 L9 | Temettaa (تَمَتَّعَ) = Faydalandı | KW: Meta | STORY:  '**Meta** indirimini kaçırdım; yakalayan **faydalandı**, stok tükendi.
+
+id 292 L9 | Enâbе (أَنَابَ) = Dönüp yöneldi | KW: Enab | STORY:  '**Enab**den şaraba giden yol: üzüm dönüşmüştür; adam da pişman olup **dönüp yöneldi** Rabbine.
+
+id 293 L9 | Sеrrаfе (صَرَّفَ) = Çeşitlendirdi | KW: Sarraf | STORY:  '**Sarraf** altını ayırt eder; para türlerini **çeşitlendirdi**, doğruyunu seçti.
+
+id 294 L9 | Edâa (أَضَاعَ) = Dosdoğru durdu | KW: İstikamet | STORY: Navigasyon '**istikamet**' dedi; sürücü şeridinde dosdoğru **durdu**, sapmadı.
+
+id 295 L9 | Tallakе (طَلَّقَ) = Boşadı | KW: Talak | STORY:  '**Talak** başında' denince mahkeme anlar: evlilik **boşanma** ile son buldu.
+
+id 296 L9 | Zaharе (ظَهَرَ) = Geçti, uğradı | KW: Mermer | STORY: **Mermer** merdivenlerden geçerken her katın kapısından selamla **uğradı**.
+
+id 297 L9 | Fesakе (فَسَقَ) = Attı, fırlattı | KW: Nane | STORY: Limonataya **nane** yapraklarını **attı**; serinlik bardakta **fırladı**.
+
+id 298 L9 | Fatarе (فَطَرَ) = Çekip aldı, çıkardı | KW: Nezaket | STORY: **Nezaket**le mikrofonu elinden **çekip aldı**; söz sırası artık ondaydı.
+
+id 299 L9 | Tekabbele (تَقَبَّلَ) = Ulaşır, erişir | KW: Yasemin | STORY: Penceredeki **yasemin** kokusu odanın en ucuna bile **ulaştı**.
+
+id 300 L9 | İstekâme (اِسْتَقَامَ) = Dosdoğru durdu | KW: Istikamet | STORY:  '**Istikamet** Tut'an yoldur: GPS 'yön: kuzey' dedi; adam dosdoğru **yolunda durdu**.
+
+id 301 L9 | Emeddе (أَمَدَّ) = Uzadı | KW: Amade | STORY:  '**Amade** listesi uzadıkça uzadı; alışveriş **uzadı**, gece bitti.
+
+id 302 L9 | Merrе (مَرَّ) = Geçti / uğradı | KW: Merdiven | STORY: Komşuya **merdiven** götürürken kapısının önünden **geçti**; selam verdi, yoluna devam etti.
+
+id 303 L9 | Nebazе (نَبَذَ) = Güçlendirdi, destekledi | KW: Ayyuka çıkma | STORY: Şampiyon rakibini **ayyuka çıkardı**; taraftar onu hep **destekledi**, gücüne güç kattı.
+
+id 304 L9 | Nezaa (نَزَعَ) = Kutladı, bereketledi | KW: Bereket | STORY: Hasat bitince amca duaları **bereketle** **kutladı**; sofra öyle boldu ki kimse açıkta kalmadı.
+
+id 305 L9 | Yesılу (يَصِلُ) = Ulaşır | KW: Selul | STORY: Haber '**selul** gibi' ulaştı; her kapıya **ulaşır** dediler.
+
+id 306 L9 | Yûlicu (يُولِجُ) = Sakındı, uzak durdu | KW: Cin | STORY: Dede '**cin**den Şeytandan uzak dur!' diye **sakındırdı**; çocuk karanlık odaya girmekten vazgeçti.
+
+id 307 L9 | Yuâhızу (يُؤَاخِذُ) = Utanır, haya eder | KW: Haya | STORY: **Haya** duyan genç hatasını söylemeye **utanır** ama söyler; çünkü gerçek, utancından değerlidir.
+
+id 308 L9 | Evâ (أَوَّىٰ) = Barındırdı | KW: Av | STORY:  '**Av**cı eskimiş kuşu yuvasına götürdü: ona **barındırdı**, sığındırdı.
+
+id 309 L9 | Eyyedе (أَيَّدَ) = Bindi | KW: Rekabet | STORY: **Rekabet** atına binen koşucu ilklere **bindi**; hedefi bitiş çizgisiydi.
+
+id 310 L9 | Tebarеkе (تَبَارَكَ) = Attı, fırlattı | KW: Remil | STORY: Çocuk avluda **remil** taşlarını **attı**; her taş bir çiçeğe fırladı.
+
+id 311 L10 | Tebiе (تَبِعَ) = Uydu | KW: Tabi | STORY:  '**Tabi** ol dediler; çocuğun arkasından kardeşi de **uydu**.
+
+id 312 L10 | İctenebе (اِجْتَنَبَ) = Kaçındı | KW: Haram | STORY: Gusul abdesti olmadan namaza durmaz; haramdan **kaçındı** kendini: temizlik **dahil** işte.
+
+id 313 L10 | Yestehıyу (يَسْتَحْيِي) = Koşar, yarışır | KW: Sarı | STORY: **Sarı** formayı giyenler finise doğru **koşar**; her adım birinci olmaya yarışır.
+
+id 314 L10 | Hâzı (خَاضَ) = Daldı | KW: Havuz | STORY:  Yüzme dersi başladı; çocuk havuza **daldı**, dibi görmedi.
+
+id 315 L10 | Rеkibе (رَكِبَ) = Bindi | KW: Rekor | STORY:  Otobüse **bindi**; trafikte rekor kırdı, iki saatte vardı.
+
+id 316 L10 | Remâ (رَمَىٰ) = Attı | KW: Remi | STORY:  Kurban'da taşlar '**Remi** cemresi'nde **attı**; her taşı bir dua.
+
+id 317 L10 | İrtâbе (اِرْتَابَ) = Şüphe etti | KW: Reybа | STORY:  '**Reybet** kokusu sardı: herkes şüphe etti, kimse emin değildi.
+
+id 318 L10 | Yetesâelu (يَتَسَاءَلُ) = Soruştular | KW: Selam | STORY: Mahalle meclisinde dostlar birbirine **selam** verdi, soruşup **soruştular**: işler nasıl?
+
+id 319 L10 | Yusâriu (يُسَارِعُ) = Yarıştı | KW: Sırat | STORY:  '**Sırat** yarışı' dedikleri budur: iyiliklere koşanlar birbirini geçti, **yarıştı**.
+
+id 320 L10 | Yudâifu (يُضَاعِفُ) = Açıkça bildirdi | KW: Afiş | STORY: Okul kapısına büyük bir **afiş** astılar; turnuvayı herkese **açıkça bildirdiler**.
+
+id 321 L10 | İntalakе (اِنْطَلَقَ) = Fırladı | KW: Talak | STORY:  '**Talak** kapısından fırladı çocuk; annesinin sesine doğru koştu.
+
+id 322 L10 | Yûkinûn (يُوقِنُونَ) = Yakinen bilirler | KW: Yakın | STORY: Sonucu önceden **yakın**dan takip ettiler; herkes **yakinen bilirdi** kimin kazanacağını.
+
+id 323 L10 | E'cebe (أَعْجَبَ) = Beğendirdi | KW: Acabe | STORY:  '**Acaba** nasıl oldu?' dedi; sihirbaz numarasıyla herkesi **beğendirdi**.
+
+id 324 L10 | Halefe (حَلَفَ) = Güldü | KW: Dahı | STORY: Bebek ilk kez sesli **güldü**; nine ona '**dahı** gül bebeğim' diye teşvik etti.
+
+id 325 L10 | Ehzâ (أَخْزَىٰ) = Rezil etti | KW: Hezyan | STORY:  '**Hezyan** içindeki adam saçmaladı; dostları rezil etti demedi, sustu.
+
+id 326 L10 | Tedrî (تَدْرِى) = Bilmez / haberim yok | KW: Derya | STORY:  '**Derya** gibi engin bilgiye rağmen bu soruyu bilmedi: 'Haberim yok' dedi.
+
+id 327 L10 | Zekkâ (زَكَّىٰ) = Büyük oldu / büyüdü | KW: Kebap | STORY: Ustanın dükkanı küçüktü ama şöhreti **kebap** gibi ağzında yayıldı ve **büyüdü**.
+
+id 328 L10 | Istafâ (اِصْطَفَىٰ) = Umudunu kesti / ümitsizleşti | KW: Yas | STORY: İlk reddedilmede **yas** tuttu ama ikinci kapıyı çaldı: **ümitsizlik** geçicidir.
+
+id 329 L10 | Sellâ (صَلَّىٰ) = Namaz kıldı | KW: Salla | STORY:  Babanın '**Salla** oğlum' uyarısıyla akşamı kıldı; **namaz kıldı** artık düzenli.
+
+id 330 L10 | Tağâ (طَغَىٰ) = Tanıklık etti | KW: Şahit | STORY: Kaza **şahit**i mahkemede **tanıklık** etti; gördüğünü söylemek, dürüstlüktür.
+
+id 331 L10 | E'lene (أَعْلَنَ) = İlan etti | KW: Alem | STORY:  '**Alem** duysun' diye **ilan etti**; tüm mahalle öğrendi.
+
+id 332 L10 | Yünzeru (يُنْظَرُ) = Bekletilir / mühlet | KW: Nazır | STORY:  Öğretmen ödev için mühlet verdi: 'Seni **bekletirim**' dedi, nazikti.
+
+id 333 L10 | Yakrabu (يَقْرَبُ) = Çevirdi / ters düz etti | KW: Kalp | STORY: Bilmeceyle **kalp** kurdu: her şeyi tersine **çevirdi**.
+
+id 334 L10 | Temettaa (تَمَتَّعَ) = İndi / kondu | KW: Nezle | STORY:  **Nezle** bile istasyonda **indi**; mevsim kapıdan girer.
+
+id 335 L10 | Enâbe (أَنَابَ) = Dönüp yöneldi | KW: Nabız | STORY: Güneşe doğru **döndü** bitki; doktor hastanın **nabız**ını tuttu gibi, ışığa yöneldi.
+
+id 336 L10 | Edâa (أَضَاعَ) = Zayi etti | KW: Zayi | STORY:  Bileti kaybetti: parayı **zayi etti**; dersi aldı, artık cüzdanını kontrol eder.
+
+id 337 L10 | Tallake (طَلَّقَ) = Kalpleri kaynaştırdı / birleştirdi | KW: Elif | STORY: Kavga eden iki kardeşi **elif** gibi yan yana oturttu: **kaynaştıran**, arada durandır.
+
+id 338 L10 | Tekabbele (تَقَبَّلَ) = Kabul etti | KW: Kabul | STORY:  Dilekçe işleme **kabul** edildi; memur tebrik etti, **kabul etti**.
+
+id 339 L10 | Yûlicu (يُولِجُ) = Layık olur / yaraşır | KW: Beyendi | STORY: El işi çantası **beyendi**: **layık** gördü, aldı.
+
+id 340 L10 | Yuâhızu (يُؤَاخِذُ) = Hesabını sordu | KW: Muhasabe | STORY:  '**Muhasabe** vakti' dedi hocası: öğrenci günün hesabını kendine sordu, **sorguya çekti** kendini.
+
+id 341 L11 | Evâ (ءَاوَىٰ) = Sığındı / barındırdı | KW: Ev | STORY: Yağmur bastırınca komşu bizi **ev**ine aldı; hepimiz oraya **sığındık**, çay ocağı kalpleri ısıttı.
+
+id 342 L11 | Eyyede (أَيَّدَ) = Güçlendirdi / destekledi | KW: Dayanak | STORY: Sınavdan önce hocam beni tek cümleyle **güçlendirdi**: 'Senin dayanağın çalışmak' dedi; güvenim katlandı.
+
+id 343 L11 | Tebarake (تَبَارَكَ) = Çok bereketli / yüce | KW: Bereket | STORY: Ninem dualı elini sofraya uzattı: 'Bu sofra **bereket**lidir' dedi; tabaklar hiç bitmedi.
+
+id 344 L11 | Tebie (تَبِعَ) = Uydu / tabi oldu | KW: Tabiat | STORY: Kamp'ta **tabiat**ın kuralına **uydular**: güneşle kalktılar, güneşle dinlendiler.
+
+id 345 L11 | İctenebe (اِجْتَنَبَ) = Uzak durdu / kaçındı | KW: Cinayet | STORY: Filmin başında **cinayet** sahnesi var diye kanalı değiştirdi: kötülükten **uzak durdu**.
+
+id 346 L11 | Hâzı (خَاضَ) = Daldı / koyuldu | KW: Havuz | STORY: Yaz sıcağında **havuz**a ilk adımı attı; suya **daldı** ve serinlik bütün yorgununu aldı.
+
+id 347 L11 | Rekibe (رَكِبَ) = Bindi | KW: Rekor | STORY: At yarışında favori ata **bindi**; eyerden koptu, **rekor** kırdı.
+
+id 348 L11 | İrtâbe (اِرْتَابَ) = Şüpheye düştü | KW: Rey | STORY: Anket sonuçları çelişkince hakem **şüpheye düştü**: 'Oy **reyi** gerçekten bu mu?' diye sordu.
+
+id 349 L11 | Yetesâelu (يَتَسَاءَلُ) = Birbirine sorar | KW: Selam | STORY: Komşular sabah **selam**laşıp hal ve hatırı **birbirine sorar**; mahalle böyle ısınır.
+
+id 350 L11 | Yusâriu (يُسَارِعُ) = Yarışır / hızlanır | KW: Sürat | STORY: Rüzgâr gibi **sürat**le ilerledi; rakibiyle son metrede **yarıştı**.
+
+id 351 L11 | Yudâifu (يُضَاعِفُ) = Katlar / artırır | KW: Zarar | STORY: Sigara **zararı** **katladı**: hem cüzdan hem akciğer; o gece paketi çöpe attı.
+
+id 352 L11 | Revâ (رَوَىٰ) = Aktardı / rivayet etti | KW: Rivayet | STORY: Dedelerin **rivayet**leri torunlara **aktarıldı**: masallar nesilden nesile yol buldu.
+
+id 353 L11 | İzdâde (اِزْدَادَ) = Donandı / güçlendi | KW: Zırhlı | STORY: Bisikletine sepet ve zil taktı: **zırhlı** gibi **donandı**, yola güçlü çıktı.
+
+id 354 L11 | Semmâ (سَمَّىٰ) = Ad koydu / adlandı | KW: İsim | STORY: Bebek gelince aile **isim** koydu; **adlandırma** sevinci evi doldurdu.
+
+id 355 L11 | İştehet (اِشْتَهَتْ) = İstedi / şehvet duydu | KW: İstek | STORY: Vitrindeki **istek** listesi uzadı; o kadar çok **istedi** ki bir sabah hepsini sildi: az ya da çok, yeter.
+
+id 356 L11 | Yetmau (يَطْمَعُ) = Tamah etti / çıkar peşinde koştu | KW: Tamah | STORY: Fiyat listesini görünce **tamah** etti: kârın **katlanacağını** umup bütün birikimini o hisseye koydu; çıkar peşinde koşmak sonunda zarar getirdi.
+
+id 357 L11 | Tâfe (طَافَ) = Turladı / dolaştı | KW: Tavaf | STORY: Kâbe etrafında **tavaf**a başladılar; kalabalık saatlerce **turladı**.
+
+id 358 L11 | E'tâ (أَعْطَىٰ) = Bağışladı / verdi | KW: Atâ | STORY: Kayıp çocuğa oyuncak alan nine '**atâ** ettim' diye **bağışladı**; hediyeler sevinci katladı.
+
+id 359 L11 | Teâle (تَعَالَ) = Çok yücedir / yücelir | KW: Teala | STORY: Minarelerden '**Teâlâ**' sesi yankılandı; dualar **çok yüce** Rabbimize yükseldi.
+
+id 360 L11 | Eğvâ (أَغْوَىٰ) = Saptırdı / yoldan çıkardı | KW: Gönül | STORY: Sinsi öğütlerle **gönül**ünü çeldi: doğru yoldan **saptırdı** ama dostu geri çağırdı.
+
+id 361 L11 | Teferrake (تَفَرَّقَ) = Ayrıldı / bölündü | KW: Fırın | STORY: Taze ekmek **fırından** çıkınca masada paylar **bölündü**: herkes kendi payını aldı.
+
+id 362 L11 | Kebure (كَبُرَ) = Büyük oldu / büyüdü | KW: Kebap | STORY: Ustasının küçük dükkânı zamanla **büyük** bir **kebap**cı oldu; işler büyüdü.
+
+id 363 L11 | Keffe (كَفَّ) = Elini kesti / durdurdu | KW: Kefe | STORY: Ekmekçi **kefe**yi kaldırıp dükkânı kapattı: satış **kesildi**, sabah yeni gün.
+
+id 364 L11 | Kâde (كَادَ) = Neredeyse oldu | KW: Kader | STORY: **Kader** dedi amcası: 'Neredeyse **düşüyordun**, son anda kendini toparladın'.
+
+id 365 L11 | Nefere (نَفَرَ) = Kaçtı / firar etti | KW: Nefes | STORY: Son virajda rakibini geçti; **nefes** almaya fırsat olmadan **kaçtı**.
+
+id 366 L11 | Yehbitu (يَهْبِطُ) = İndi / iner | KW: Ehliyet | STORY: Otobüs durağında **indi**; şoför güldü: '**Ehliyet**ini unutma!'.
+
+id 367 L11 | Hemme (هَمَّ) = Kastetti / niyetlendi | KW: Hemdem | STORY: Ortaklık teklifinde neyi **kastetti**ğini anlattı: '**hemdem** olalım, birlikte çalışalım'.
+
+id 368 L11 | Hevâ (هَوَىٰ) = Sevdi / heveslendi | KW: Heves | STORY: Gitarın sesine **heves** etti; bir şarkı duyunca o enstrümana **aşık oldu**.
+
+id 369 L11 | Yeise (يَئِسَ) = Umudunu kesti | KW: Yas | STORY: Kapılar kapanınca içine bir **yas** çöktü, **umudunu kesti**; ama sabah yeniden denedi.
+
+id 370 L11 | Yestebşiru (يَسْتَبْشِرُ) = Müjde alır / sevınır | KW: Müjde | STORY: Telefon çaldı: '**müjde**!' dediler; iyi haberle **sevinen** anne mahalleye koştu.
+
+id 371 L12 | Hadare (حَضَرَ) = Huzura geldi / katıldı | KW: Hazır | STORY: Toplantıya tam **hazır** olmuştu; huzura **geldi** ve ilk sözü o aldı.
+
+id 372 L12 | Hafıza (حَفِظَ) = Ezberledi / korudu | KW: Hafıza | STORY: Şiiri tek gecede **hafıza**sına koydu; satır satır **ezberledi**, sahnede söyledi.
+
+id 373 L12 | Delle (دَلَّ) = Gösterdi / delâlet etti | KW: Delil | STORY: Avukat masaya belgeleri serdi: '**delil** burada' diyerek gerçeği **gösterdi**.
+
+id 374 L12 | Dâme (دَامَ) = Sürdü / devam etti | KW: Dayı | STORY: **Dayı**sının çiftliğinde at arabasını gün boyu **sürdü**; akşam yorgun ama mutlu döndü.
+
+id 375 L12 | Sîka (سِيقَ) = Sürüldü / götürüldü | KW: Sığırcık | STORY: Küçük **sığırcık** yuvadan **sürüldü**: rüzgâr onu götürdü, başka tarafa kondurdu.
+
+id 376 L12 | Şâkka (شَآقَّ) = Çekişti / tartıştı | KW: Şaka | STORY: Erkekler dizinin dibinde **şaka**yı **tartıştı**: hangisi daha komikti, orada karar kılındı.
+
+id 377 L12 | Eşhede (أَشْهَدَ) = Tanıklık etti | KW: Şahit | STORY: Mahkemede **şahit** olarak **tanıklık etti**: gerçeği söyledi, vicdanı rahattı.
+
+id 378 L12 | Dahıke (ضَحِكَ) = Güldü | KW: Dahı | STORY: Kardeşimin esprisi güzel geldi, tüm aile **güldü**: '**dahı** anlat!' dedi nine.
+
+id 379 L12 | Dâka (ضَاقَ) = Daraldı / sıkıştı | KW: Dar | STORY: Koridor o kadar **dar**dı ki geçerken nefesi **sıkıştı**; yanıp geniş salona vardı.
+
+id 380 L12 | Ittalea (اِطَّلَعَ) = Haberdar oldu / çıktı | KW: Talebe | STORY: Okul müdürü **talebe**nin başarıdan **haberdar oldu**; müjdeyle sınıfa **çıktı**.
+
+id 381 L12 | Adda (عَدَّ) = Saydı / addetti | KW: Adet | STORY: Kumbaradaki paraları tek tek **saydı**: **adet** hesabı sürpriz birikim ortaya çıkardı.
+
+id 382 L12 | İ'tezele (اِعْتَزَلَ) = Uzaklaştı / inzivaya çekildi | KW: İnziva | STORY: Kalabalıktan **inzivaya** çekildi; şehirden **uzaklaştı**, dağdaki kabinde rüyasını çizdi.
+
+id 383 L12 | Amiye (عَمِيَ) = Kör oldu / gözden yoksun kaldı | KW: Amâ | STORY: Yaşlı nine gözlerini **kör oldu** dercesine kapatmıştı: **amâ** değil, duada kapanmıştı.
+
+id 384 L12 | İftedâ (اِفْتَدَىٰ) = Fidye verdi / kurtardı | KW: Fide | STORY: Bahçıvan solmuş çiçekleri suyla **kurtardı**: her fidan için **fidye** gibi özen gösterdi.
+
+id 385 L12 | Efâza (أَفَاضَ) = Coştu / taştı | KW: Fazla | STORY: Neşe bir anda coştu; **fazla** coşkunluk **taştı**, komşulara sıçradı.
+
+id 386 L12 | Kullife (كُلِّفَ) = Sorumlu tutuldu / görev verildi | KW: Kefil | STORY: Dükkân açarken bir **kefil** gösterildi: sorumluluk **verildi**, güven sağlandı.
+
+id 387 L12 | İltekâ (اِلْتَقَىٰ) = Buluştu / karşılaştı | KW: İletişim | STORY: Eski arkadaşıyla kavşakta **karşılaştı**; **iletişim** yıllar sonra yeniden kuruldu.
+
+id 388 L12 | Yucîru (يُجِيرُ) = Sığındı / barındırdı | KW: Sığınak | STORY: **Civar** mahalledeki ev komşusuna **sığınak** oldu; kapısı hep açık kaldı.
+
+id 389 L12 | Yehfâ (يَخْفَىٰ) = Gizli kaldı / saklandı | KW: Sır | STORY: Sürpriz partiyi **sır** gibi **sakladılar**: doğum günü sesi kimsenin bilmediği gibi patladı.
+
+id 390 L12 | Edrake (أَدْرَكَ) = Anladı / idrak etti | KW: Derin | STORY: Hocanın sözü **derin**di; genç sesi **anladı**, kalbinde bir kapı açıldı.
+
+id 391 L12 | Zâğa (زَاغَ) = Şaştı / yol değiştirdi | KW: Ziya | STORY: **Ziya** derler bir adama; birden ışığı görüp **şaştı**, yolunu değiştirdi.
+
+id 392 L12 | Esrafe (أَسْرَفَ) = Aşırıya gitti / israf etti | KW: Sarf | STORY: Alışverişte kontrolsüz **sarf** etti: sepeti doldurup **israf etti**, hesabı görünce durdu.
+
+id 393 L12 | Esrâ (أَسْرَىٰ) = Gece yürüyüşü yaptı | KW: Seyir | STORY: Gemiler gece **seyir**e çıktı: ordu **gece yürüyüşü**yle kaleye vardı.
+
+id 394 L12 | Selleme (سَلَّمَ) = Teslim etti / selam verdi | KW: Selam | STORY: Görevli mektubu **teslim etti** ve elini göğsüne koyup **selam verdi**.
+
+id 395 L12 | Şedede (شَدَدَ) = Bağladı / sımsıkı yaptı | KW: İddia | STORY: Kayışları **sımsıkı** **bağladı**; '**iddia** ediyorum, bu motor şimdi çalışır' dedi.
+
+id 396 L12 | Yesfahu (يَصْفَحُ) = Yüz çevirdi / aldırmadı | KW: Sefahat | STORY: **Sefahat** eline teklif getirdi; o yüzünü çevirip **aldırmadı**.
+
+id 397 L12 | Âkabe (عَاقَبَ) = Sonunu getirdi / cezalandırdı | KW: Akıbet | STORY: Kötülüğün **akıbeti** ağır olur: doğru ve yanlış arasındaki duruşunu **sonunu getirdi**.
+
+id 398 L12 | Ğazıbe (غَضِبَ) = Kızdı / öfkelendi | KW: Gazap | STORY: Yalan duyunca **gazap** bastı: **kızdı** ama sözünü kırmadı.
+
+id 399 L12 | Fücciret (فُجِّرَتْ) = Patlatıldı / yarıldı | KW: Fıçır | STORY: Kayalar arasından su **fıçır** fıçır **fışkırdı**: kanyon yarıldı, şelale aktı.
+
+id 400 L12 | Ferret (فَرَّتْ) = Kaçtı / kaçınarak çekildi | KW: Fırr | STORY: Hırçın arıya **fırr** deyip uzaklaştı: hem **kaçtı** hem gülüyordu.
+
+id 401 L13 | Kallabe (قَلَّبَ) = Devirdi / alt üst etti | KW: Kalp | STORY: Doktor, hastanın kalbinin bir devriyede atıp atmadığını kontrol etti; korkudan her şey **devrildi** ama muayene temiz çıktı.
+
+id 402 L13 | Müliet (مُلِئَتْ) = Dolduruldu | KW: Mal | STORY: Tır, depodaki **mal** ile **dolduruldu**; son kutu da yüklenince perde çekildi.
+
+id 403 L13 | Yetemenne (يَتَمَنَّ) = Diledi / istedi | KW: İstek | STORY: Balon satıcısının elinde çocukların en çok **istediği** renk vardı: kırmızı. Herkes bir tane istedi, çabucak bitti.
+
+id 404 L13 | Nezele (نَزَلَ) = İndi / baktı | KW: Göze | STORY: Balkondan aşağı **indi**; ninenin fena bakışından sonra "**Göze** geldi" dediler: nazar değdi.
+
+id 405 L13 | Nakaza (نَقَضَ) = Bozdu / feshetti | KW: Mukayese | STORY: İki teklifi yan yana koyup **mukayese** etti: ucuz olanın kalitesi kötüydü, sözü **bozdu** ve pahalıyı aldı.
+
+id 406 L13 | Nekese (نَكَثَ) = Sözünden döndü / caydı | KW: Dalama | STORY: Şehir efe köylüyü yanlış yola sevketmeye yeltendi ama adam **dalama**dan kendini toparladı: vaadinden de **döndü**.
+
+id 407 L13 | Vesia (وَسِعَ) = Sığdı / doldu | KW: Kasa | STORY: Gün sonunda **kasa** para ile doldu; sayım bitince hepsi **içine sığdı** ve kasa kilitlendi.
+
+id 408 L13 | Âsere (آثَرَ) = Tercih etti / üstün kıldı | KW: Tercih | STORY: Şehirden yüksek maaşlı teklif geldi ama köy okulunu **tercih etti**: **asıl** hizmetin orada olduğunu söyledi.
+
+id 409 L13 | Ellefe (أَلَّفَ) = Kaynaştırdı / birleştirdi | KW: Alâka | STORY: Küslük yıllar sürmüştü; ortak dost bir **alâka** kurup iki kardeşi yeniden **kaynaştırdı**.
+
+id 410 L13 | Ênese (ءَانَسَ) = Şefkatle yaklaştı / dost oldu | KW: Ülfet | STORY: Sokaktan aldığı yavru kediye her gün mama vererek **ülfet** kurdu: önce tısladı, sonra kucağına **dost oldu**.
+
+id 411 L13 | Besse (بَثَّ) = Yaydı / duyurdu | KW: Bülten | STORY: Okulun sonuç **bülteni** panoya asılınca başarı listesi mahalleye **yayıldı**.
+
+id 412 L13 | Yebhasu (يَبْخَسُ) = Eksiltti / hakkını yedi | KW: Bahşiş | STORY: Kasiyer para üstünü kısmeyi denedi; müşteri **bahşişin** **eksiltildiğini** fark edip hakkını istedi.
+
+id 413 L13 | Teberrea (تَبَرَّأَ) = Uzak durdu / kendini akladı | KW: Teberri | STORY: Yolsuzluk teklifini reddedip **teberri** etti: o işten **uzak durduğunu** herkese kanıtladı.
+
+id 414 L13 | Bereze (بَرَزَ) = Ortaya çıktı / meydana geldi | KW: Bariz | STORY: Rapordaki hata o kadar **bariz**di ki denetim günü her şey **ortaya çıktı**.
+
+id 415 L13 | Bataşe (بَطَشَ) = Saldırdı / gücünü gösterdi | KW: Batarya | STORY: Tarihi kaleden topçu **batarya**sı birden **saldırdı**; gösteride gökyüzü dumanlandı.
+
+id 416 L13 | Beket (بَكَتْ) = Ağladı | KW: Bebe | STORY: Veda peronunda kardeşim **bebe** gibi **ağladı**; tren kalkarken mendiliyle sildi gözünü.
+
+id 417 L13 | İntasare (اِنْتَصَرَ) = Yardım diledi / destek buldu | KW: İntisar | STORY: Zor gününde eski hocasından **intisar** diledi: **yardımı** gecikmedi, borcunu kapattı.
+
+id 418 L13 | Yünkasu (يُنْقَصُ) = Eksilir / azalır | KW: Noksan | STORY: Kumbara her hafta biraz **noksan**laşıyor: para **eksilir** ama hedef yaklaşıyor.
+
+id 419 L13 | Yeziru (يَزِرُ) = Yük taşır / kefaret olur | KW: Vezir | STORY: Hamal, padişahın **vezir**i gibi günlük yükünü **taşıdı**; her günahın bir kefareti varmış, omzunda öğrenmiş.
+
+id 420 L13 | Yeste'hiru (يَسْتَأْخِرُ) = Geciktirir / tehir eder | KW: Tehir | STORY: Maaşını ödemeyi bir hafta **tehir** etti: borcunu **geciktirdi** ama faizinden kurtuldu.
+
+id 421 L13 | Yenbağî (يَنْبَغِى) = Yakışır / münasip olur | KW: Yakışır | STORY: O elbise ona o kadar **yakışır** ki düğünde herkes 'Bu takım sana **münasip** olmuş' dedi.
+
+id 422 L13 | Belleğe (بَلَّغَ) = Ulaştırdı / bildirdi | KW: Bellek | STORY: Haberi belleğine kaydedip kimseye sızmadan amirine **ulaştırdı**; mesaj tam **bildirildi**.
+
+id 423 L13 | Bâe (بَآءَ) = Döndü / varıp kaldı | KW: Bâki | STORY: Uzun seferden **döndü**; kapıda 'Bâki kalan bu kubbede bir hoş seda' diye mırıldandı.
+
+id 424 L13 | Bâyaa (بَايَعَ) = Sattı / biat etti | KW: Bayi | STORY: Pazardaki **bayi**, dağıtım sözleşmesinde **biat** etti: her ay düzenli teslim sözü verdi.
+
+id 425 L13 | Sukıfe (ثُقِفَ) = Yakalandı / ele geçirildi | KW: Sıkı | STORY: Kaçak hırsız, **sıkı** güvenlik çemberinde **yakalandı**; kimse ona mühlet vermedi.
+
+id 426 L13 | Zerea (ذَرَأَ) = Kötülüğe azmetti / yeltendi | KW: Zorba | STORY: Mahallenin **zorba**sı yine kötülüğe **azmetti**; ama bu kez bütün komşular ayağa kalktı.
+
+id 427 L13 | Yüeddi (يُؤَدِّ) = Ödedi / yerine getirdi | KW: Eda | STORY: Borç edâsını son kuruşuna kadar **ödedi**; verdiği sözü de **yerine getirdi**, vicdanı rahattı.
+
+id 428 L13 | Besse (بَثَّ) = Yaydı / duyurdu | KW: Basın | STORY: Şehrin iyi haberi **basın** bülteniyle **duyuruldu**; köyün şampiyonluğu ilden ile yayıldı.
+
+id 429 L13 | Bataşe (بَطَشَ) = Saldırdı / zulmetti | KW: Zorbalar | STORY: Eski filmin sahnelerinde düşman topçuları kaleye **saldırdı**; **zorbalara** karşı kale halkı dayandı.
+
+id 430 L13 | Esâre (أَثَارَ) = Kaldırdı / topraktan çıkardı | KW: Eser | STORY: Arkeolog topraktan eski bir **eser** **kaldırdı**; bulgu, bütün ekibi yeni kazıya **kışkırttı**.
+
+id 431 L14 | Ecreme (أَجْرَمَ) = Suç işledi / günaha girdi | KW: Cürüm | STORY: Komşunun camını kırdı: küçük bir **cürüm** müydü? Özür dileyip **suçunu** ödedi.
+
+id 432 L14 | Cehere (جَهَرَ) = Açığa vurdu / ilan etti | KW: Cehr | STORY: Gizli düğün haberini radyo **cehr** etti: herkes **açığa vurdu** diye konuştu.
+
+id 433 L14 | Yechel (يَجْهَلُ) = Cahillik etti / bilmezlikten geldi | KW: Cehl | STORY: Cihazı çalıştıramadı: **cehl**inden mi, kullanma kılavuzunu okumamaktan mı? Sorup öğrendi.
+
+id 434 L14 | Ehsıne (أَحْصَنَ) = İffetli kıldı / korudu | KW: İffet | STORY: Ablası kız kardeşine **iffet** konusunda nasihat etti: temiz yaşadı, kendini **korudu**.
+
+id 435 L14 | Hateme (خَتَمَ) = Mühürledi / damga vurdu | KW: Hatim | STORY: Kur'an **hatmini** tamamladı; hocası son sayfaya **mühür** gibi dua **vurdu**.
+
+id 436 L14 | Halefe (خَلَفَ) = Arkadan geldi / yerine geçti | KW: Halef | STORY: Emekli öğretmenin **halef**i geldi: genç meslektaşı **yerine geçti**, sıra değişti.
+
+id 437 L14 | İstehlefе (اِسْتَخْلَفَ) = Vekil bıraktı / yerine bıraktı | KW: İstihalef | STORY: Tatile çıkarken dükkânını **istihalef** etti: vekil **bıraktı**, anahtarı emanet etti.
+
+id 438 L14 | Hânе (خَانَ) = Hainlik etti / ihanet etti | KW: Hain | STORY: Takım arkadaşı pası **hain** gibi kese **etti**: ihanet sahada belli oldu.
+
+id 439 L14 | Deresе (دَرَسَ) = Sildi / geçersiz kıldı | KW: Silgi | STORY: Yanlış cevabı **silgi**yle sildi: hata **geçersiz kılındı**, doğrusu yazıldı.
+
+id 440 L14 | Defea (دَفَعَ) = Dürttü / itti | KW: Dift | STORY: Kuyruktaki arkadaşı omzundan **dift** gibi **dürttü**: sırayı koruduk, telasta yok.
+
+id 441 L14 | Zübıhе (ذُبِحَ) = Kesildi / boğazlandı | KW: Zebiha | STORY: Bayram sabahı **zebiha** **kesildi**: et üleştirildi, komşulara dağıtıldı.
+
+id 442 L14 | Recemе (رَجَمَ) = Taşladı / taş attı | KW: Recm | STORY: Şeytan taşlama ritüelinde **recm** **taşladı**: her taş bir niyaz, her adım bir dua.
+
+id 443 L14 | Erdıaт (أَرْضَعَتْ) = Emzirdi | KW: Erzık | STORY: Anne bebeğini **emzirdi**; **erzık** küçücük bir bedende büyüdü.
+
+id 444 L14 | Yerkeu (يَرْكَعُ) = Eğildi / secde etti | KW: Rekü | STORY: Namazda **rekū**a **eğildi**: sırt düz, kalp huzurda.
+
+id 445 L14 | Yerhakу (يَرْهَقُ) = Bastırdı / ezdi | KW: Rehak | STORY: Üzümler van içinde **rehak** **bastı**: şıra aktı, bahar koku verdi.
+
+id 446 L14 | Züvvicеt (زُوِّجَتْ) = Evli kıldı / evlendirdi | KW: Zevc | STORY: Büyük baba torununu **zevc** **evlendirdi**: düğün bayram yerine döndü.
+
+id 447 L14 | İstebakе (اِسْتَبَقَ) = Yarıştı / öne geçti | KW: İstebk | STORY: Maratonda son metrede **istebk** **yarıştı**: adım adım **öne geçti**.
+
+id 448 L14 | Selefе (سَلَفَ) = Geçti / önce geldi | KW: Selefi | STORY: Tarihte **selefl**erimiz **geçti**: onların izinde yol devam ediyor.
+
+id 449 L14 | Esâe (أَسَاءَ) = Kötülük etti | KW: Esât | STORY: **Esât** davranış: kimseye **kötülük etmedi**, borcunu da zamanında ödedi.
+
+id 450 L14 | Süyyirеt (سُيِّرَتْ) = Sürüldü / yola çıkarıldı | KW: Seyr | STORY: Gemiler **seyir**e **sürüldü**: rüzgâr yelkeni doldurdu, liman geride kaldı.
+
+id 451 L14 | Şerahе (شَرَحَ) = Genişletti / açtı | KW: Şerh | STORY: Hocanın **şerh**i metni **genişletti**: zor satır **açıldı**, anlam netleşti.
+
+id 452 L14 | Yeşfeu (يَشْفَعُ) = Şefaat etti / aracılık etti | KW: Şefaat | STORY: Öğretmeni öğrencisi için **şefaat** **etti**: disiplin cezası **aracılık**la hafifletildi.
+
+id 453 L14 | İnşakkа (اِنْشَقَّ) = Yarıldı / split oldu | KW: İnşıkak | STORY: Bulut **inşıkak** **yarıldı**: güneş ışığı toprağa yayıldı.
+
+id 454 L14 | Taimе (طَعِمَ) = Yedi / lokma tattı | KW: Taam | STORY: Sofraya oturup **taam** **yedi**: lokma tattı, dua ile kalktı.
+
+id 455 L14 | Tümisеt (طُمِسَتْ) = Örtüldü / kapandı | KW: Tüms | STORY: Kuyu **tüms** **örtüldü**: kapağı kapandı, tehlike geçti.
+
+id 456 L14 | Tetahharе (تَطَهَّرَ) = Temizlendi / arındı | KW: Taharet | STORY: Abdestle **taharet** **temizlendi**: hem beden hem kalp **arındı**.
+
+id 457 L14 | Atâ (عَتَىٰ) = Aştı / sınırı geçti | KW: Ata | STORY: Süre **ata** **aştı**: kütüphanede kitabın son sayfasına geçti.
+
+id 458 L14 | Teassе (تَعَثَّ) = Sekti / takıldı | KW: Taass | STORY: Zor konuda kalemi **taass** **sekti**: bir an duraksadı, sonra çözüm geldi.
+
+id 459 L14 | Acilе (عَجِلَ) = Acele etti | KW: Acil | STORY: **Acil** kapıdan girdi: **acele** etti, dosyayı imzalamadan koştu.
+
+id 460 L14 | Yea'tızır (يَعْتَذِرُ) = Özür diledi | KW: Özür | STORY: Kırılan bardak için kardeşine **özür** **diledi**: kalpler yumuşadı, barış sağlandı.
+
+id 461 L15 | Yearucу (يَعْرُجُ) = Yükseldi / tırmandı | KW: Arıç | STORY: Dağcı sabahın ilk ışığında **arıç** gibi **yükseldi**: her adım bir zirveye yaklaştı.
+
+id 462 L15 | İ'tesamе (اِعْتَصَمَ) = Sarıldı / tutundu | KW: İ'tisem | STORY: Fırtınada halata **i'tisem** **sarıldı**: tek tutunma noktası onu kurtardı.
+
+id 463 L15 | Akаrе (عَقَرَ) = Deldi / yaraladı | KW: Akur | STORY: Dikeni ayağına **akur** gibi **deldi**: acıyı hissetti, dibe doğru batırdı.
+
+id 464 L15 | Yüammerу (يُعَمَّرُ) = Ömür verdi / uzun ömürlü kıldı | KW: Ömür | STORY: Dede torununa '**ömür** uzun olsun' diye dua etti; sağlığına **ömrünü** kattı.
+
+id 465 L15 | Gellе (غَلَّ) = Aldattı / zincirledi | KW: Goll | STORY: Futbolda ofsayt taktiğiyle rakibi **aldattılar**: kaleci topu kaptı, "**Goll** yok!" dedi. Hıyanet, **goll** sayılmaz.
+
+id 466 L15 | Yüftî (يُفْتِي) = Dini soruşturdu / fetva sordu | KW: Fetva | STORY: Merak ettiği konuyu hocaya sordu: **feti** **dini** sordu, net cevap aldı.
+
+id 467 L15 | Ferratı (فَرَّطَ) = Boşa harcadı / savurdu | KW: Ferah | STORY: Maaşını ilk gün **ferah** ferah harcadı: **savurdu**, hafta sonuna kalmadan cebi boşaldı.
+
+id 468 L15 | Fasalе (فَصَلَ) = Ayırdı / ayırt etti | KW: Fasl | STORY: Hocanın **fasl** konuları **ayırdı**: bir bölümden diğeri net bir çizgiyle ayrıldı.
+
+id 469 L15 | Kabаzı (قَبَضَ) = Topladı / aldı | KW: Kabza | STORY: Kiralık ev sahibi **kabza** hesabı **topladı**: ay sonunda cebine koydu, kira kapandı.
+
+id 470 L15 | Karrаbе (قَرَّبَ) = Yaklaştırdı / yakın kıldı | KW: Kurban | STORY: Bayramda akra **kurban** **yaklaştırdı**: komşuya et payı ulaştı, kalpler yakınlaştı.
+
+id 471 L15 | Iktarabе (اِقْتَرَبَ) = Yaklaştı / sokuldu | KW: Yaklaştı | STORY: Namazdaki **iktiâ** onu Rabbine **yaklaştı**: dua ile **sokuldu**, kalbi yumuşadı.
+
+id 472 L15 | Tekarrа (تَقَرَّ) = Yakın oldu / yaklaşan | KW: Tekarruf | STORY: İki kardeş küslüğü bitirdi: **tekarruf** **yakın** oldu, barış sağlandı.
+
+id 473 L15 | Tekattаа (تَقَطَّعَ) = Kesildi / doğradı | KW: Kâğıt | STORY: **Kâğıdı** makasla şerit **kesti**; süsler pencerelere dizildi.
+
+id 474 L15 | İktesebе (اِكْتَسَبَ) = Kazandı / servet edindi | KW: İktisap | STORY: Geç olsa da düzenli biriktirdi: **iktisap** onu zengin etti; emek **kazandı**, dükkân açıldı.
+
+id 475 L15 | Yemterу (يَمْتَرُ) = Şüphe etti / emin olamadı | KW: Şüphe | STORY: Anlaşma şartları bulanıktı; **şüphe etti**, açıklama istedi ve emin olmadan imzalamadı.
+
+id 476 L15 | Nesаhе (نَصَحَ) = Nasihatte bulundu / öğüt verdi | KW: Nasihat | STORY: Amca çocuklarına **nasihat** **verdi**: öğüt cömertti, kalpler yumuşadı.
+
+id 477 L15 | İhcür (اِهْجُرْ) = Hicret etti / göç etti | KW: Hicret | STORY: **Hicret** yolu uzun: göç etti, yeni şehirde ev kurdu.
+
+id 478 L15 | Evşâ (أَوْصَىٰ) = Vasiyet etti / tavsiye etti | KW: Vasiyet | STORY: Dede vasiyetnamesini yazdı: **vasiyet** **tavsiye** etti, yol gösterdi.
+
+id 479 L15 | Tevâsе (تَوَاصَىٰ) = Vasıf emretti / peş peşe emretti | KW: Tavsiye | STORY: Anne iki kez **tavsiye** **emretti**: hem erken yat hem su iç, ikisini de yaptı.
+
+id 480 L15 | Evkadе (أَوْقَدَ) = Ateş yaktı / tutuşturdu | KW: Vakıf | STORY: Kamp ateşini **vakıf** **yaktı**: kuru dallar **tutuşturdu**, ışık geceyi yendi.
+
+id 481 L15 | Vehеnе (وَهَنَ) = Zayıfladı / gücü azaldı | KW: Vehne | STORY: Hasta **vehne** **zayıfladı**: gücü azaldı ama umudu dirildi.
+
+id 482 L15 | Teessе (تَأَسَّىٰ) = Ümitsizlik etti / yasa boğuldu | KW: Tees | STORY: İş teklifi gelmeyince **tees** **ümitsizlik** etti: ama eline ikinci bir teklif geçti.
+
+id 483 L15 | Yübtılу (يُبْطِلُ) = Geçersiz kıldı / iptal etti | KW: Batal | STORY: Sahte fatura **batıl** **geçersiz kılındı**: işlem **iptal edildi**, hesap düzeltildi.
+
+id 484 L15 | Bеyyеtе (بَيَّتَ) = Gece karanlığında karar kıldı | KW: Beyt | STORY: Şair gece karanlığında şiirini **beyt** **karar kıldı**: satırlar sabaha yazıldı.
+
+id 485 L15 | Tеmmе (تَمَّ) = Tamamlandı / bitirdi | KW: Tamam | STORY: Proje sonunda '**tamam**' dendi: **bitirdi**, teslim edildi.
+
+id 486 L15 | Sеkulе (ثَقُلَ) = Ağır geldi / zorladı | KW: Sekul | STORY: Çanta **sekul** **ağır geldi**: yük **zorladı** ama yola devam etti.
+
+id 487 L15 | Câvezе (جَاوَزَ) = Aştı / geçti | KW: Câviz | STORY: Sınır **câviz** **aştı**: izin belgesiz geçti, gümrükte durduruldu.
+
+id 488 L15 | İstehabbе (اِسْتَحَبَّ) = Sevdi / benimsedi | KW: İstihsal | STORY: Yeni yemeği **istihsal** aşamasında bile sevdi: ilk tadından sonra **benimsedi**, her hafta pazardan aldı.
+
+id 489 L15 | Yüherrifу (يُحَرِّفُ) = Çarpıttı / bozdu | KW: Hurafat | STORY: Rivayetin aslını **hurafat** **çarpıttı**: söz **bozdu**, hakikat bulandı.
+
+id 490 L15 | İstehrece (اِسْتَخْرَجَ) = Çıkardı / dışarı getirdi | KW: İstihrec | STORY: Arkeologlar kalıntıyı **istihrec** **çıkardı**: toprağın altından **dışarı getirdi**.

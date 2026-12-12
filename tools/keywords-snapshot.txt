@@ -1,0 +1,450 @@
+1	Kaale	Kale	Dedi
+2	Kaane	Kanat	Oldu
+3	Âmene	Amin	İnandı
+4	Alime	Ali	Bildi
+5	Ceale	Cila	Yaptı
+6	Kefere	Kefen	İnkâr etti
+7	Câe	Cama	Geldi
+8	Amile	Ameliyat	Amel etti
+9	Âtâ	Ata	Verdi
+10	Reâ	Ray	Gördü
+11	Ete	Ete	Geldi
+12	Şâe	Şah	Diledi
+13	Halaka	Halat	Yarattı
+14	Enzele	Ezin	İndirdi
+15	Kezzabe	Kezzap	Yalanladı
+16	Deâ	Deva	Dua etti / çağırdı
+17	İttaka	Takı	Korundu / sakındı
+18	Hedâ	Hayde	Yol gösterdi
+19	Erâde	Arzu	İstedi
+20	İttebea	Tabi	İzledi
+21	Ersele	Eldiven	Gönderdi
+22	Ehaze	Ecza	Aldı
+23	İttehaze	Tetik	Edindi
+24	Abede	Abdest	Kulluk etti
+25	Zaleme	Zalim	Zulmetti
+26	Seele	Selam	Sordu
+27	Vejede	Vedâ	Buldu
+28	Ehrece	Arıcı	Çıkardı
+29	Ekele	Ekmek	Yedi
+30	Leyse	Leylak	Değildir
+34	Feale	Falan	Yaptı / etti
+35	Nazara	Nazar	Baktı
+36	Zekere	Zikir	Andı / anmaya getirdi
+37	Hâfe	Kafe	Korktu
+38	Katele	Katil	Öldürdü
+39	Recea	Rücu	Döndü
+40	Semie	Sema	Duydu
+41	Tevellea	Teferrüc	Yüz çevirdi
+42	Emere	Emir	Emretti
+43	Dehale	Dahil	Girdi
+44	Ceza	Ceza	Karşılığını verdi
+45	E tâa	Tâat	İtaat etti
+46	Evha	Ev hamısı	Vahyetti
+47	Eşreke	Eş	Ortak koştu
+48	Elka	El kaka	Attı
+49	Veade	Vadeli	Vaat etti
+50	Enfeka	Enflasyon	Harcadı
+51	Gafere	Gafur	Bağışladı
+52	Ehebbe	Hababam	Sevdi
+53	Esâbe	Asap	Isabet etti / etti
+54	Edalle	Dala	Saptırdı
+55	Tâbe	Tövbe	Tövbe etti
+56	Kesabe	Kasa	Kazandı
+57	Nezzele	Nezle	Aşama aşama indirdi
+58	Tela	Talih	Okudu / tilavet etti
+59	Rezeka	Rezerv	Rızık verdi
+60	Kazâ	Kaza	Hüküm verdi / yerine getirdi
+61	Nesere	Nasırlı	Yardımcı oldu
+62	Sabere	Sabır	Sabretti
+63	Cera	Cereme	Aktı / sürdü
+101	Messe	Masa	Dokundu
+102	Darabe	Örnek	Vurdu / örnek verdi
+103	Kâtele	Katliam	Savaştı
+104	Ekâme	Kaymakam	Dikildi / ayaklandı
+105	Harece	Harç	Çıktı
+106	Dalle	Dallama	Şaşırdı / yoldan çıktı
+107	Bease	Bayram	Diriltti / kaldırdı
+108	Ehyâ	Havalandırma	Can verdi / diriltti
+109	Tezekkere	Zikir	Hatırladı / andı
+110	Ehleke	Helak	Yok etti
+111	İfterâ	Fitil	Uydurdu
+112	Zâde	Zayiat	Artırdı
+113	Ketebe	Ketebesi	Yazdı
+114	Zanne	Zan	Sandı / zannetti
+115	Şekere	Şükür	Şükretti
+116	Nebbe'e	Nebi	Haberi verdi
+117	Hekeme	Hüküm	Hükmetti
+118	Nâdâ	Nida	Seslendi / çağırdı
+119	Enzere	Nezir	Korkuttu / uyardı
+120	Sebbehe	Tespih	Tespih etti
+121	İstetâa	İktidar	Gücü yetti
+122	Hemele	Hamal	Taşıdı
+123	Allemme	Allame	Öğretti
+124	Belega	Bülent	Ulaştı / yetişti
+125	Tereke	Terk	Bıraktı
+126	Haşiye	Haşyet	Saygı duydu / çekindi
+127	Meleket	Mülk	Sahip oldu / hükmetti
+128	Udhile	Dahil	İçeri alındı
+129	İstiğfere	İstigfar	Af diledi
+130	İstekbere	Kibriya	Kibirlendi
+131	İhtedâ	Hidayet	Doğru yolu buldu
+132	Tevekkele	Tevekkül	Güvendi / bağlandı
+133	Harreme	Haram	Haram kıldı
+134	Mâte	Meyit	Öldü
+135	Buşşire	Müjde	Müjde aldı
+136	Radıye	Rıza	Razı oldu
+137	Hezine	Hüzün	Üzüldü
+138	Heşere	Mahşer	Toplandı
+139	Neccâ	Neccar	Kurtardı
+140	Redde	Red	İtiraz etti / çevirdi
+141	Ihtelefe	İhtilaf	Ayrıldı / ihtilaf oldu
+142	Zehebe	Zehir	Gitti / yok oldu
+143	Secede	Secde	Secde etti
+144	Nesiye	Nisyan	Unuttu
+145	İbtegâ	İbte	Aradı / istedi
+146	E'râzı	Erzurum	Yüz çevirdi
+147	Kefâ	Kâfi	Yetti / kâfi geldi
+148	Nehâ	Nehir	Yasakladı
+149	Nefe'a	İcabet	Cevap verdi
+150	Lebise	Lebis	Bekledi / kaldı
+151	Ebsara	Islahat	Düzeltti / iyileştirdi
+152	İsticebe	İcabet	Cevap verdi
+153	Esbeha	Rütbe	Yükseltti
+154	Eslahe	Sefer	Hizmete sundu / boyun eğdirdi
+155	Ezâka	Zevk	Tattırdı
+156	Refea	Refe	Yükseltti
+157	Sehhare	Vehbi	Armağan etti
+158	Eslame	Teslim	Teslim oldu / boyun eğdi
+159	Mekere	Makara	Tuzak kurdu
+160	Vehebe	Vehbi	Bağışladı / hediye etti
+161	Ehsene	İhsan	Güzel yaptı / iyilik etti
+162	İşterâ	İşter	Satın aldı
+163	Keteme	Katkı	Gizledi / sakladı
+164	Meşâ	Meşk	Yürüdü
+165	Emâte	Emin	Güvende hissetti
+166	Üstehzie	İmtihan	Sınandı
+167	Vazaa	Hakikat	Hak oldu / gerçekleşti
+168	Emine	Ehli	Helal kıldı
+169	Belev	Bilmece	Sınandı
+170	Hakka	Hakikat	Gerçekleşti / hak oldu
+171	Ehalle	Ehli	Helal kıldı / açtı
+172	Sebeka	Sebap	Önden gitti / geçti
+173	Seâ	Sevgi	Çalıştı / çaba harcadı
+174	E'adde	Kaside	Yemin etti
+175	Arafe	İrfan	Tanıdı / bildi
+176	Teâlâ	Teala	Yüceldi / aşıp geçti
+177	Ekseme	Kasem	Yemin etti
+178	Kassâ	Kasap	Anlattı / anlattı durdu
+179	Kellemme	Acele	Acele etti
+180	Enşee	Enşa	Yarattı / var etti
+181	Yedurru	Zarar	Zarar verdi
+182	İsti'cele	Acele	Acele etti
+183	Yefkehu	Fıkıh	Anladı / kavradı
+184	Nefehe	Nefes	Üfledi
+185	Tebeyyene	Beyan	Aydınlandı / anlaşıldı
+186	Ühfiye	Hafi	Gizlendi / örtüldü
+187	Zükkire	Zikir	Hatırlatıldı
+188	Eserre	Sersem	Gizlice katıldı
+189	Âde	Adet	Geri döndü
+190	Üiide	İade	İade edildi / döndürüldü
+191	Mettea	Vefa	Ödedi / eksiksiz verdi
+192	Emseke	Emseme	Tutup alıkoydu
+193	Ni'me	Nimet	Nimet verdi / ikram etti
+194	Veffâ	Dedektif	Bildirdi / gösterdi
+195	Evfâ	Vefâ	Eksiksiz ödedi / vefâ etti
+196	Ehâta	Hâta	Kuşattı / sardı
+197	Edrâ	Deri	Haber verdi
+198	Üğrıka	Eğri	Saptırdı
+199	Fassale	Fasl	Ayrıntılarıyla anlattı
+200	Faddale	Fazlı	Üstün kıldı
+201	Yetefekkeru	Fikir	Derin düşünür
+202	İnkalebe	Vedat	İstedi / arzu etti
+203	Kerihe	Kireç	Nefret etti
+204	En'ame	Neşat	Nimetlendirip gezdirdi
+205	Vedde	Veddi	İstedi / arzu etti
+206	Üfikе	Fıkra	İğfal edildi
+207	Besata	Zarar	Zarar etti / kaybetti
+208	Etmeme	Sefer	Yolculuk etti
+209	Hasire	Fatura	Açtı / fethetti
+210	İstimea	İstima	Dinledi
+211	Sâre	Sefer	Yolculuk etti
+212	Fetehe	Fethiye	Açtı / fethetti
+213	Ferihе	Ferah	Sevindi / neşelendi
+214	Kaddere	Kader	Takdir etti / ölçtü
+215	Karae	Kırkambar	Okudu
+216	Menne	Menne	Kerem gösterdi
+217	Enbete	Nebe	Bitirdi
+218	İntehâ	Ehliyatsız	Geciktirdi / erteledi
+219	Hâcere	Hicret	Göç etti / taşındı
+220	Vekâ	Vakıf	Korudu / siper etti
+221	Ehhare	Ehliyat	Geciktirdi / erteledi
+222	Ûziye	Eziyet	Ezâ gördü / incindi
+223	Yübdî	Beden	Ortaya çıkardı / gösterdi
+224	Etbea	Tabi	Tâbi etti / uydurdu
+225	Sekene	İskân	Yerleşti / durdu
+226	Şeribe	Eti	Saldırdı / tecavüz etti
+227	Sadaka	Sadakat	Doğru dedi / tasdik etti
+228	Sanaa	Sınai	Yaptı
+229	İ'tedâ	Etiden	Saldırdı / sınırı aştı
+230	Eğrâ	Eğri	Kışkırttı / saptırdı
+231	Ğelebe	Galeb	Galip geldi
+232	Eğnâ	Eğnede	Zengin etti
+233	Efsede	Fesat	Bozdu
+234	Ve'aze	Vasiyet	Öğüt verdi
+235	Ehlefe	Halef	Sözünden döndü / ihlal etti
+236	Sarafе	Halef	Sözünden döndü / ihlal etti
+237	E'tеdеt	I'tad	Hazırladı
+238	Adelе	Adi	Saptı / eğildi
+239	Keşefе	Kaşif	Kaldırdı / giderdi
+240	Kеffеrе	Kefaret	Örttü / kefaret etti
+241	Lekiye	Lokma	Karşılaştı / rastladı
+242	Nеkеhе	Nikahta	Evlendi
+243	Ebâ	Abi	Baş çevirdi
+244	Tеrеbbеsе	Tetikte	Gözetledi / bekledi
+245	Zеаmе	Zan	İdda etti
+246	Esmea	Makam	Güçlendirdi / sağladı
+247	Sevvâ	Veraset	Miras aldı
+248	Yeslâ	Veraset	Miras aldı
+249	Et'ame	Etli	Yedirdi
+250	Ğaşiye	İzin	İzin aldı / soru sordu
+251	Medde	Cehd	İnkar etti / bilmedi
+252	Mekkene	Makam	Yurt verdi / sağlam kıldı
+253	Verisе	Veraset	Miras aldı
+254	Yesifу	Vasıf	Sayıp anlatır / betimler
+255	İstezene	Ezâ	Ezâ verdi
+256	Bedee	Bedel	Başladı
+257	Cehedе	Hadım	Yedi (safına geçti)
+258	Habıta	Hacız	Bastı / baskı yaptı
+259	Hâccе	Hiciv	Çekişti / tartıştı
+260	Yehzerу	Halef	Yemin etti
+261	Halefе	Har	Yığıldı / serildi
+262	Harrа	Hızar	Utandırdı / rezil etti
+263	Ehzâ	Haz	Rezil etti
+264	Tedrî	Zekât	Saflığını artırdı / temizledi
+265	Zekkâ	Zekat	Arıttı / arındı
+266	Sekâ	Seluk	Yürüdü / ilerledi
+267	Selekе	Sülük	Yol tuttu
+268	Isıfâ	Asıf	Seçkinleştirdi
+269	Sellâ	Salat	Namaz kıldı
+270	Tağâ	Tağut	Azdı
+271	E'lеnе	İlan	İlan etti
+272	Kutıа	Kıta	Pare pare kesti
+273	Kattaа	Yakın	Yakînen bilir
+274	Kaadе	Bedava	Ortaya çıktı
+275	Menea	Nazar	Baktı / göz önüne alındı
+276	Yünzerу	Zehir	Giderdi, yok etti
+277	Eversе	Seher	Alay etti
+278	Vakaa	Tabiat	Damgasını vurdu
+279	Yûkınu	Yakin	Yakın bilir / inandı
+280	Bedâ	Bedahet	Göründü / ortaya çıktı
+281	Benâ	Bina	İnşa etti
+282	Ezhebе	Zehir	Götürüp yok etti
+283	Sehirе	Seker	Alay etti
+284	Tabıа	Leblebi	Giyindi / karıştırdı
+285	E'cebe	Acep	Beğendirdi
+286	Aradа	Arza	Arz etti / sundu
+287	Âhede	Ahit	Ahit etti
+288	Yakrabу	Zayi	Zayi etti
+289	Kezabе	Talak	Bıraktı, boşadı
+290	Lebesе	Lebus	Giydi / karıştırdı
+291	Temettaa	Meta	Faydalandı
+292	Enâbе	Enab	Dönüp yöneldi
+293	Sеrrаfе	Sarraf	Çeşitlendirdi
+294	Edâa	İstikamet	Dosdoğru durdu
+295	Tallakе	Talak	Boşadı
+296	Zaharе	Mermer	Geçti, uğradı
+297	Fesakе	Nane	Attı, fırlattı
+298	Fatarе	Nezaket	Çekip aldı, çıkardı
+299	Tekabbele	Yasemin	Ulaşır, erişir
+300	İstekâme	Istikamet	Dosdoğru durdu
+301	Emeddе	Amade	Uzadı
+302	Merrе	Merdiven	Geçti / uğradı
+303	Nebazе	Ayyuka çıkma	Güçlendirdi, destekledi
+304	Nezaa	Bereket	Kutladı, bereketledi
+305	Yesılу	Selul	Ulaşır
+306	Yûlicu	Cin	Sakındı, uzak durdu
+307	Yuâhızу	Haya	Utanır, haya eder
+308	Evâ	Av	Barındırdı
+309	Eyyedе	Rekabet	Bindi
+310	Tebarеkе	Remil	Attı, fırlattı
+311	Tebiе	Tabi	Uydu
+312	İctenebе	Haram	Kaçındı
+313	Yestehıyу	Sarı	Koşar, yarışır
+314	Hâzı	Havuz	Daldı
+315	Rеkibе	Rekor	Bindi
+316	Remâ	Remi	Attı
+317	İrtâbе	Reybа	Şüphe etti
+318	Yetesâelu	Selam	Soruştular
+319	Yusâriu	Sırat	Yarıştı
+320	Yudâifu	Afiş	Açıkça bildirdi
+321	İntalakе	Talak	Fırladı
+322	Yûkinûn	Yakın	Yakinen bilirler
+323	E'cebe	Acabe	Beğendirdi
+324	Halefe	Dahı	Güldü
+325	Ehzâ	Hezyan	Rezil etti
+326	Tedrî	Derya	Bilmez / haberim yok
+327	Zekkâ	Kebap	Büyük oldu / büyüdü
+328	Istafâ	Yas	Umudunu kesti / ümitsizleşti
+329	Sellâ	Salla	Namaz kıldı
+330	Tağâ	Şahit	Tanıklık etti
+331	E'lene	Alem	İlan etti
+332	Yünzeru	Nazır	Bekletilir / mühlet
+333	Yakrabu	Kalp	Çevirdi / ters düz etti
+334	Temettaa	Nezle	İndi / kondu
+335	Enâbe	Nabız	Dönüp yöneldi
+336	Edâa	Zayi	Zayi etti
+337	Tallake	Elif	Kalpleri kaynaştırdı / birleştirdi
+338	Tekabbele	Kabul	Kabul etti
+339	Yûlicu	Beyendi	Layık olur / yaraşır
+340	Yuâhızu	Muhasabe	Hesabını sordu
+341	Evâ	Ev	Sığındı / barındırdı
+342	Eyyede	Dayanak	Güçlendirdi / destekledi
+343	Tebarake	Bereket	Çok bereketli / yüce
+344	Tebie	Tabiat	Uydu / tabi oldu
+345	İctenebe	Cinayet	Uzak durdu / kaçındı
+346	Hâzı	Havuz	Daldı / koyuldu
+347	Rekibe	Rekor	Bindi
+348	İrtâbe	Rey	Şüpheye düştü
+349	Yetesâelu	Selam	Birbirine sorar
+350	Yusâriu	Sürat	Yarışır / hızlanır
+351	Yudâifu	Zarar	Katlar / artırır
+352	Revâ	Rivayet	Aktardı / rivayet etti
+353	İzdâde	Zırhlı	Donandı / güçlendi
+354	Semmâ	İsim	Ad koydu / adlandı
+355	İştehet	İstek	İstedi / şehvet duydu
+356	Yetmau	Tamah	Tamah etti / çıkar peşinde koştu
+357	Tâfe	Tavaf	Turladı / dolaştı
+358	E'tâ	Atâ	Bağışladı / verdi
+359	Teâle	Teala	Çok yücedir / yücelir
+360	Eğvâ	Gönül	Saptırdı / yoldan çıkardı
+361	Teferrake	Fırın	Ayrıldı / bölündü
+362	Kebure	Kebap	Büyük oldu / büyüdü
+363	Keffe	Kefe	Elini kesti / durdurdu
+364	Kâde	Kader	Neredeyse oldu
+365	Nefere	Nefes	Kaçtı / firar etti
+366	Yehbitu	Ehliyet	İndi / iner
+367	Hemme	Hemdem	Kastetti / niyetlendi
+368	Hevâ	Heves	Sevdi / heveslendi
+369	Yeise	Yas	Umudunu kesti
+370	Yestebşiru	Müjde	Müjde alır / sevınır
+371	Hadare	Hazır	Huzura geldi / katıldı
+372	Hafıza	Hafıza	Ezberledi / korudu
+373	Delle	Delil	Gösterdi / delâlet etti
+374	Dâme	Dayı	Sürdü / devam etti
+375	Sîka	Sığırcık	Sürüldü / götürüldü
+376	Şâkka	Şaka	Çekişti / tartıştı
+377	Eşhede	Şahit	Tanıklık etti
+378	Dahıke	Dahı	Güldü
+379	Dâka	Dar	Daraldı / sıkıştı
+380	Ittalea	Talebe	Haberdar oldu / çıktı
+381	Adda	Adet	Saydı / addetti
+382	İ'tezele	İnziva	Uzaklaştı / inzivaya çekildi
+383	Amiye	Amâ	Kör oldu / gözden yoksun kaldı
+384	İftedâ	Fide	Fidye verdi / kurtardı
+385	Efâza	Fazla	Coştu / taştı
+386	Kullife	Kefil	Sorumlu tutuldu / görev verildi
+387	İltekâ	İletişim	Buluştu / karşılaştı
+388	Yucîru	Sığınak	Sığındı / barındırdı
+389	Yehfâ	Sır	Gizli kaldı / saklandı
+390	Edrake	Derin	Anladı / idrak etti
+391	Zâğa	Ziya	Şaştı / yol değiştirdi
+392	Esrafe	Sarf	Aşırıya gitti / israf etti
+393	Esrâ	Seyir	Gece yürüyüşü yaptı
+394	Selleme	Selam	Teslim etti / selam verdi
+395	Şedede	İddia	Bağladı / sımsıkı yaptı
+396	Yesfahu	Sefahat	Yüz çevirdi / aldırmadı
+397	Âkabe	Akıbet	Sonunu getirdi / cezalandırdı
+398	Ğazıbe	Gazap	Kızdı / öfkelendi
+399	Fücciret	Fıçır	Patlatıldı / yarıldı
+400	Ferret	Fırr	Kaçtı / kaçınarak çekildi
+401	Kallabe	Kalp	Devirdi / alt üst etti
+402	Müliet	Mal	Dolduruldu
+403	Yetemenne	İstek	Diledi / istedi
+404	Nezele	Göze	İndi / baktı
+405	Nakaza	Mukayese	Bozdu / feshetti
+406	Nekese	Dalama	Sözünden döndü / caydı
+407	Vesia	Kasa	Sığdı / doldu
+408	Âsere	Tercih	Tercih etti / üstün kıldı
+409	Ellefe	Alâka	Kaynaştırdı / birleştirdi
+410	Ênese	Ülfet	Şefkatle yaklaştı / dost oldu
+411	Besse	Bülten	Yaydı / duyurdu
+412	Yebhasu	Bahşiş	Eksiltti / hakkını yedi
+413	Teberrea	Teberri	Uzak durdu / kendini akladı
+414	Bereze	Bariz	Ortaya çıktı / meydana geldi
+415	Bataşe	Batarya	Saldırdı / gücünü gösterdi
+416	Beket	Bebe	Ağladı
+417	İntasare	İntisar	Yardım diledi / destek buldu
+418	Yünkasu	Noksan	Eksilir / azalır
+419	Yeziru	Vezir	Yük taşır / kefaret olur
+420	Yeste'hiru	Tehir	Geciktirir / tehir eder
+421	Yenbağî	Yakışır	Yakışır / münasip olur
+422	Belleğe	Bellek	Ulaştırdı / bildirdi
+423	Bâe	Bâki	Döndü / varıp kaldı
+424	Bâyaa	Bayi	Sattı / biat etti
+425	Sukıfe	Sıkı	Yakalandı / ele geçirildi
+426	Zerea	Zorba	Kötülüğe azmetti / yeltendi
+427	Yüeddi	Eda	Ödedi / yerine getirdi
+428	Besse	Basın	Yaydı / duyurdu
+429	Bataşe	Zorbalar	Saldırdı / zulmetti
+430	Esâre	Eser	Kaldırdı / topraktan çıkardı
+431	Ecreme	Cürüm	Suç işledi / günaha girdi
+432	Cehere	Cehr	Açığa vurdu / ilan etti
+433	Yechel	Cehl	Cahillik etti / bilmezlikten geldi
+434	Ehsıne	İffet	İffetli kıldı / korudu
+435	Hateme	Hatim	Mühürledi / damga vurdu
+436	Halefe	Halef	Arkadan geldi / yerine geçti
+437	İstehlefе	İstihalef	Vekil bıraktı / yerine bıraktı
+438	Hânе	Hain	Hainlik etti / ihanet etti
+439	Deresе	Silgi	Sildi / geçersiz kıldı
+440	Defea	Dift	Dürttü / itti
+441	Zübıhе	Zebiha	Kesildi / boğazlandı
+442	Recemе	Recm	Taşladı / taş attı
+443	Erdıaт	Erzık	Emzirdi
+444	Yerkeu	Rekü	Eğildi / secde etti
+445	Yerhakу	Rehak	Bastırdı / ezdi
+446	Züvvicеt	Zevc	Evli kıldı / evlendirdi
+447	İstebakе	İstebk	Yarıştı / öne geçti
+448	Selefе	Selefi	Geçti / önce geldi
+449	Esâe	Esât	Kötülük etti
+450	Süyyirеt	Seyr	Sürüldü / yola çıkarıldı
+451	Şerahе	Şerh	Genişletti / açtı
+452	Yeşfeu	Şefaat	Şefaat etti / aracılık etti
+453	İnşakkа	İnşıkak	Yarıldı / split oldu
+454	Taimе	Taam	Yedi / lokma tattı
+455	Tümisеt	Tüms	Örtüldü / kapandı
+456	Tetahharе	Taharet	Temizlendi / arındı
+457	Atâ	Ata	Aştı / sınırı geçti
+458	Teassе	Taass	Sekti / takıldı
+459	Acilе	Acil	Acele etti
+460	Yea'tızır	Özür	Özür diledi
+461	Yearucу	Arıç	Yükseldi / tırmandı
+462	İ'tesamе	İ'tisem	Sarıldı / tutundu
+463	Akаrе	Akur	Deldi / yaraladı
+464	Yüammerу	Ömür	Ömür verdi / uzun ömürlü kıldı
+465	Gellе	Goll	Aldattı / zincirledi
+466	Yüftî	Fetva	Dini soruşturdu / fetva sordu
+467	Ferratı	Ferah	Boşa harcadı / savurdu
+468	Fasalе	Fasl	Ayırdı / ayırt etti
+469	Kabаzı	Kabza	Topladı / aldı
+470	Karrаbе	Kurban	Yaklaştırdı / yakın kıldı
+471	Iktarabе	Yaklaştı	Yaklaştı / sokuldu
+472	Tekarrа	Tekarruf	Yakın oldu / yaklaşan
+473	Tekattаа	Kâğıt	Kesildi / doğradı
+474	İktesebе	İktisap	Kazandı / servet edindi
+475	Yemterу	Şüphe	Şüphe etti / emin olamadı
+476	Nesаhе	Nasihat	Nasihatte bulundu / öğüt verdi
+477	İhcür	Hicret	Hicret etti / göç etti
+478	Evşâ	Vasiyet	Vasiyet etti / tavsiye etti
+479	Tevâsе	Tavsiye	Vasıf emretti / peş peşe emretti
+480	Evkadе	Vakıf	Ateş yaktı / tutuşturdu
+481	Vehеnе	Vehne	Zayıfladı / gücü azaldı
+482	Teessе	Tees	Ümitsizlik etti / yasa boğuldu
+483	Yübtılу	Batal	Geçersiz kıldı / iptal etti
+484	Bеyyеtе	Beyt	Gece karanlığında karar kıldı
+485	Tеmmе	Tamam	Tamamlandı / bitirdi
+486	Sеkulе	Sekul	Ağır geldi / zorladı
+487	Câvezе	Câviz	Aştı / geçti
+488	İstehabbе	İstihsal	Sevdi / benimsedi
+489	Yüherrifу	Hurafat	Çarpıttı / bozdu
+490	İstehrece	İstihrec	Çıkardı / dışarı getirdi

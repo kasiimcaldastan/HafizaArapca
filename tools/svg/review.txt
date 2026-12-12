@@ -1,0 +1,420 @@
+2 feale | Yaptı | #78 "yap" -> hammer+person+crate
+2 nazara | Baktı | #55 "bakti" -> eye+person+cloud
+2 zekere | Andı | #38 "andi" -> beads+person+hangingLamp
+2 hafe | Korktu | #142 "kork" -> person+fence+question
+2 katele | Öldürdü | #76 "öldür" -> sword+person+fire
+2 recea | Döndü | #63 "dön" -> person+road+signpost
+2 semie | Duydu | #56 "duydu" -> whisper+person+cloud
+2 tevellea | Yüz çevirdi | #63 "çevir" -> person+road+signpost
+2 emere | Emretti | #155 "emret" -> person+scroll+banner
+2 dehale | Girdi | #57 "gir" -> door+person+footprints
+2 ceza | Karşılığını verdi | #104 "karşiliğ" -> scales+gavel+coins
+2 etaa | İtaat etti | #36 "itaat" -> person+prayerMat+hangingLamp
+2 evha | Vahyetti | #163 "vahyet" -> tablet+person+cloudRain
+2 esreke | Ortak koştu | #43 "ortak koş" -> stone+person+question
+2 elka | Attı | #84 "atti" -> person+ball+child
+2 veade | Vaat etti | #41 "vaat" -> person+scrollSeal+openBook
+2 enfeka | Harcadı | #70 "harca" -> person+wallet+coins
+2 gafere | Bağışladı | #71 "bağişla" -> hands+gift+heart
+2 ehebbe | Sevdi | #16 "sev" -> heart+person+gift
+2 esabe | Isabet etti | #156 "isabet" -> target+person+ball
+2 edalle | Saptırdı | #64 "sapti" -> person+signpost+cloud
+2 tabe | Tövbe etti | #37 "tövbe" -> person+openBook+beads
+2 kesabe | Kazandı | #69 "kazan" -> wallet+coins+chest
+2 nezzele | Aşama aşama indirdi | #29 "aşama aşama" -> stairs+cloudRain+tablet
+2 tela | Okudu | #49 "oku" -> openBook+person+lamp
+2 rezeka | Rızık verdi | #35 "rizik" -> basket+wheat+apple
+2 kaza | Hüküm verdi | #103 "hüküm" -> gavel+scales+paper
+2 nesere | Yardımcı oldu | #159 "yardim" -> hands+person+person
+2 sabere | Sabretti | #39 "sabret" -> hourglass+person+sunClock
+2 cera | Aktı | #89 "akti" -> river+fish+tree
+3 l3w01 | Dokundu | #149 "dokun" -> hands+person+heart
+3 l3w02 | Vurdu | #78 "vurdu" -> hammer+person+crate
+3 l3w03 | Savaştı | #77 "savaş" -> sword+person+shield
+3 l3w04 | Dikti | #92 "dik" -> tree+garden+watering
+3 l3w05 | Çıktı | #58 "çik" -> ladder+person+mountain
+3 l3w06 | Şaşırdı | #53 "şaşir" -> question+person+signpost
+3 l3w07 | Diriltti | #101 "dirilt" -> veil+person+bird
+3 l3w08 | Can verdi | #101 "can ver" -> veil+person+bird
+3 l3w09 | Hatırladı | #38 "hatirla" -> beads+person+hangingLamp
+3 l3w10 | Yok etti | #76 "yok et" -> sword+person+fire
+3 l3w11 | Uydurdu | #30 "uydur" -> question+person+mirror
+3 l3w12 | Artırdı | #131 "artir" -> basket+wheat+coins
+3 l3w13 | Yazdı | #50 "yaz" -> quill+inkwell+paper
+3 l3w14 | Sandı | #47 "sandi" -> question+person+mirror
+3 l3w15 | Şükretti | #38 "şükret" -> beads+person+hangingLamp
+3 l3w16 | Haberi verdi | #46 "haber ver" -> envelope+person+paper
+3 l3w17 | Hükmetti | #103 "hükmet" -> gavel+scales+paper
+3 l3w18 | Seslendi | #44 "seslen" -> megaphone+person+paper
+3 l3w19 | Korkuttu | #142 "kork" -> person+fence+question
+3 l3w20 | Tespih etti | #38 "tespih" -> beads+person+hangingLamp
+3 l3w21 | Gücü yetti | #153 "yetti" -> basket+person+wheat
+3 l3w22 | Taşıdı | #79 "taşi" -> person+suitcase+sack
+3 l3w23 | Öğretti | #48 "öğret" -> person+openBook+tablet
+3 l3w24 | Ulaştı | #58 "ulaş" -> ladder+person+mountain
+3 l3w25 | Bıraktı | #148 "birak" -> person+footprints+signpost
+3 l3w26 | Saygı duydu | #56 "duydu" -> whisper+person+cloud
+3 l3w27 | Sahip oldu | #1 "sahip ol" -> chest+crown+person
+3 l3w28 | İçeri alındı | #57 "içeri alin" -> door+person+footprints
+3 l3w29 | Af diledi | #16 "diledi" -> heart+person+gift
+3 l3w30 | Kibirlendi | #3 "kibirlen" -> crown+person+banner
+4 l4w01 | Doğru yolu buldu | #105 "doğru" -> seal+person+openBook
+4 l4w02 | Güvendi | #73 "güven" -> shield+person+hands
+4 l4w03 | Haram kıldı | #74 "haram" -> lock+person+fence
+4 l4w04 | Öldü | #100 "öldü" -> stone+person+tree
+4 l4w05 | Müjde aldı | #46 "müjde" -> envelope+person+paper
+4 l4w06 | Razı oldu | #0 "razi" -> heart+person+hands
+4 l4w07 | Üzüldü | #143 "üzül" -> person+cloudRain+veil
+4 l4w08 | Toplandı | #27 "toplan" -> tent+person+person
+4 l4w09 | Kurtardı | #73 "kurtar" -> shield+person+hands
+4 l4w10 | İtiraz etti | #32 "itiraz" -> person+signpost+question
+4 l4w11 | Ayrıldı | #117 "ihtilaf" -> fence+person+person
+4 l4w12 | Gitti | #157 "gitti" -> signpost+person+cloud
+4 l4w13 | Secde etti | #36 "secde" -> person+prayerMat+hangingLamp
+4 l4w14 | Unuttu | #106 "unuttu" -> veil+person+cloud
+4 l4w15 | Aradı | #147 "ara" -> person+lampPost+compass
+4 l4w16 | Yüz çevirdi | #63 "çevir" -> person+road+signpost
+4 l4w17 | Yetti | #153 "yetti" -> basket+person+wheat
+4 l4w18 | Yasakladı | #74 "yasak" -> lock+person+fence
+4 l4w19 | Fayda verdi | #149 "fayda ver" -> hands+person+heart
+4 l4w20 | Bekledi | #39 "bekle" -> hourglass+person+sunClock
+4 l4w21 | Gördü | #55 "gör" -> eye+person+cloud
+4 l4w22 | Cevap verdi | #152 "cevap" -> megaphone+person+person
+4 l4w23 | Sabaha karşı yürüdü | #61 "yürü" -> person+footprints+signpost
+4 l4w24 | İslah etti | #78 "islah" -> hammer+person+crate
+4 l4w25 | Tattırdı | #87 "tat" -> apple+child+bread
+4 l4w26 | Yükseltti | #58 "yüksel" -> ladder+person+mountain
+4 l4w27 | Boyun eğdirdi | #36 "boyun eğ" -> person+prayerMat+hangingLamp
+4 l4w28 | Teslim oldu | #36 "teslim ol" -> person+prayerMat+hangingLamp
+4 l4w29 | Tuzak kurdu | #107 "tuzak" -> fence+person+question
+4 l4w30 | Bağışladı | #71 "bağişla" -> hands+gift+heart
+5 l5w01 | Güzel yaptı | #78 "yap" -> hammer+person+crate
+5 l5w02 | Satın aldı | #26 "satin al" -> wallet+basket+coins
+5 l5w03 | Gizledi | #97 "gizle" -> veil+person+moon
+5 l5w04 | Yürüdü | #61 "yürü" -> person+footprints+signpost
+5 l5w05 | Öldürdü | #76 "öldür" -> sword+person+fire
+5 l5w06 | Alay edildi | #44 "alay" -> megaphone+person+paper
+5 l5w07 | Bıraktı | #148 "birak" -> person+footprints+signpost
+5 l5w08 | Güvende oldu | #73 "güven" -> shield+person+hands
+5 l5w09 | İmtihan edildi | #150 "imtihan" -> paper+person+quill
+5 l5w10 | Gerçekleşti | #105 "gerçek" -> seal+person+openBook
+5 l5w11 | Helal kıldı | #75 "helal" -> key+gate+hands
+5 l5w12 | Önden gitti | #108 "önden git" -> flag+person+signpost
+5 l5w13 | Çalıştı | #31 "çaliş" -> person+hammer+crate
+5 l5w14 | Hazırladı | #154 "hazirla" -> crate+person+flag
+5 l5w15 | Tanıdı | #52 "tanidi" -> lamp+person+openBook
+5 l5w16 | Yüceldi | #165 "yüce" -> crown+person+banner
+5 l5w17 | Yemin ettirdi | #40 "yemin" -> hands+seal+person
+5 l5w18 | Anlattı | #45 "anlat" -> person+megaphone+person
+5 l5w19 | Konuştu | #45 "konuş" -> person+megaphone+person
+5 l5w20 | Yarattı | #102 "yarat" -> flower+hands+butterfly
+5 l5w21 | Zarar verir | #151 "zarar" -> fire+person+wallet
+5 l5w22 | Acele etmelerini istedi | #16 "istedi" -> heart+person+gift
+5 l5w23 | Anladı | #52 "anla" -> lamp+person+openBook
+5 l5w24 | Üfledi | #95 "üfle" -> cloudRain+person+umbrella
+5 l5w25 | Aydınlandı | #96 "aydin" -> lamp+person+hangingLamp
+5 l5w26 | Gizlendi | #97 "gizle" -> veil+person+moon
+5 l5w27 | Hatırlatıldı | #38 "hatirla" -> beads+person+hangingLamp
+5 l5w28 | Gizlendi | #97 "gizle" -> veil+person+moon
+5 l5w29 | Geri döndü | #63 "dön" -> person+road+signpost
+5 l5w30 | İade edildi | #63 "iade" -> person+road+signpost
+6 l6w01 | Faydalandırdı | #137 "faydalan" -> basket+person+coins
+6 l6w02 | Tutup alıkoydu | #72 "alikoy" -> chains+person+shield
+6 l6w03 | Nimet verdi | #71 "nimet" -> hands+gift+heart
+6 l6w04 | Vefâ etti | #105 "vefâ" -> seal+person+openBook
+6 l6w05 | Eksiksiz ödedi | #82 "öde" -> coins+person+paper
+6 l6w06 | Kuşattı | #10 "kuşat" -> gate+fence+person
+6 l6w07 | Durumunu ortaya koydu | #46 "durumunu ortaya" -> envelope+person+paper
+6 l6w08 | Boğuldu | #89 "boğul" -> river+fish+tree
+6 l6w09 | Ayrıntılarıyla anlattı | #45 "anlat" -> person+megaphone+person
+6 l6w10 | Üstün kıldı | #165 "üstün" -> crown+person+banner
+6 l6w11 | Derin düşünür | #11 "düşün" -> person+lamp+hourglass
+6 l6w12 | Döndü | #63 "dön" -> person+road+signpost
+6 l6w13 | Nefret etti | #64 "nefret" -> person+signpost+cloud
+6 l6w14 | Nimetlendirip gezdirdi | #71 "nimet" -> hands+gift+heart
+6 l6w15 | İstedi | #16 "istedi" -> heart+person+gift
+6 l6w16 | İğfal edildi | #161 "iğfal" -> signpost+person+question
+6 l6w17 | Genişletti | #131 "genişlet" -> basket+wheat+coins
+6 l6w18 | Tamamladı | #130 "tamamla" -> seal+person+flag
+6 l6w19 | Zarar etti | #151 "zarar" -> fire+person+wallet
+6 l6w20 | Dinledi | #56 "dinle" -> whisper+person+cloud
+6 l6w21 | Yolculuk etti | #60 "yolculuk" -> camel+datePalm+tent
+6 l6w22 | Açtı | #75 "açti" -> key+gate+hands
+6 l6w23 | Sevindi | #13 "sevin" -> person+balloon+sun
+6 l6w24 | Takdir etti | #103 "takdir" -> gavel+scales+paper
+6 l6w25 | Okudu | #49 "oku" -> openBook+person+lamp
+6 l6w26 | Kerem gösterdi | #71 "kerem" -> hands+gift+heart
+6 l6w27 | Bitirdi | #92 "bitirdi" -> tree+garden+watering
+6 l6w28 | Sonu erişti | #58 "eriş" -> ladder+person+mountain
+6 l6w29 | Göç etti | #60 "göç" -> camel+datePalm+tent
+6 l6w30 | Korudu | #73 "koru" -> shield+person+hands
+7 l7w01 | Geciktirdi | #39 "geciktir" -> hourglass+person+sunClock
+7 l7w02 | Ezâ gördü | #17 "ezâ" -> person+cloudRain+question
+7 l7w03 | Ortaya çıkardı | #18 "ortaya çikar" -> lamp+person+hangingLamp
+7 l7w04 | Tâbi etti | #61 "tâbi et" -> person+footprints+signpost
+7 l7w05 | Yerleşti | #66 "yerleş" -> person+house+bench
+7 l7w06 | İçti | #88 "iç" -> cup+pool+apple
+7 l7w07 | Doğru dedi | #105 "doğru" -> seal+person+openBook
+7 l7w08 | Yaptı | #78 "yap" -> hammer+person+crate
+7 l7w09 | Saldırdı | #77 "saldir" -> sword+person+shield
+7 l7w10 | Kışkırttı | #161 "kişkirt" -> signpost+person+question
+7 l7w11 | Galip geldi | #109 "galip" -> flag+crown+person
+7 l7w12 | Zengin etti | #69 "zengin" -> wallet+coins+chest
+7 l7w13 | Bozdu | #166 "boz" -> hammer+person+crate
+7 l7w14 | Öğüt verdi | #41 "öğüt" -> person+scrollSeal+openBook
+7 l7w15 | Sözünden döndü | #63 "dön" -> person+road+signpost
+7 l7w16 | Çevirdi | #63 "çevir" -> person+road+signpost
+7 l7w17 | Hazırladı | #154 "hazirla" -> crate+person+flag
+7 l7w18 | Saptı | #64 "sapti" -> person+signpost+cloud
+7 l7w19 | Kaldırdı | #58 "kaldir" -> ladder+person+mountain
+7 l7w20 | Örttü | #97 "ört" -> veil+person+moon
+7 l7w21 | Karşılaştı | #135 "karşila" -> hands+person+person
+7 l7w22 | Evlendi | #167 "evlen" -> heart+person+gift
+7 l7w23 | Baş çevirdi | #63 "çevir" -> person+road+signpost
+7 l7w24 | Gözetledi | #55 "gözetle" -> eye+person+cloud
+7 l7w25 | İdda etti | #47 "sandi" -> question+person+mirror
+7 l7w26 | Dinletti | #56 "dinle" -> whisper+person+cloud
+7 l7w27 | Düzeltti | #78 "düzeltt" -> hammer+person+crate
+7 l7w28 | Dua eder | #36 "namaz" -> person+prayerMat+hangingLamp
+7 l7w29 | Yedirdi | #86 "yedi" -> bread+child+apple
+7 l7w30 | Bürüdü | #97 "bürü" -> veil+person+moon
+8 l8w01 | Uzattı | #139 "uzat" -> hands+person+gift
+8 l8w02 | Yurt verdi | #66 "yurt" -> person+house+bench
+8 l8w03 | Miras aldı | #28 "miras" -> chest+person+scrollSeal
+8 l8w04 | Sayıp anlatır | #45 "anlat" -> person+megaphone+person
+8 l8w05 | İzin istedi | #16 "istedi" -> heart+person+gift
+8 l8w06 | Başladı | #108 "başla" -> flag+person+signpost
+8 l8w07 | Bilerek inkâr etti | #47 "inkâr" -> question+person+mirror
+8 l8w08 | Boşa çıktı (amel) | #6 "boşa çik" -> hourglass+person+wallet
+8 l8w09 | Çekişti | #77 "çekiş" -> sword+person+shield
+8 l8w10 | Çekinir | #136 "çekin" -> person+question+shield
+8 l8w11 | Yemin eder | #40 "yemin" -> hands+seal+person
+8 l8w12 | Yığıldı | #59 "yiğil" -> cloudRain+stairs+stone
+8 l8w13 | Rezil etti | #168 "rezil" -> person+mirror+question
+8 l8w14 | Bilmez | #51 "bilmez" -> question+person+veil
+8 l8w15 | Arıttı | #90 "arit" -> water+pool+hands
+8 l8w16 | Suladı | #25 "sula" -> watering+tree+pool
+8 l8w17 | Yol tuttu | #61 "yol tut" -> person+footprints+signpost
+8 l8w18 | Seçkinleştirdi | #110 "seçkin" -> crown+person+banner
+8 l8w19 | Namaz kıldı | #36 "namaz" -> person+prayerMat+hangingLamp
+8 l8w20 | Azdı | #91 "azdi" -> fire+person+torch
+8 l8w21 | İlan etti | #15 "ilan et" -> megaphone+person+paper
+8 l8w22 | Kesildi | #76 "kesildi" -> sword+person+fire
+8 l8w23 | Pare pare kesti | #76 "doğra" -> sword+person+fire
+8 l8w24 | Oturdu | #66 "otur" -> person+house+bench
+8 l8w25 | Engelledi | #74 "engelle" -> lock+person+fence
+8 l8w26 | Bekletilir | #39 "bekle" -> hourglass+person+sunClock
+8 l8w27 | Varis kıldı | #28 "varis" -> chest+person+scrollSeal
+8 l8w28 | Vuku buldu | #160 "vuku bul" -> seal+person+clock
+8 l8w29 | Yakînen bilir | #49 "yakînen" -> openBook+person+lamp
+8 l8w30 | Göründü | #19 "görün" -> lamp+person+hangingLamp
+9 l9w01 | İnşa etti | #78 "inşa" -> hammer+person+crate
+9 l9w02 | Götürüp yok etti | #76 "yok et" -> sword+person+fire
+9 l9w03 | Alay etti | #44 "alay" -> megaphone+person+paper
+9 l9w04 | Bastı | #21 "basti" -> seal+person+paper
+9 l9w05 | Beğendirdi | #146 "beğen" -> person+star+heart
+9 l9w06 | Arz etti | #83 "arz" -> hands+person+gift
+9 l9w07 | Ahit etti | #41 "ahit" -> person+scrollSeal+openBook
+9 l9w08 | Yaklaşır | #67 "yaklaş" -> ladder+person+heart
+9 l9w09 | Yalanladı | #47 "yalanla" -> question+person+mirror
+9 l9w10 | Giydi | #133 "giy" -> person+hat+shield
+9 l9w11 | Faydalandı | #137 "faydalan" -> basket+person+coins
+9 l9w12 | Dönüp yöneldi | #63 "dön" -> person+road+signpost
+9 l9w13 | Çeşitlendirdi | #111 "çeşitlendir" -> garden+flower+butterfly
+9 l9w14 | Zayi etti | #70 "zayi" -> person+wallet+coins
+9 l9w15 | Boşadı | #112 "boşa" -> fence+person+gate
+9 l9w16 | Ortaya çıktı | #58 "çik" -> ladder+person+mountain
+9 l9w17 | Yüz çevirdi | #63 "çevir" -> person+road+signpost
+9 l9w18 | Yarattı | #102 "yarat" -> flower+hands+butterfly
+9 l9w19 | Kabul etti | #113 "kabul" -> hands+person+heart
+9 l9w20 | Dosdoğru durdu | #138 "dosdoğru" -> signpost+person+road
+9 l9w21 | Uzattı | #139 "uzat" -> hands+person+gift
+9 l9w22 | Geçti | #108 "geçti" -> flag+person+signpost
+9 l9w23 | Attı | #84 "atti" -> person+ball+child
+9 l9w24 | Çekip aldı | #81 "aldi" -> basket+person+coins
+9 l9w25 | Ulaşır | #58 "ulaş" -> ladder+person+mountain
+9 l9w26 | Katar | #118 "katar" -> chains+person+clock
+9 l9w27 | Hesabını sorgular | #20 "sorgula" -> gavel+scales+paper
+9 l9w28 | Barındırdı | #66 "barin" -> person+house+bench
+9 l9w29 | Güçlendirdi | #119 "güçlen" -> shield+person+crown
+9 l9w30 | Çok bereketlidir | #131 "bereket" -> basket+wheat+coins
+10 l10w01 | Uydu | #61 "uydu" -> person+footprints+signpost
+10 l10w02 | Kaçındı | #64 "kaçin" -> person+signpost+cloud
+10 l10w03 | Utanır | #145 "utan" -> person+veil+heart
+10 l10w04 | Daldı | #89 "dal" -> river+fish+tree
+10 l10w05 | Bindi | #94 "bin" -> horse+person+tree
+10 l10w06 | Attı | #84 "atti" -> person+ball+child
+10 l10w07 | Şüphe etti | #47 "şüphe" -> question+person+mirror
+10 l10w08 | Soruştular | #129 "sor" -> person+person+question
+10 l10w09 | Yarıştı | #62 "yariş" -> person+flag+child
+10 l10w10 | Katlar | #131 "katla" -> basket+wheat+coins
+10 l10w11 | Fırladı | #62 "firla" -> person+flag+child
+10 l10w12 | Yakinen bilirler | #49 "yakinen" -> openBook+person+lamp
+10 l10w13 | Beğendirdi | #146 "beğen" -> person+star+heart
+10 l10w14 | Yemin eder | #40 "yemin" -> hands+seal+person
+10 l10w15 | Rezil etti | #168 "rezil" -> person+mirror+question
+10 l10w16 | Bilmez | #51 "bilmez" -> question+person+veil
+10 l10w17 | Arıttı | #90 "arit" -> water+pool+hands
+10 l10w18 | Seçkinleştirdi | #110 "seçkin" -> crown+person+banner
+10 l10w19 | Namaz kıldı | #36 "namaz" -> person+prayerMat+hangingLamp
+10 l10w20 | Azdı | #91 "azdi" -> fire+person+torch
+10 l10w21 | İlan etti | #15 "ilan et" -> megaphone+person+paper
+10 l10w22 | Bekletilir | #39 "bekle" -> hourglass+person+sunClock
+10 l10w23 | Yaklaşır | #67 "yaklaş" -> ladder+person+heart
+10 l10w24 | Faydalandı | #137 "faydalan" -> basket+person+coins
+10 l10w25 | Dönüp yöneldi | #63 "dön" -> person+road+signpost
+10 l10w26 | Zayi etti | #70 "zayi" -> person+wallet+coins
+10 l10w27 | Boşadı | #112 "boşa" -> fence+person+gate
+10 l10w28 | Kabul etti | #113 "kabul" -> hands+person+heart
+10 l10w29 | Katar (geceyi gündüze) | #118 "katar" -> chains+person+clock
+10 l10w30 | Hesabını sorgular | #20 "sorgula" -> gavel+scales+paper
+11 l11w01 | Sığındı | #66 "siğin" -> person+house+bench
+11 l11w02 | Güçlendirdi | #119 "güçlen" -> shield+person+crown
+11 l11w03 | Çok bereketlidir | #131 "bereket" -> basket+wheat+coins
+11 l11w04 | Uydu | #61 "uydu" -> person+footprints+signpost
+11 l11w05 | Uzak durdu | #64 "uzak dur" -> person+signpost+cloud
+11 l11w06 | Daldı | #89 "dal" -> river+fish+tree
+11 l11w07 | Bindi | #94 "bin" -> horse+person+tree
+11 l11w08 | Şüpheye düştü | #47 "şüphe" -> question+person+mirror
+11 l11w09 | Birbirine sorar | #129 "sor" -> person+person+question
+11 l11w10 | Yarışır | #62 "yariş" -> person+flag+child
+11 l11w11 | Katlar | #131 "katla" -> basket+wheat+coins
+11 l11w12 | Aktardı | #44 "aktar" -> megaphone+person+paper
+11 l11w13 | Donandı | #119 "donan" -> shield+person+crown
+11 l11w14 | Ad koydu | #120 "ad koy" -> quill+person+tablet
+11 l11w15 | İstedi | #16 "istedi" -> heart+person+gift
+11 l11w16 | Tamah etti | #16 "tamah" -> heart+person+gift
+11 l11w17 | Turladı | #121 "turla" -> person+kaaba+road
+11 l11w18 | Bağışladı | #71 "bağişla" -> hands+gift+heart
+11 l11w19 | Çok yücedir | #165 "yüce" -> crown+person+banner
+11 l11w20 | Saptırdı | #64 "sapti" -> person+signpost+cloud
+11 l11w21 | Ayrıldı | #117 "bölün" -> fence+person+person
+11 l11w22 | Büyük oldu | #3 "büyük ol" -> crown+person+banner
+11 l11w23 | Durdurdu | #74 "durdur" -> lock+person+fence
+11 l11w24 | Neredeyse oldu | #5 "neredeyse" -> hourglass+person+clock
+11 l11w25 | Kaçtı | #65 "kaç" -> person+fence+cloud
+11 l11w26 | İndi | #59 "indi" -> cloudRain+stairs+stone
+11 l11w27 | Kastetti | #147 "kastet" -> person+lampPost+compass
+11 l11w28 | Sevdi | #16 "sev" -> heart+person+gift
+11 l11w29 | Umudunu kesti | #116 "umudunu kes" -> person+star+cloud
+11 l11w30 | Müjde alır | #46 "müjde" -> envelope+person+paper
+12 l12w01 | Huzura geldi | #122 "huzura gel" -> person+mihrab+prayerMat
+12 l12w02 | Ezberledi | #49 "ezber" -> openBook+person+lamp
+12 l12w03 | Gösterdi | #54 "delâlet" -> tablet+person+eye
+12 l12w04 | Sürdü | #123 "devam" -> person+signpost+flag
+12 l12w05 | Sürüldü | #60 "sürüldü" -> camel+datePalm+tent
+12 l12w06 | Çekişti | #77 "çekiş" -> sword+person+shield
+12 l12w07 | Tanıklık ettirdi | #54 "tanik" -> tablet+person+eye
+12 l12w08 | Güldü | #12 "güldü" -> person+child+sun
+12 l12w09 | Daraldı | #124 "daral" -> person+fence+gate
+12 l12w10 | Haberdar oldu | #46 "haberdar" -> envelope+person+paper
+12 l12w11 | Saydı | #114 "say" -> paper+person+coins
+12 l12w12 | Uzaklaştı | #68 "uzaklaş" -> person+tent+mountain
+12 l12w13 | Kör oldu | #4 "kör ol" -> eye+person+moon
+12 l12w14 | Fidye verdi | #73 "fidye" -> shield+person+hands
+12 l12w15 | Coştu | #13 "coştu" -> person+balloon+sun
+12 l12w16 | Sorumlu tutuldu | #129 "sor" -> person+person+question
+12 l12w17 | Buluştu | #135 "buluş" -> hands+person+person
+12 l12w18 | Sığındırdı | #66 "siğin" -> person+house+bench
+12 l12w19 | Gizli kaldı | #97 "sakla" -> veil+person+moon
+12 l12w20 | Anladı | #52 "anla" -> lamp+person+openBook
+12 l12w21 | Şaştı | #53 "şaşti" -> question+person+signpost
+12 l12w22 | Aşırıya gitti | #58 "aş" -> ladder+person+mountain
+12 l12w23 | Gece yürüyüşü yaptı | #60 "gece yürüyüş" -> camel+datePalm+tent
+12 l12w24 | Teslim etti | #33 "teslim et" -> person+hands+heart
+12 l12w25 | Bağladı | #72 "bağla" -> chains+person+shield
+12 l12w26 | Yüz çevirdi | #63 "çevir" -> person+road+signpost
+12 l12w27 | Sonunu getirdi | #130 "sonu" -> seal+person+flag
+12 l12w28 | Kızdı | #144 "kiz" -> person+fire+cloudRain
+12 l12w29 | Patlatıldı | #125 "patla" -> stone+person+fire
+12 l12w30 | Kaçtı | #65 "kaç" -> person+fence+cloud
+13 l13w01 | Devirdi | #121 "devir" -> person+kaaba+road
+13 l13w02 | Dolduruldu | #80 "doldur" -> jar+water+coins
+13 l13w03 | Diledi | #16 "diledi" -> heart+person+gift
+13 l13w04 | İndi | #59 "indi" -> cloudRain+stairs+stone
+13 l13w05 | Bozdu | #166 "boz" -> hammer+person+crate
+13 l13w06 | Sözünden döndü | #63 "dön" -> person+road+signpost
+13 l13w07 | Sığdı | #80 "siğdi" -> jar+water+coins
+13 l13w08 | Tercih etti | #165 "tercih" -> crown+person+banner
+13 l13w09 | Kaynaştırdı | #27 "kaynaş" -> tent+person+person
+13 l13w10 | Şefkatle yaklaştı | #67 "yaklaş" -> ladder+person+heart
+13 l13w11 | Yaydı | #139 "yay" -> hands+person+gift
+13 l13w12 | Eksiltti | #70 "eksilt" -> person+wallet+coins
+13 l13w13 | Uzak durdu | #64 "uzak dur" -> person+signpost+cloud
+13 l13w14 | Ortaya çıktı | #58 "çik" -> ladder+person+mountain
+13 l13w15 | Saldırdı | #77 "saldir" -> sword+person+shield
+13 l13w16 | Ağladı | #115 "ağla" -> person+cloudRain+heart
+13 l13w17 | Yardım diledi | #16 "diledi" -> heart+person+gift
+13 l13w18 | Eksilir | #92 "ek" -> tree+garden+watering
+13 l13w19 | Yük taşır | #79 "taşi" -> person+suitcase+sack
+13 l13w20 | Geciktirir | #39 "geciktir" -> hourglass+person+sunClock
+13 l13w21 | Yakışır | #8 "yakiş" -> person+mihrab+heart
+13 l13w22 | Ulaştırdı | #58 "ulaş" -> ladder+person+mountain
+13 l13w23 | Döndü | #63 "dön" -> person+road+signpost
+13 l13w24 | Biat etti | #126 "biat" -> hands+person+crown
+13 l13w25 | Yakalandı | #7 "yakala" -> person+person+chains
+13 l13w26 | Kötülüğe azmetti | #154 "azmet" -> crate+person+flag
+13 l13w27 | Ödedi | #82 "öde" -> coins+person+paper
+13 l13w28 | Yaydı | #139 "yay" -> hands+person+gift
+13 l13w29 | Saldırdı | #77 "saldir" -> sword+person+shield
+13 l13w30 | Kaldırdı | #58 "kaldir" -> ladder+person+mountain
+14 l14w01 | Suç işledi | #78 "işle" -> hammer+person+crate
+14 l14w02 | Açığa vurdu | #22 "açiğa vur" -> megaphone+person+tablet
+14 l14w03 | Cahillik etti | #51 "cahil" -> question+person+veil
+14 l14w04 | İffetli kıldı | #73 "koru" -> shield+person+hands
+14 l14w05 | Mühürledi | #21 "mühür" -> seal+person+paper
+14 l14w06 | Arkadan geldi | #108 "geçti" -> flag+person+signpost
+14 l14w07 | Vekil bıraktı | #148 "birak" -> person+footprints+signpost
+14 l14w08 | Hainlik etti | #77 "hain" -> sword+person+shield
+14 l14w09 | Sildi | #158 "sil" -> paper+person+quill
+14 l14w10 | Dürttü | #169 "dürt" -> person+person+crate
+14 l14w11 | Kesildi | #76 "kesildi" -> sword+person+fire
+14 l14w12 | Taşladı | #85 "taşla" -> stone+person+child
+14 l14w13 | Emzirdi | #170 "emzir" -> person+child+heart
+14 l14w14 | Eğildi | #36 "eğildi" -> person+prayerMat+hangingLamp
+14 l14w15 | Bastırdı | #21 "basti" -> seal+person+paper
+14 l14w16 | Evli kıldı | #24 "evli kil" -> heart+person+gift
+14 l14w17 | Yarıştı | #62 "yariş" -> person+flag+child
+14 l14w18 | Geçti | #108 "geçti" -> flag+person+signpost
+14 l14w19 | Kötülük etti | #77 "kötülük" -> sword+person+shield
+14 l14w20 | Sürüldü | #60 "sürüldü" -> camel+datePalm+tent
+14 l14w21 | Genişletti | #131 "genişlet" -> basket+wheat+coins
+14 l14w22 | Şefaat etti | #23 "şefaat" -> hands+person+person
+14 l14w23 | Yarıldı | #125 "yaril" -> stone+person+fire
+14 l14w24 | Yedi | #86 "yedi" -> bread+child+apple
+14 l14w25 | Örtüldü | #97 "ört" -> veil+person+moon
+14 l14w26 | Temizlendi | #90 "temizle" -> water+pool+hands
+14 l14w27 | Aştı | #58 "aş" -> ladder+person+mountain
+14 l14w28 | Sekti | #127 "sek" -> person+stone+question
+14 l14w29 | Acele etti | #62 "acele" -> person+flag+child
+14 l14w30 | Özür diledi | #16 "diledi" -> heart+person+gift
+15 l15w01 | Yükseldi | #58 "yüksel" -> ladder+person+mountain
+15 l15w02 | Sarıldı | #72 "saril" -> chains+person+shield
+15 l15w03 | Deldi | #128 "del" -> sword+person+fence
+15 l15w04 | Ömür verdi | #34 "ömür" -> sunClock+person+tree
+15 l15w05 | Aldattı | #72 "zincir" -> chains+person+shield
+15 l15w06 | Fetva verir | #42 "fetva" -> tablet+mihrab+quill
+15 l15w07 | Boşa harcadı | #70 "harca" -> person+wallet+coins
+15 l15w08 | Ayırdı | #117 "ayir" -> fence+person+person
+15 l15w09 | Topladı | #81 "topla" -> basket+person+coins
+15 l15w10 | Yaklaştırdı | #9 "yaklaştir" -> ladder+person+heart
+15 l15w11 | Yaklaştı | #67 "yaklaş" -> ladder+person+heart
+15 l15w12 | Yakın oldu | #9 "yakin ol" -> ladder+person+heart
+15 l15w13 | Kesildi | #76 "kesildi" -> sword+person+fire
+15 l15w14 | Kazandı | #69 "kazan" -> wallet+coins+chest
+15 l15w15 | Şüphe eder | #47 "şüphe" -> question+person+mirror
+15 l15w16 | Nasihatte bulundu | #41 "nasihat" -> person+scrollSeal+openBook
+15 l15w17 | Hicret et | #60 "hicret" -> camel+datePalm+tent
+15 l15w18 | Vasiyet etti | #41 "vasiyet" -> person+scrollSeal+openBook
+15 l15w19 | Birbirine iyiliği emretti | #155 "emret" -> person+scroll+banner
+15 l15w20 | Ateş yaktı | #91 "ateş" -> fire+person+torch
+15 l15w21 | Zayıfladı | #14 "zayifla" -> person+wallet+hourglass
+15 l15w22 | Ümitsizlik etti | #116 "ümit" -> person+star+cloud
+15 l15w23 | Geçersiz kıldı | #158 "geçersiz" -> paper+person+quill
+15 l15w24 | Gece karanlığında karar kıldı | #98 "gece" -> moon+star+person
+15 l15w25 | Tamamlandı | #130 "tamamla" -> seal+person+flag
+15 l15w26 | Ağır geldi | #162 "ağir gel" -> person+suitcase+stone
+15 l15w27 | Aştı | #58 "aş" -> ladder+person+mountain
+15 l15w28 | Sevdi | #16 "sev" -> heart+person+gift
+15 l15w29 | Çarpıttı | #166 "çarpit" -> hammer+person+crate
+15 l15w30 | Çıkardı | #58 "çik" -> ladder+person+mountain

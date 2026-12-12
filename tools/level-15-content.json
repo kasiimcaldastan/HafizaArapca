@@ -1,0 +1,152 @@
+[
+ {
+  "meaning": "Yükseldi / tırmandı",
+  "keyword": "Arıç",
+  "story": "Dağcı sabahın ilk ışığında **arıç** gibi **yükseldi**: her adım bir zirveye yaklaştı."
+ },
+ {
+  "meaning": "Sarıldı / tutundu",
+  "keyword": "İ'tisem",
+  "story": "Fırtınada halata **i'tisem** **sarıldı**: tek tutunma noktası onu kurtardı."
+ },
+ {
+  "meaning": "Deldi / yaraladı",
+  "keyword": "Akur",
+  "story": "Dikeni ayağına **akur** gibi **deldi**: acıyı hissetti, dibe doğru batırdı."
+ },
+ {
+  "meaning": "Ömür verdi / uzun ömürlü kıldı",
+  "keyword": "Ömür",
+  "story": "Dede torununa '**ömür** uzun olsun' diye dua etti; sağlığına **ömrünü** kattı."
+ },
+ {
+  "meaning": "Aldattı / zincirledi",
+  "keyword": "Goll",
+  "story": "Futbolda ofsayt taktiğiyle rakibi **aldattılar**: kaleci topu kaptı, **goll** yok! Hıyanet, **goll** sayılmaz."
+ },
+ {
+  "meaning": "Fetva verir / hükmü açıklar",
+  "keyword": "Fetva",
+  "story": "Merak ettiği konuyu hocaya sordu: **fetva** istedi, net cevap aldı."
+ },
+ {
+  "meaning": "Boşa harcadı / savurdu",
+  "keyword": "Ferah",
+  "story": "Maaşını ilk gün **ferah** ferah harcadı: **savurdu**, hafta sonuna kalmadan cebi boşaldı."
+ },
+ {
+  "meaning": "Ayırdı / ayırt etti",
+  "keyword": "Fasl",
+  "story": "Hocanın **fasl** konuları **ayırdı**: bir bölümden diğeri net bir çizgiyle ayrıldı."
+ },
+ {
+  "meaning": "Topladı / aldı",
+  "keyword": "Kabza",
+  "story": "Kiralık ev sahibi **kabza** hesabı **topladı**: ay sonunda cebine koydu, kira kapandı."
+ },
+ {
+  "meaning": "Yaklaştırdı / yakın kıldı",
+  "keyword": "Kurban",
+  "story": "Bayramda akra **kurban** **yaklaştırdı**: komşuya et payı ulaştı, kalpler yakınlaştı."
+ },
+ {
+  "meaning": "Yaklaştı / sokuldu",
+  "keyword": "Yaklaştı",
+  "story": "Namazdaki **iktiâ** onu Rabbine **yaklaştı**: dua ile **sokuldu**, kalbi yumuşadı."
+ },
+ {
+  "meaning": "Yakın oldu / varıp durdu",
+  "keyword": "Tekarruf",
+  "story": "İki kardeş küslüğü bitirdi: **tekarruf** **yakın** oldu, barış sağlandı."
+ },
+ {
+  "meaning": "Kesildi / doğradı",
+  "keyword": "Kâğıt",
+  "story": "**Kâğıdı** makasla şerit **kesti**; süsler pencerelere dizildi."
+ },
+ {
+  "meaning": "Kazandı / servet edindi",
+  "keyword": "İktisap",
+  "story": "Geç olsa da düzenli biriktirdi: **iktisap** onu zengin etti; emek **kazandı**, dükkân açıldı."
+ },
+ {
+  "meaning": "Şüphe eder / emin olamaz",
+  "keyword": "Şüphe",
+  "story": "Anlaşma şartları bulanıktı; **şüphe etti**, açıklama istedi ve emin olmadan imzalamadı."
+ },
+ {
+  "meaning": "Nasihatte bulundu / öğüt verdi",
+  "keyword": "Nasihat",
+  "story": "Amca çocuklarına **nasihat** **verdi**: öğüt cömertti, kalpler yumuşadı."
+ },
+ {
+  "meaning": "Hicret et / göç et (emir kipi)",
+  "keyword": "Hicret",
+  "story": "**Hicret** yolu uzun: göç etti, yeni şehirde ev kurdu."
+ },
+ {
+  "meaning": "Vasiyet etti / tavsiye etti",
+  "keyword": "Vasiyet",
+  "story": "Dede vasiyetnamesini yazdı: **vasiyet** **tavsiye** etti, yol gösterdi."
+ },
+ {
+  "meaning": "Birbirine iyiliği emretti",
+  "keyword": "Tavsiye",
+  "story": "Anne iki kez **tavsiye** **emretti**: hem erken yat hem su iç, ikisini de yaptı."
+ },
+ {
+  "meaning": "Ateş yaktı / tutuşturdu",
+  "keyword": "Vakıf",
+  "story": "Kamp ateşini **vakıf** **yaktı**: kuru dallar **tutuşturdu**, ışık geceyi yendi."
+ },
+ {
+  "meaning": "Zayıfladı / gücü azaldı",
+  "keyword": "Vehne",
+  "story": "Hasta **vehne** dolayı **zayıfladı**: gücü azaldı ama umudu dirildi."
+ },
+ {
+  "meaning": "Ümitsizlik etti / yasa boğuldu",
+  "keyword": "Tees",
+  "story": "İş teklifi gelmeyince **tees** için **ümitsizlik** etti: ama eline ikinci bir teklif geçti."
+ },
+ {
+  "meaning": "Geçersiz kıldı / iptal etti",
+  "keyword": "Batal",
+  "story": "Sahte fatura **batal** olup **geçersiz kılındı**: işlem **iptal edildi**."
+ },
+ {
+  "meaning": "Gece karanlığında karar kıldı",
+  "keyword": "Beyt",
+  "story": "Şair gece karanlığında şiirini **beyt** **karar kıldı**: satırlar sabaha yazıldı."
+ },
+ {
+  "meaning": "Tamamlandı / bitirdi",
+  "keyword": "Tamam",
+  "story": "Proje sonunda '**tamam**' dendi: **bitirdi**, teslim edildi."
+ },
+ {
+  "meaning": "Ağır geldi / zorladı",
+  "keyword": "Sekul",
+  "story": "Çanta **sekul** **ağır geldi**: yük **zorladı** ama yola devam etti."
+ },
+ {
+  "meaning": "Aştı / geçti",
+  "keyword": "Câviz",
+  "story": "Sınır **câviz** **aştı**: izin belgesiz geçti, gümrükte durduruldu."
+ },
+ {
+  "meaning": "Sevdi / benimsedi",
+  "keyword": "İstihsal",
+  "story": "Yeni yemeği **istihsal** aşamasında bile sevdi: ilk tadından sonra **benimsedi**, her hafta pazardan aldı."
+ },
+ {
+  "meaning": "Çarpıttı / bozdu",
+  "keyword": "Hurafat",
+  "story": "Rivayetin aslını **hurafat** **çarpıttı**: söz **bozdu**, hakikat bulandı."
+ },
+ {
+  "meaning": "Çıkardı / dışarı getirdi",
+  "keyword": "İstihrec",
+  "story": "Arkeologlar kalıntıyı **istihrec** **çıkardı**: toprağın altından **dışarı getirdi**."
+ }
+]

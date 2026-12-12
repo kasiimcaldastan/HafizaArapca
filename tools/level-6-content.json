@@ -1,0 +1,152 @@
+[
+ {
+  "meaning": "Faydalandırdı / nimet verdi / gezdirdi",
+  "keyword": "Vefa",
+  "story": "Emekli olduktan sonra şirket primini **vefa** ile **ödedi**; son kuruşuna kadar hakkını verdi."
+ },
+ {
+  "meaning": "Tutup alıkoydu",
+  "keyword": "Emseme",
+  "story": "Kaleci '**Emseme** yap, topu bırak!' der gibi; topu elinde **tutup alıkoydu**; kimse gidemedi."
+ },
+ {
+  "meaning": "Nimet verdi / ikram etti",
+  "keyword": "Nimet",
+  "story": "Sofra **nimet**le doldu; nine misafire en güzel lokmayı **ikram etti**: bereket paylaşınca çoğalır."
+ },
+ {
+  "meaning": "Vefâ etti / sözünü tamamen tuttu",
+  "keyword": "Dedektif",
+  "story": "**Dedektif** ipuçlarını topladı; parmak izi failleri **bildirdi**. Sır artık gizli kalmadı."
+ },
+ {
+  "meaning": "Eksiksiz ödedi / vefâ etti",
+  "keyword": "Vefâ",
+  "story": "Şirket emekliye son primini **vefâ** ile **eksiksiz ödedi**; verilen söz, son kuruşuna kadar tutuldu."
+ },
+ {
+  "meaning": "Kuşattı / sardı",
+  "keyword": "Hâta",
+  "story": "Sabah sisi vadiyi **kuşattı**; '**hâta** gibi her yanı sardı' dedi çoban, güneşi bekledi."
+ },
+ {
+  "meaning": "Durumunu ortaya koydu / haber verdi",
+  "keyword": "Deri",
+  "story": " '**Deri**ni yakan!' cümlesini duyan makine deri ustasına durumu **haber verdi**: haber deriden hızlıydı."
+ },
+ {
+  "meaning": "Boğuldu / suda boğuldu",
+  "keyword": "Eğri",
+  "story": "Bozuk tabela yolcuları **eğri** yola **saptırdı**; rehber doğruya çevirdi."
+ },
+ {
+  "meaning": "Ayrıntılarıyla anlattı",
+  "keyword": "Fasl",
+  "story": "Kitaptaki her bölüm bir '**fasl**'dır; yazar hikayeyi bölüm bölüm **ayrıntılarıyla anlattı**."
+ },
+ {
+  "meaning": "Üstün kıldı",
+  "keyword": "Fazlı",
+  "story": " '**Fazlı** abi kardeşinden hem büyük hem akıllıydı; yaşça da **üstün kıldı** onu."
+ },
+ {
+  "meaning": "Derin düşünür",
+  "keyword": "Fikir",
+  "story": "Kafedeki adam her ' **fikir** ' dediğinde saatlerce **derin düşünür**; kafası asla durmaz."
+ },
+ {
+  "meaning": "Döndü / geri döndü",
+  "keyword": "Vedat",
+  "story": "**Vedat** bey gizli gizli **istedi**: bir gün o işi mutlaka yapacağını söyledi."
+ },
+ {
+  "meaning": "Nefret etti",
+  "keyword": "Kireç",
+  "story": "Boyacı **kireç** kokusundan **nefret etti**; burnunu kısıp hızlı hızlı işini bitirdi."
+ },
+ {
+  "meaning": "Nimetlendirip gezdirdi",
+  "keyword": "Neşat",
+  "story": "Baba yeni alınan bisikletle oğlunu **neşat**la gezdirdi: **nimet** paylaştıkça güzel."
+ },
+ {
+  "meaning": "İstedi / arzu etti",
+  "keyword": "Veddi",
+  "story": "**Veddi**'nin tek dileği vardı: büyüyünce pilot olmak için gece gündüz **isteyip** çalıştı."
+ },
+ {
+  "meaning": "İğfal edildi / saptırıldı",
+  "keyword": "Fıkra",
+  "story": "Gazetedeki yalan **fıkra**ya kanıp **iğfal edilmiş**; **fıkra** okuyan şaşırmıştı."
+ },
+ {
+  "meaning": "Genişletti / bollaştırdı",
+  "keyword": "Zarar",
+  "story": "Borsada son **zarar**ını da alınca pes etti; '**zarar**ın kapanmayınca yenisi gelir' öğrendi."
+ },
+ {
+  "meaning": "Tamamladı / eksikleri tamamladı",
+  "keyword": "Sefer",
+  "story": " '**Sefer** vakti geldi' dedi rehber; kervan Mekke'ye doğru **yolculuk etti**."
+ },
+ {
+  "meaning": "Zarar etti / hüsran etti",
+  "keyword": "Fatura",
+  "story": "Ay sonu **fatura** zarfını kesip **açtı**; kilitli zarfın içinde sürpriz: borç sıfırlanmıştı."
+ },
+ {
+  "meaning": "Dinledi",
+  "keyword": "İstima",
+  "story": "Müzik dersi **istima** saatiydi; çocuklar kulaklıkla sayıları **dinledi**, ritme uymayı öğrendi."
+ },
+ {
+  "meaning": "Yolculuk etti / gece yürüyüşü yaptı",
+  "keyword": "Sefer",
+  "story": "'**Sefer** vakti geldi' dedi rehber; kervan yola **yürüdü**, yıldızlar yol gösterdi."
+ },
+ {
+  "meaning": "Açtı / fethetti / zafer kazandı",
+  "keyword": "Fethiye",
+  "story": "Yelkenli **Fethiye** koyunu **fethetti**: açılan zarfta tatil biletini **açtı**, sevinçti."
+ },
+ {
+  "meaning": "Sevindi / neşelendi",
+  "keyword": "Ferah",
+  "story": "Bahar geldi ev **ferah**ladı; paketi görünce çocuk **sevindi**, neşeyle zıpladı."
+ },
+ {
+  "meaning": "Takdir etti / ölçtü",
+  "keyword": "Kader",
+  "story": "'**Kader**ini kendin yazarsın' dedi nine; her emek **ölçü**lüp **takdir** ile karşılık bulur."
+ },
+ {
+  "meaning": "Okudu",
+  "keyword": "Kırkambar",
+  "story": "Bilge kişi '**Kırkambar** masalı'nı sesli **okudu**; çocuklar büyülenmiş gibi dinledi."
+ },
+ {
+  "meaning": "Kerem gösterdi / bol ikramda bulundu",
+  "keyword": "Menne",
+  "story": "'**Menne** et senden' der gibi; kuru fasulyeyi kimseye göstermeden **kerem gösterdi**."
+ },
+ {
+  "meaning": "Bitirdi / yetiştirdi (bitki vb.)",
+  "keyword": "Nebe",
+  "story": "Büyük '**nebe**' — büyük haberi duyurdu: müjdeyi bitirdi, işi **bitirdi**."
+ },
+ {
+  "meaning": "Sonu erişti / nihayete vardı",
+  "keyword": "Ehliyatsız",
+  "story": "Trafikte '**ehliyatsız** araç' durduruldu; polis ceza yazıp yolculuğu **geciktirdi**."
+ },
+ {
+  "meaning": "Göç etti / taşındı",
+  "keyword": "Hicret",
+  "story": "Köyden şehre **hicret** eden aile yol boyunca eski günleri **anlattı**; yurt değiştirmek, yeni umutla başlar."
+ },
+ {
+  "meaning": "Korudu / siper etti",
+  "keyword": "Vakıf",
+  "story": "Şehrin eski çınarı **vakıf** ağacıydı; herkes onu **korudu**, gölgesinde serinledi."
+ }
+]

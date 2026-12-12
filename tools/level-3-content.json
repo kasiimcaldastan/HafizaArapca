@@ -1,0 +1,152 @@
+[
+ {
+  "meaning": "Dokundu",
+  "keyword": "Masa",
+  "story": "Karanlıkta yürürken **masa**ya çarptı; elini uzatınca sert bir şey **dokundu** ve ne olduğunu anladı."
+ },
+ {
+  "meaning": "Vurdu / örnek verdi",
+  "keyword": "Örnek",
+  "story": "Hoca konuyu bir **örnek**le açıkladı; meseli **vurdu** ve herkes anladı."
+ },
+ {
+  "meaning": "Savaştı",
+  "keyword": "Katliam",
+  "story": "Tarih dersinde **katliam**dan kaçınılmasını anlatan öğretmen sordu: 'Peki kim, niçin **savaştı**? Cevap hep hak içinmiş.'"
+ },
+ {
+  "meaning": "Dikti / ayaklandı / devam ettirdi",
+  "keyword": "Kaymakam",
+  "story": " **Kaymakam** içeri girince herkes ayağa **dikildi**: saygı, doğrulmakla başlar."
+ },
+ {
+  "meaning": "Çıktı",
+  "keyword": "Harç",
+  "story": " **Harç**ını ödemeden müzeden **çıkamayacağını** öğrendi; bilet, kapının anahtarıydı."
+ },
+ {
+  "meaning": "Şaşırdı / yoldan çıktı",
+  "keyword": "Dallama",
+  "story": "At **dallama** yapıverdi; sahibi dizginleri sıktı ve at yoldan **çıkmadı**."
+ },
+ {
+  "meaning": "Diriltti / kaldırdı",
+  "keyword": "Bayram",
+  "story": "**Bayram** sabahı anne herkesi yatağından **kaldırdı**: 'Kalkın, gün doğdu!'"
+ },
+ {
+  "meaning": "Can verdi / diriltti",
+  "keyword": "Havalandırma",
+  "story": "Kapalı odada **havalandırma** yapınca oda yeniden **canlandı**; taze hava ruhunu iade etti."
+ },
+ {
+  "meaning": "Hatırladı / andı",
+  "keyword": "Zikir",
+  "story": "Eski defteri karıştırınca **zikir** tazelendi; unuttuğu her şeyi **hatırladı**."
+ },
+ {
+  "meaning": "Yok etti",
+  "keyword": "Helak",
+  "story": "Tufan mahalleyi **helak** etti; her şey **yok oldu**, sadece hatıralar kaldı."
+ },
+ {
+  "meaning": "Uydurdu",
+  "keyword": "Fitil",
+  "story": "**Fitil** gibi kışkırtan çocuk hiç olmayan bir olayı **uydurdu**; gerçeği herkes biliyordu."
+ },
+ {
+  "meaning": "Artırdı",
+  "keyword": "Zayiat",
+  "story": "**Zayiat**ı azaltanın kârı **artı**rdı; esnaf tasarrufun sırrını öğretti."
+ },
+ {
+  "meaning": "Yazdı",
+  "keyword": "Ketebesi",
+  "story": "Kitabın **ketebesi**nde usta imzası vardı: 'Ben bu eseri **yazdım**' diyor gibiydi."
+ },
+ {
+  "meaning": "Sandı / zannetti",
+  "keyword": "Zan",
+  "story": "Sınavda kopya çektiği **zan**n edilen çocuk; herkes ona **zan** altında baktı, sonra temizlendi."
+ },
+ {
+  "meaning": "Şükretti",
+  "keyword": "Şükür",
+  "story": "Sofra kurulunca '**Şükür** olsun' dedi; nimete **şükretti**."
+ },
+ {
+  "meaning": "Haberi verdi",
+  "keyword": "Nebi",
+  "story": "**Nebi**, ümmetine Allah'ın mesajını **haber veren** elçidir; haber getiren, emanet taşır."
+ },
+ {
+  "meaning": "Hükmetti",
+  "keyword": "Hüküm",
+  "story": "**Hüküm** okunduğunda salon sessizleşti; hâkim delile bakıp kararı **hükmetti**."
+ },
+ {
+  "meaning": "Seslendi / çağırdı",
+  "keyword": "Nida",
+  "story": "Bahçeden bir **nida** yükseldi; sesini duyan koştu. Her nida, bir çağrıdır!"
+ },
+ {
+  "meaning": "Korkuttu / uyardı",
+  "keyword": "Nezir",
+  "story": "Fener **nezir** gibidir: gemiye tehlikeyi **uyarı**r. Uyaran, seven demektir."
+ },
+ {
+  "meaning": "Tespih etti",
+  "keyword": "Tespih",
+  "story": "**Tespih** taneleri tek tek sayıldı; her tane bir **tesbih**, her nefes bir övgüydü."
+ },
+ {
+  "meaning": "Gücü yetti",
+  "keyword": "İktidar",
+  "story": "**İktidar** yetkisini kötüye kullanmadı; gücü yettiği halde hep adaletle hareket etti."
+ },
+ {
+  "meaning": "Taşıdı",
+  "keyword": "Hamal",
+  "story": "**Hamal** çuvalı omzuna vurup **taşıdı**; ağır yük, hafif yüreklenince kolaydı."
+ },
+ {
+  "meaning": "Öğretti",
+  "keyword": "Allame",
+  "story": "**Allame** hoca herkese bir şeyler **öğretti**: bilgi, paylaştıkça çoğalır."
+ },
+ {
+  "meaning": "Ulaştı / yetişti",
+  "keyword": "Bülent",
+  "story": "**Bülent**, otobüsü son anda yakaladı: vakte **ulaştı**."
+ },
+ {
+  "meaning": "Bıraktı",
+  "keyword": "Terk",
+  "story": "Kavga '**Terk**' dedi ve alışkanlığını **bıraktı**; vazgeçmek, yenilgi değil zaferdir."
+ },
+ {
+  "meaning": "Saygı duydu / çekindi",
+  "keyword": "Haşyet",
+  "story": "Büyüklerinin karşısında **haşyet** duyar: korku değil, derin bir **saygı**."
+ },
+ {
+  "meaning": "Sahip oldu / hükmetti",
+  "keyword": "Mülk",
+  "story": "'**Mülk** benim!' diyen çocuk kum kalesini kaptı; ama her mülk, gerçek sahibine aittir."
+ },
+ {
+  "meaning": "İçeri alındı",
+  "keyword": "Dahil",
+  "story": "Listede adını görünce '**dahil** oldum!' dedi; o gün **içeri alındı**."
+ },
+ {
+  "meaning": "Af diledi",
+  "keyword": "İstigfar",
+  "story": "Hatayı anlayınca **istigfar** etti: bir **af** dileği yükseldi gökyüzüne."
+ },
+ {
+  "meaning": "Kibirlendi",
+  "keyword": "Kibriya",
+  "story": "**Kibriya** sıfatı Allah'ındır; insan **kibirlendi** mi küçülür. Büyüklenmek, en&sessiz düşüştür."
+ }
+]

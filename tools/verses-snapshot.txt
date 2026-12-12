@@ -1,0 +1,1351 @@
+=== id 1 L1 قَالَ (Kaale) | kw: Kale | ref: Tâhâ Suresi, 25
+VERSE: قَالَ رَبِّ اشْرَحْ لِي صَدْرِي
+TR: Dedi ki: Rabbim, göğsümü bana aç genişlet.
+=== id 2 L1 كَانَ (Kaane) | kw: Kanat | ref: Ahzâb Suresi, 40
+VERSE: مَّا كَانَ مُحَمَّدٌ أَبَآ أَحَدٍ مِّن رِّجَالِكُمْ وَلَٰكِن رَّسُولَ ٱللَّهِ وَخَاتَمَ ٱلنَّبِيِّـۧنَ وَكَانَ ٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمًا
+TR: Muhammed, sizin adamlarınızdan kimsenin babası değildir fakat o Allah’ın Rasulü ve nebilerin sonuncusudur. Allah, her şeyi hakkıyla bilir.
+=== id 3 L1 آمَنَ (Âmene) | kw: Amin | ref: Bakara Suresi, 82
+VERSE: وَٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ أُو۟لَٰٓئِكَ أَصْحَٰبُ ٱلْجَنَّةِ هُمْ فِيهَا خَٰلِدُونَ
+TR: İman edip salih ameller işleyenler ise cennetliklerdir. Onlar orada ebedî kalacaklardır.
+=== id 4 L1 عَلِمَ (Alime) | kw: Ali | ref: Bakara Suresi, 255
+VERSE: ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ لَا تَأْخُذُهُۥ سِنَةٌ وَلَا نَوْمٌ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ وَلَا يُحِيطُونَ بِشَىْءٍ مِّنْ عِلْمِهِۦٓ إِلَّا بِمَا شَآءَ وَسِعَ كُرْسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ وَلَا يَـُٔودُهُۥ حِفْظُهُمَا وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ
+TR: Allah; O'ndan başka hakkıyla ibadete layık hiçbir hak ilâh olmayandır; Hayy'dır (diridir); Kayyûm'dur. (kendi zâtiyle kâimdir.) O'nu ne bir uyuklama, ne de bir uyku tutar. Göklerde ve yerde ne varsa hepsi O'nundur. İzni olmadan, O'nun yanında kim şefaat edebilir? Onların önünde ve arkasında olan her şeyi bilir. Onlar ise, O'nun dilediği kadarından başka ilminden hiçbir şey kavrayamazlar. O'nun Kürsü'sü gökleri ve yeri kaplamıştır. Onların her ikisini de görüp gözetmek O'na ağır gelmez. O, çok yücedir, çok büyüktür.
+=== id 5 L1 جَعَلَ (Ceale) | kw: Cila | ref: Nûh Suresi, 16
+VERSE: وَجَعَلَ الْقَمَرَ فِيهِنَّ نُورًا وَجَعَلَ الشَّمْسَ سِرَاجًا
+TR: Ayı içinde bir ışık yaptı, güneşi de (parlak) bir kandil yaptı.
+=== id 6 L1 كَفَرَ (Kefere) | kw: Kefen | ref: Bakara Suresi, 256
+VERSE: لَآ إِكْرَاهَ فِى ٱلدِّينِ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا وَٱللَّهُ سَمِيعٌ عَلِيمٌ
+TR: Dinde zorlama yoktur. Hak yol, bâtıl yoldan ayrılmıştır. Kim tâğûtu inkâr eder, Allah'a iman ederse, kopması mümkün olmayan en sağlam kulpa tutunmuş olur. Allah, hakkıyla işiten ve hakkıyla bilendir.
+=== id 7 L1 جَاءَ (Câe) | kw: Cama | ref: Kâf Suresi, 19
+VERSE: وَجَاءَتْ سَكْرَةُ الْمَوْتِ بِالْحَقِّ ۖ ذَٰلِكَ مَا كُنْتَ مِنْهُ تَحِيدُ
+TR: Ölüm sarhoşluğu hak olarak geldi: İşte bu, senin kaçtığın şeydir.
+=== id 8 L1 عَمِلَ (Amile) | kw: Ameliyat | ref: Fussilet Suresi, 46
+VERSE: مَّنْ عَمِلَ صَٰلِحًا فَلِنَفْسِهِۦ وَمَنْ أَسَآءَ فَعَلَيْهَا وَمَا رَبُّكَ بِظَلَّٰمٍ لِّلْعَبِيدِ
+TR: Kim salih amel işlerse kendisi içindir. Kim de kötülük yaparsa kendi aleyhinedir. Rabbin, kullara asla zulmedici değildir.
+=== id 9 L1 آتَىٰ (Âtâ) | kw: Ata | ref: Müddessir Suresi, 47
+VERSE: حَتَّىٰٓ أَتَىٰنَا ٱلْيَقِينُ
+TR: “Nihayet ölüm bize gelip çatıncaya dek.''
+=== id 10 L1 رَأَىٰ (Reâ) | kw: Ray | ref: Mülk Suresi, 19
+VERSE: أَوَلَمْ يَرَوْا۟ إِلَى ٱلطَّيْرِ فَوْقَهُمْ صَٰٓفَّٰتٍ وَيَقْبِضْنَ مَا يُمْسِكُهُنَّ إِلَّا ٱلرَّحْمَٰنُ إِنَّهُۥ بِكُلِّ شَىْءٍۭ بَصِيرٌ
+TR: Üstlerinde kanatlarını açarak ve kapayarak uçan kuşları görmediler mi? Onları Rahman'dan başkası tutmuyor. Doğrusu O, her şeyi görendir.
+=== id 11 L1 أَتَىٰ (Ete) | kw: Ete | ref: Nahl Suresi, 1
+VERSE: بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ أَتَىٰٓ أَمْرُ ٱللَّهِ فَلَا تَسْتَعْجِلُوهُ سُبْحَٰنَهُۥ وَتَعَٰلَىٰ عَمَّا يُشْرِكُونَ
+TR: Allah’ın emri geldi. Artık onun vaktinden önce gelmesini istemeyin. Allah, onların şirk koştuklarından çok yücedir ve münezzehtir.
+=== id 12 L1 شَاءَ (Şâe) | kw: Şah | ref: Tekvîr Suresi, 29
+VERSE: وَمَا تَشَاءُونَ إِلَّا أَنْ يَشَاءَ اللَّهُ رَبُّ الْعَالَمِينَ
+TR: Alemlerin Rabbi Allah dilemedikçe siz dileyemezsiniz.
+=== id 13 L1 خَلَقَ (Halaka) | kw: Halat | ref: A'râf Suresi, 54
+VERSE: إِنَّ رَبَّكُمُ ٱللَّهُ ٱلَّذِى خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ فِى سِتَّةِ أَيَّامٍ ثُمَّ ٱسْتَوَىٰ عَلَى ٱلْعَرْشِ يُغْشِى ٱلَّيْلَ ٱلنَّهَارَ يَطْلُبُهُۥ حَثِيثًا وَٱلشَّمْسَ وَٱلْقَمَرَ وَٱلنُّجُومَ مُسَخَّرَٰتٍۭ بِأَمْرِهِۦٓ أَلَا لَهُ ٱلْخَلْقُ وَٱلْأَمْرُ تَبَارَكَ ٱللَّهُ رَبُّ ٱلْعَٰلَمِينَ
+TR: Şüphesiz gökleri ve yeri altı günde yaratmış olan Rabbiniz Allah, sonrasında arşın üstüne yükselmiştir. Birbirlerini durmadan takip eden geceyi gündüze bürüyüp örter. Güneş, Ay ve yıldızlar da O'nun emrine boyun eğmiştir. Dikkat edin! Yaratma da, emir de yalnızca O'na aittir. Âlemlerin Rabbi olan Allah ne yücedir!
+=== id 14 L1 أَنْزَلَ (Enzele) | kw: Ezin | ref: Bakara Suresi, 185
+VERSE: شَهْرُ رَمَضَانَ ٱلَّذِىٓ أُنزِلَ فِيهِ ٱلْقُرْءَانُ هُدًى لِّلنَّاسِ وَبَيِّنَٰتٍ مِّنَ ٱلْهُدَىٰ وَٱلْفُرْقَانِ فَمَن شَهِدَ مِنكُمُ ٱلشَّهْرَ فَلْيَصُمْهُ وَمَن كَانَ مَرِيضًا أَوْ عَلَىٰ سَفَرٍ فَعِدَّةٌ مِّنْ أَيَّامٍ أُخَرَ يُرِيدُ ٱللَّهُ بِكُمُ ٱلْيُسْرَ وَلَا يُرِيدُ بِكُمُ ٱلْعُسْرَ وَلِتُكْمِلُوا۟ ٱلْعِدَّةَ وَلِتُكَبِّرُوا۟ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ
+TR: Ramazan ayı, insanlara yol gösterici, doğrunun ve doğruyu eğriden ayırmanın açık delilleri olarak Kur'an'ın indirildiği aydır. Öyle ise sizden ramazan ayını idrak edenler onda oruç tutsun. Kim o anda hasta veya yolcu olursa (tutamadığı günler sayısınca) başka günlerde kaza etsin. Allah sizin için kolaylık ister, zorluk istemez. Bütün bunlar, sayıyı tamamlamanız ve size doğru yolu göstermesine karşılık, Allah'ı tekbir/tazim etmeniz, şükretmeniz içindir
+=== id 15 L1 كَذَّبَ (Kezzabe) | kw: Kezzap | ref: Nâziât Suresi, 21
+VERSE: فَكَذَّبَ وَعَصَىٰ
+TR: Fakat o, Mûsâ’yı yalanladı ve isyan etti.
+=== id 16 L1 دَعَا (Deâ) | kw: Deva | ref: Mü'min Suresi, 60
+VERSE: وَقَالَ رَبُّكُمُ ٱدْعُونِىٓ أَسْتَجِبْ لَكُمْ إِنَّ ٱلَّذِينَ يَسْتَكْبِرُونَ عَنْ عِبَادَتِى سَيَدْخُلُونَ جَهَنَّمَ دَاخِرِينَ
+TR: Rabbiniz şöyle dedi: "Bana dua edin, size icabet edeyim. Bana ibadet etmekten büyüklenenler, aşağılanmış olarak Cehennem'e gireceklerdir."
+=== id 17 L1 ٱتَّقَىٰ (İttaka) | kw: Takı | ref: Talâk Suresi, 2
+VERSE: فَإِذَا بَلَغْنَ أَجَلَهُنَّ فَأَمْسِكُوهُنَّ بِمَعْرُوفٍ أَوْ فَارِقُوهُنَّ بِمَعْرُوفٍ وَأَشْهِدُوا۟ ذَوَىْ عَدْلٍ مِّنكُمْ وَأَقِيمُوا۟ ٱلشَّهَٰدَةَ لِلَّهِ ذَٰلِكُمْ يُوعَظُ بِهِۦ مَن كَانَ يُؤْمِنُ بِٱللَّهِ وَٱلْيَوْمِ ٱلْـَٔاخِرِ وَمَن يَتَّقِ ٱللَّهَ يَجْعَل لَّهُۥ مَخْرَجًا
+TR: İddet müddetlerini doldurduklarında onları ya meşru ölçüler içerisinde (nikâhınız altında) tutun veya onlardan meşru ölçülere göre ayrılın. İçinizden adalet sahibi iki kişiyi de şahit tutun. Şahitliği de Allah için doğru yapın. İşte bununla Allah’a ve ahiret gününe iman eden kimseler için öğüt veriliyor. Kim Allah’tan sakınırsa, Allah ona bir çıkış yolu gösterir.
+=== id 18 L1 هَدَىٰ (Hedâ) | kw: Hayde | ref: Ankebût Suresi, 69
+VERSE: وَٱلَّذِينَ جَٰهَدُوا۟ فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا وَإِنَّ ٱللَّهَ لَمَعَ ٱلْمُحْسِنِينَ
+TR: Bizim uğrumuzda cihad edenleri biz elbette yollarımıza iletiriz. Muhakkak ki Allah iyilik edenlerle beraberdir.
+=== id 19 L1 أَرَادَ (Erâde) | kw: Arzu | ref: Necm Suresi, 29
+VERSE: فَأَعْرِضْ عَن مَّن تَوَلَّىٰ عَن ذِكْرِنَا وَلَمْ يُرِدْ إِلَّا ٱلْحَيَوٰةَ ٱلدُّنْيَا
+TR: Bu sebeple sen, zikrimizden/Kur'an'dan yüz çevirenden ve dünya hayatından başka bir şey istemeyenden uzak dur!
+=== id 20 L1 ٱتَّبَعَ (İttebea) | kw: Tabi | ref: Âl-i İmrân Suresi, 31
+VERSE: قُلْ إِن كُنتُمْ تُحِبُّونَ ٱللَّهَ فَٱتَّبِعُونِى يُحْبِبْكُمُ ٱللَّهُ وَيَغْفِرْ لَكُمْ ذُنُوبَكُمْ وَٱللَّهُ غَفُورٌ رَّحِيمٌ
+TR: De ki: Allah’ı seviyorsanız, bana tabi olun ki Allah da sizi sevsin ve günahlarınızı bağışlasın. Allah, çok bağışlayandır, çok merhamet edendir.
+=== id 21 L1 أَرْسَلَ (Ersele) | kw: Eldiven | ref: Enbiyâ Suresi, 107
+VERSE: وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِلْعَالَمِينَ
+TR: Biz seni ancak alemlere rahmet olarak gönderdik.
+=== id 22 L1 أَخَذَ (Ehaze) | kw: Ecza | ref: Âl-i İmrân Suresi, 11
+VERSE: كَدَأْبِ ءَالِ فِرْعَوْنَ وَٱلَّذِينَ مِن قَبْلِهِمْ كَذَّبُوا۟ بِـَٔايَٰتِنَا فَأَخَذَهُمُ ٱللَّهُ بِذُنُوبِهِمْ وَٱللَّهُ شَدِيدُ ٱلْعِقَابِ
+TR: Tıpkı Firavun Hanedanı ve onlardan öncekilerin durumu gibi ayetlerimizi yalanladılar da Allah da onları günahları sebebiyle cezalandırdı. Allah, cezası çok çetin olandır.
+=== id 23 L1 ٱتَّخَذَ (İttehaze) | kw: Tetik | ref: Furkan Suresi, 3
+VERSE: وَٱتَّخَذُوا۟ مِن دُونِهِۦٓ ءَالِهَةً لَّا يَخْلُقُونَ شَيْـًٔا وَهُمْ يُخْلَقُونَ وَلَا يَمْلِكُونَ لِأَنفُسِهِمْ ضَرًّا وَلَا نَفْعًا وَلَا يَمْلِكُونَ مَوْتًا وَلَا حَيَوٰةً وَلَا نُشُورًا
+TR: (Kâfirler) O’nu (Allah'ı) bırakıp, hiçbir şey yaratamayan, bilâkis kendileri yaratılmış olan, kendilerine bile bir zarar veya yarar sağlayamayan, öldürmeye de, yaşatmaya da, yeniden diriltmeye de güçleri olmayan ilahlar edindiler.
+=== id 24 L1 عَبَدَ (Abede) | kw: Abdest | ref: Beyyine Suresi, 5
+VERSE: وَمَآ أُمِرُوٓا۟ إِلَّا لِيَعْبُدُوا۟ ٱللَّهَ مُخْلِصِينَ لَهُ ٱلدِّينَ حُنَفَآءَ وَيُقِيمُوا۟ ٱلصَّلَوٰةَ وَيُؤْتُوا۟ ٱلزَّكَوٰةَ وَذَٰلِكَ دِينُ ٱلْقَيِّمَةِ
+TR: Hâlbuki onlara, ancak dini Allah’a has kılarak, hakka yönelen kimseler olarak O’na ibadet etmeleri, namazı dosdoğru kılmaları ve zekâtı vermeleri emredilmişti. İşte bu dosdoğru dindir.
+=== id 25 L1 ظَلَمَ (Zaleme) | kw: Zalim | ref: Nisâ Suresi, 40
+VERSE: إِنَّ ٱللَّهَ لَا يَظْلِمُ مِثْقَالَ ذَرَّةٍ وَإِن تَكُ حَسَنَةً يُضَٰعِفْهَا وَيُؤْتِ مِن لَّدُنْهُ أَجْرًا عَظِيمًا
+TR: Şüphesiz Allah, zerre miktarı kadar bile haksızlık yapmaz. Bir iyilik olursa onu kat kat artırır ve kendi katından büyük bir mükâfat verir.
+=== id 26 L1 سَأَلَ (Seele) | kw: Selam | ref: Rahmân Suresi, 3
+VERSE: خَلَقَ ٱلْإِنسَٰنَ
+TR: İnsanı yarattı.
+=== id 27 L1 وَجَدَ (Vejede) | kw: Vedâ | ref: Kehf Suresi, 93
+VERSE: حَتَّىٰٓ إِذَا بَلَغَ بَيْنَ ٱلسَّدَّيْنِ وَجَدَ مِن دُونِهِمَا قَوْمًا لَّا يَكَادُونَ يَفْقَهُونَ قَوْلًا
+TR: Nihayet iki dağ arasına ulaştığı zaman, önlerinde hemen hemen hiçbir söz anlamayan bir kavme rastladı.
+=== id 28 L1 أَخْرَجَ (Ehrece) | kw: Arıcı | ref: En'âm Suresi, 95
+VERSE: إِنَّ ٱللَّهَ فَالِقُ ٱلْحَبِّ وَٱلنَّوَىٰ يُخْرِجُ ٱلْحَىَّ مِنَ ٱلْمَيِّتِ وَمُخْرِجُ ٱلْمَيِّتِ مِنَ ٱلْحَىِّ ذَٰلِكُمُ ٱللَّهُ فَأَنَّىٰ تُؤْفَكُونَ
+TR: Taneyi ve çekirdeği yarıp filizlendiren, ölüden diriyi çıkaran, diriden de ölüyü çıkaran Allah’tır. İşte Allah budur! O halde (haktan) nasıl dönersiniz?
+=== id 29 L1 أَكَلَ (Ekele) | kw: Ekmek | ref: A'râf Suresi, 31
+VERSE: يَٰبَنِىٓ ءَادَمَ خُذُوا۟ زِينَتَكُمْ عِندَ كُلِّ مَسْجِدٍ وَكُلُوا۟ وَٱشْرَبُوا۟ وَلَا تُسْرِفُوٓا۟ إِنَّهُۥ لَا يُحِبُّ ٱلْمُسْرِفِينَ
+TR: Ey Âdemoğlu! Her mescidde ziynetlerinizi takının. Yiyin, için; fakat israf etmeyin. Çünkü Allah, israf edenleri sevmez.
+=== id 30 L1 لَيْسَ (Leyse) | kw: Leylak | ref: Bakara Suresi, 177
+VERSE: لَّيْسَ ٱلْبِرَّ أَن تُوَلُّوا۟ وُجُوهَكُمْ قِبَلَ ٱلْمَشْرِقِ وَٱلْمَغْرِبِ وَلَٰكِنَّ ٱلْبِرَّ مَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْـَٔاخِرِ وَٱلْمَلَٰٓئِكَةِ وَٱلْكِتَٰبِ وَٱلنَّبِيِّـۧنَ وَءَاتَى ٱلْمَالَ عَلَىٰ حُبِّهِۦ ذَوِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينَ وَٱبْنَ ٱلسَّبِيلِ وَٱلسَّآئِلِينَ وَفِى ٱلرِّقَابِ وَأَقَامَ ٱلصَّلَوٰةَ وَءَاتَى ٱلزَّكَوٰةَ وَٱلْمُوفُونَ بِعَهْدِهِمْ إِذَا عَٰهَدُوا۟ وَٱلصَّٰبِرِينَ فِى ٱلْبَأْسَآءِ وَٱلضَّرَّآءِ وَحِينَ ٱلْبَأْسِ أُو۟لَٰٓئِكَ ٱلَّذِينَ صَدَقُوا۟ وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُتَّقُونَ
+TR: Yüzlerinizi doğu ve batı yönüne döndürmeniz iyilik değildir. Fakat iyilik Allah’a, ahiret gününe, meleklere, kitaba ve peygamberlere iman eden, malına olan sevgisine rağmen; akrabaya, yetimlere, yoksullara, yolda kalmışlara, isteyenlere, kölelere ve esirlere veren, namazı dosdoğru kılan, zekâtı veren, sözleştikleri zaman sözlerini yerine getiren, sıkıntıda, hastalıkta ve savaşta sabredenlerin yaptıklarıdır. İşte doğru ve takvalı olanlar onlardır.
+=== id 34 L2 فَعَلَ (Feale) | kw: Falan | ref: Burûc Suresi, 16
+VERSE: فَعَّالٌ لِمَا يُرِيدُ
+TR: O, dilediğini yapandır.
+=== id 35 L2 نَظَرَ (Nazara) | kw: Nazar | ref: Müddessir Suresi, 21
+VERSE: ثُمَّ نَظَرَ
+TR: Sonra şöyle bir baktı.
+=== id 36 L2 ذَكَرَ (Zekere) | kw: Zikir | ref: Bakara Suresi, 152
+VERSE: فَاذْكُرُونِي أَذْكُرْكُمْ وَاشْكُرُوا لِي وَلَا تَكْفُرُونِ
+TR: Beni anın ki, ben de sizi anayım.
+=== id 37 L2 خَافَ (Hâfe) | kw: Kafe | ref: Tâhâ Suresi, 112
+VERSE: وَمَن يَعْمَلْ مِنَ ٱلصَّٰلِحَٰتِ وَهُوَ مُؤْمِنٌ فَلَا يَخَافُ ظُلْمًا وَلَا هَضْمًا
+TR: Mümin olarak salih amel işleyen kimse, zulme uğratılmaktan da korkmaz, (hakkının) eksiltilmesinden de.
+=== id 38 L2 قَتَلَ (Katele) | kw: Katil | ref: Mâide Suresi, 32
+VERSE: مِنْ أَجْلِ ذَٰلِكَ كَتَبْنَا عَلَىٰ بَنِىٓ إِسْرَٰٓءِيلَ أَنَّهُۥ مَن قَتَلَ نَفْسًۢا بِغَيْرِ نَفْسٍ أَوْ فَسَادٍ فِى ٱلْأَرْضِ فَكَأَنَّمَا قَتَلَ ٱلنَّاسَ جَمِيعًا وَمَنْ أَحْيَاهَا فَكَأَنَّمَآ أَحْيَا ٱلنَّاسَ جَمِيعًا وَلَقَدْ جَآءَتْهُمْ رُسُلُنَا بِٱلْبَيِّنَٰتِ ثُمَّ إِنَّ كَثِيرًا مِّنْهُم بَعْدَ ذَٰلِكَ فِى ٱلْأَرْضِ لَمُسْرِفُونَ
+TR: İşte bunun için İsrâiloğulları'na şöyle yazdık: Kim, bir nefse (haksız yere) kıyarsa veya yeryüzünde bozgunculuk çıkartmaya karşılık olmaksızın öldürürse, bütün insanları öldürmüş gibi olur. Her kim de birini (öldürmez) yaşatırsa, sanki bütün insanları yaşatmış gibi olur. Rasûllerimiz onlara açık delillerle gelmişti ama bundan sonra onların çoğu yeryüzünde aşırı gittiler.
+=== id 39 L2 رَجَعَ (Recea) | kw: Rücu | ref: Târık Suresi, 11
+VERSE: وَٱلسَّمَآءِ ذَاتِ ٱلرَّجْعِ
+TR: Yağmurlu göğe andolsun.
+=== id 40 L2 سَمِعَ (Semie) | kw: Sema | ref: En'âm Suresi, 36
+VERSE: إِنَّمَا يَسْتَجِيبُ ٱلَّذِينَ يَسْمَعُونَ وَٱلْمَوْتَىٰ يَبْعَثُهُمُ ٱللَّهُ ثُمَّ إِلَيْهِ يُرْجَعُونَ
+TR: (Davete), ancak (bütün kalpleriyle) kulak verenler uyar. Ölüleri ise Allah diriltecektir. Sonra yalnız O’na döndürüleceklerdir.
+=== id 41 L2 تَوَلَّىٰ (Tevellea) | kw: Teferrüc | ref: Leyl Suresi, 16
+VERSE: ٱلَّذِى كَذَّبَ وَتَوَلَّىٰ
+TR: Öyle yalancıdır ki, yalanlamıştır ve yüz çevirmiştir.
+=== id 42 L2 أَمَرَ (Emere) | kw: Emir | ref: Tâhâ Suresi, 26
+VERSE: وَيَسِّرْ لِىٓ أَمْرِى
+TR: İşimi kolaylaştır.
+=== id 43 L2 دَخَلَ (Dehale) | kw: Dahil | ref: Nisâ Suresi, 13
+VERSE: تِلْكَ حُدُودُ ٱللَّهِ وَمَن يُطِعِ ٱللَّهَ وَرَسُولَهُۥ يُدْخِلْهُ جَنَّٰتٍ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ خَٰلِدِينَ فِيهَا وَذَٰلِكَ ٱلْفَوْزُ ٱلْعَظِيمُ
+TR: İşte bu (hükümler) Allah’ın koyduğu sınırlarıdır. Kim Allah’a ve Rasûlüne itaat ederse; Allah onu, içinden ırmaklar akan, içinde ebedî kalacakları Cennetlere sokar. İşte bu en büyük kurtuluştur.
+=== id 44 L2 جَزَىٰ (Ceza) | kw: Ceza | ref: Nebe' Suresi, 26
+VERSE: جَزَآءً وِفَاقًا
+TR: (Dünyada yaptıklarına karşılık) Uygun bir ceza olarak.
+=== id 45 L2 أَطَاعَ (E tâa) | kw: Tâat | ref: Beled Suresi, 14
+VERSE: أَوْ إِطْعَٰمٌ فِى يَوْمٍ ذِى مَسْغَبَةٍ
+TR: Veya açlık gününde doyurmaktır.
+=== id 46 L2 أَوْحَىٰ (Evha) | kw: Ev hamısı | ref: En'âm Suresi, 19
+VERSE: قُلْ أَىُّ شَىْءٍ أَكْبَرُ شَهَٰدَةً قُلِ ٱللَّهُ شَهِيدٌۢ بَيْنِى وَبَيْنَكُمْ وَأُوحِىَ إِلَىَّ هَٰذَا ٱلْقُرْءَانُ لِأُنذِرَكُم بِهِۦ وَمَنۢ بَلَغَ أَئِنَّكُمْ لَتَشْهَدُونَ أَنَّ مَعَ ٱللَّهِ ءَالِهَةً أُخْرَىٰ قُل لَّآ أَشْهَدُ قُلْ إِنَّمَا هُوَ إِلَٰهٌ وَٰحِدٌ وَإِنَّنِى بَرِىٓءٌ مِّمَّا تُشْرِكُونَ
+TR: De ki: “Şahitlik bakımından hangi şey daha büyüktür?” De ki: “Allah benimle sizin aranızda şahittir. İşte bu Kur’an bana, onunla sizi ve eriştiği herkesi uyarayım diye vahyolundu. Gerçekten siz mi Allah ile beraber başka ilâhlar olduğuna şahitlik ediyorsunuz?” De ki: “Ben şahitlik etmem.” De ki: “(İbadete layık) tek (hak) ilahtır ve şüphesiz ben sizin Allah’a ortak koştuğunuz şeylerden uzağım.”
+=== id 47 L2 أَشْرَكَ (Eşreke) | kw: Eş | ref: Kehf Suresi, 26
+VERSE: قُلِ ٱللَّهُ أَعْلَمُ بِمَا لَبِثُوا۟ لَهُۥ غَيْبُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ أَبْصِرْ بِهِۦ وَأَسْمِعْ مَا لَهُم مِّن دُونِهِۦ مِن وَلِىٍّ وَلَا يُشْرِكُ فِى حُكْمِهِۦٓ أَحَدًا
+TR: De ki: “Kaldıkları süreyi Allah daha iyi bilir. Göklerin ve yerin gaybını bilmek O’na aittir. O, ne güzel görür; O, ne güzel işitir! Onların, O’ndan başka hiçbir dostu da yoktur. O, hükmüne hiçbir kimseyi ortak etmez.”
+=== id 48 L2 أَلْقَىٰ (Elka) | kw: El kaka | ref: Tâhâ Suresi, 69
+VERSE: وَأَلْقِ مَا فِى يَمِينِكَ تَلْقَفْ مَا صَنَعُوٓا۟ إِنَّمَا صَنَعُوا۟ كَيْدُ سَٰحِرٍ وَلَا يُفْلِحُ ٱلسَّاحِرُ حَيْثُ أَتَىٰ
+TR: "Sağ elindekini (âsânı) at!" Onların yaptığını yutsun. Onların yaptıkları ancak bir büyücü hilesidir. Büyücü nerede olursa olsun kesinlikle kurtuluşa eremez.
+=== id 49 L2 وَعَدَ (Veade) | kw: Vadeli | ref: Fetih Suresi, 29
+VERSE: مُّحَمَّدٌ رَّسُولُ ٱللَّهِ وَٱلَّذِينَ مَعَهُۥٓ أَشِدَّآءُ عَلَى ٱلْكُفَّارِ رُحَمَآءُ بَيْنَهُمْ تَرَىٰهُمْ رُكَّعًا سُجَّدًا يَبْتَغُونَ فَضْلًا مِّنَ ٱللَّهِ وَرِضْوَٰنًا سِيمَاهُمْ فِى وُجُوهِهِم مِّنْ أَثَرِ ٱلسُّجُودِ ذَٰلِكَ مَثَلُهُمْ فِى ٱلتَّوْرَىٰةِ وَمَثَلُهُمْ فِى ٱلْإِنجِيلِ كَزَرْعٍ أَخْرَجَ شَطْـَٔهُۥ فَـَٔازَرَهُۥ فَٱسْتَغْلَظَ فَٱسْتَوَىٰ عَلَىٰ سُوقِهِۦ يُعْجِبُ ٱلزُّرَّاعَ لِيَغِيظَ بِهِمُ ٱلْكُفَّارَ وَعَدَ ٱللَّهُ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ مِنْهُم مَّغْفِرَةً وَأَجْرًا عَظِيمًۢا
+TR: Muhammed, Allah’ın Rasûlüdür. Onunla beraber olanlar; kâfirlere karşı şiddetli, kendi aralarında merhametlidirler. Onların rükû ve secde ederek Allah’ın lütuf ve rızasını arzuladıklarını görürsün. Onların işareti yüzlerindeki secde izleridir. İşte bu onların Tevrat’taki örneğidir. İncil'deki örneği ise filizini yarıp çıkarmış, gittikçe onu kuvvetlendirerek kalınlaşmış, gövdesi üzerine dikilmiş bir ekin gibidir ki, bu çiftçilerin de hoşuna gider. (Bu) Onunla kâfirleri öfkelendirmek içindir. Onlardan iman eden ve salih amellerde bulunanlara mağfiret ve büyük bir mükâfat vadetmiştir.
+=== id 50 L2 أَنْفَقَ (Enfeka) | kw: Enflasyon | ref: Sebe' Suresi, 39
+VERSE: قُلْ إِنَّ رَبِّى يَبْسُطُ ٱلرِّزْقَ لِمَن يَشَآءُ مِنْ عِبَادِهِۦ وَيَقْدِرُ لَهُۥ وَمَآ أَنفَقْتُم مِّن شَىْءٍ فَهُوَ يُخْلِفُهُۥ وَهُوَ خَيْرُ ٱلرَّٰزِقِينَ
+TR: De ki: "Rabbim, kullarından dilediğine bol rızık verir ve (dilediğinden de) kısar. Allah yolunda her ne harcarsanız, Allah onun yerine başkasını verir. O, rızık verenlerin en hayırlısıdır."
+=== id 51 L2 غَفَرَ (Gafere) | kw: Gafur | ref: Ahzâb Suresi, 71
+VERSE: يُصْلِحْ لَكُمْ أَعْمَٰلَكُمْ وَيَغْفِرْ لَكُمْ ذُنُوبَكُمْ وَمَن يُطِعِ ٱللَّهَ وَرَسُولَهُۥ فَقَدْ فَازَ فَوْزًا عَظِيمًا
+TR: (Böyle davranırsanız Allah) İşlerinizi düzeltir ve günahlarınızı bağışlar. Kim Allah ve Rasûlüne itaat ederse büyük bir kurtuluşa ermiş olur.
+=== id 52 L2 أَحَبَّ (Ehebbe) | kw: Hababam | ref: Bakara Suresi, 165
+VERSE: وَمِنَ ٱلنَّاسِ مَن يَتَّخِذُ مِن دُونِ ٱللَّهِ أَندَادًا يُحِبُّونَهُمْ كَحُبِّ ٱللَّهِ وَٱلَّذِينَ ءَامَنُوٓا۟ أَشَدُّ حُبًّا لِّلَّهِ وَلَوْ يَرَى ٱلَّذِينَ ظَلَمُوٓا۟ إِذْ يَرَوْنَ ٱلْعَذَابَ أَنَّ ٱلْقُوَّةَ لِلَّهِ جَمِيعًا وَأَنَّ ٱللَّهَ شَدِيدُ ٱلْعَذَابِ
+TR: İnsanların bir kısmı da, Allah'tan başkalarını O'na denk tutarak, onları, Allah'ı sever gibi severler. İman edenlerin Allah'a olan sevgileri ise (onlarınkinden) daha fazladır. Keşke o zalimler, azapla yüz yüze geldiklerinde anlayacakları gibi bütün gücün yalnızca Allah'ın olduğunu ve Allah'ın azabının çok çetin olduğunu bir bilselerdi.
+=== id 53 L2 أَصَابَ (Esâbe) | kw: Asap | ref: Hadîd Suresi, 22
+VERSE: مَآ أَصَابَ مِن مُّصِيبَةٍ فِى ٱلْأَرْضِ وَلَا فِىٓ أَنفُسِكُمْ إِلَّا فِى كِتَٰبٍ مِّن قَبْلِ أَن نَّبْرَأَهَآ إِنَّ ذَٰلِكَ عَلَى ٱللَّهِ يَسِيرٌ
+TR: Yeryüzünde ve kendi nefislerinizde uğradığınız hiçbir musibet yoktur ki, biz onu yaratmadan önce bir kitapta (Levh-i Mahfuz’da) yazılmış olmasın. Şüphesiz bu, Allah’a göre kolaydır.
+=== id 54 L2 أَضَلَّ (Edalle) | kw: Dala | ref: Necm Suresi, 2
+VERSE: مَا ضَلَّ صَاحِبُكُمْ وَمَا غَوَىٰ
+TR: Arkadaşınız (doğru yoldan) çıkmadı, sapıtmadı.
+=== id 55 L2 تَابَ (Tâbe) | kw: Tövbe | ref: Mutaffifîn Suresi, 9
+VERSE: كِتَٰبٌ مَّرْقُومٌ
+TR: (O günahkârların yazısı) Amellerinin sayılıp yazıldığı bir kitaptır.
+=== id 56 L2 كَسَبَ (Kesabe) | kw: Kasa | ref: Müddessir Suresi, 38
+VERSE: كُلُّ نَفْسٍۭ بِمَا كَسَبَتْ رَهِينَةٌ
+TR: Her nefis kazandığına karşılık bir rehindir.
+=== id 57 L2 نَزَّلَ (Nezzele) | kw: Nezle | ref: İsrâ Suresi, 106
+VERSE: وَقُرْآنًا فَرَقْنَاهُ لِتَقْرَأَهُ عَلَى النَّاسِ عَلَىٰ مُكْثٍ وَنَزَّلْنَاهُ تَنْزِيلًا
+TR: Onu, insanlara ağır ağır okuyasın diye böldük ve aşama aşama indirdik.
+=== id 58 L2 تَلَا (Tela) | kw: Talih | ref: Zâriyât Suresi, 10
+VERSE: قُتِلَ ٱلْخَرَّٰصُونَ
+TR: Kahrolsun o yalancılar!
+=== id 59 L2 رَزَقَ (Rezeka) | kw: Rezerv | ref: Sâffât Suresi, 41
+VERSE: أُو۟لَٰٓئِكَ لَهُمْ رِزْقٌ مَّعْلُومٌ
+TR: Onlar için bilinen rızıklar vardır.
+=== id 60 L2 قَضَىٰ (Kazâ) | kw: Kaza | ref: En'âm Suresi, 2
+VERSE: هُوَ ٱلَّذِى خَلَقَكُم مِّن طِينٍ ثُمَّ قَضَىٰٓ أَجَلًا وَأَجَلٌ مُّسَمًّى عِندَهُۥ ثُمَّ أَنتُمْ تَمْتَرُونَ
+TR: O, sizi çamurdan yaratan, sonra da bir ecel tayin edendir. Bir de O'nun katında belirli bir ecel (kıyamet günü) vardır. Siz ise hâlâ şüphe ediyorsunuz.
+=== id 61 L2 نَصَرَ (Nesere) | kw: Nasırlı | ref: Mü'min Suresi, 51
+VERSE: إِنَّا لَنَنصُرُ رُسُلَنَا وَٱلَّذِينَ ءَامَنُوا۟ فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا وَيَوْمَ يَقُومُ ٱلْأَشْهَٰدُ
+TR: Şüphesiz peygamberlerimize ve iman edenlere hem dünya hayatında, hem şahitlerin şahitlik edecekleri günde yardım ederiz.
+=== id 62 L2 صَبَرَ (Sabere) | kw: Sabır | ref: Enfâl Suresi, 46
+VERSE: وَأَطِيعُوا۟ ٱللَّهَ وَرَسُولَهُۥ وَلَا تَنَٰزَعُوا۟ فَتَفْشَلُوا۟ وَتَذْهَبَ رِيحُكُمْ وَٱصْبِرُوٓا۟ إِنَّ ٱللَّهَ مَعَ ٱلصَّٰبِرِينَ
+TR: Allah’a ve Rasûlüne itaat edin; çekişip ayrılığa düşmeyin. Yoksa korkar ve gücünüzü kaybedersiniz. Sabredin! Çünkü Allah sabredenlerle beraberdir.
+=== id 63 L2 جَرَىٰ (Cera) | kw: Cereme | ref: Rahmân Suresi, 50
+VERSE: فِيهِمَا عَيْنَانِ تَجْرِيَانِ
+TR: Onların ikisinde de akan iki pınar vardır.
+=== id 101 L3 مَسَّ (Messe) | kw: Masa | ref: Vâkıa Suresi, 31
+VERSE: وَمَآءٍ مَّسْكُوبٍ
+TR: Çağlayarak akan sular.
+=== id 102 L3 ضَرَبَ (Darabe) | kw: Örnek | ref: Sâffât Suresi, 93
+VERSE: فَرَاغَ عَلَيْهِمْ ضَرْبًۢا بِٱلْيَمِينِ
+TR: Sonra üzerlerine gelip sağ eliyle (kuvvetle) vurdu.
+=== id 103 L3 قَٰتَلَ (Kâtele) | kw: Katliam | ref: Zâriyât Suresi, 10
+VERSE: قُتِلَ ٱلْخَرَّٰصُونَ
+TR: Kahrolsun o yalancılar!
+=== id 104 L3 أَقَامَ (Ekâme) | kw: Kaymakam | ref: Şu'arâ Suresi, 58
+VERSE: وَكُنُوزٍ وَمَقَامٍ كَرِيمٍ
+TR: Hazinelerden ve değerli yerlerden.
+=== id 105 L3 خَرَجَ (Harece) | kw: Harç | ref: A'lâ Suresi, 4
+VERSE: وَٱلَّذِىٓ أَخْرَجَ ٱلْمَرْعَىٰ
+TR: Otlağı çıkarandır.
+=== id 106 L3 ضَلَّ (Dalle) | kw: Dallama | ref: Necm Suresi, 2
+VERSE: مَا ضَلَّ صَاحِبُكُمْ وَمَا غَوَىٰ
+TR: Arkadaşınız (doğru yoldan) çıkmadı, sapıtmadı.
+=== id 107 L3 بَعَثَ (Bease) | kw: Bayram | ref: Şems Suresi, 12
+VERSE: إِذِ ٱنۢبَعَثَ أَشْقَىٰهَا
+TR: Hani onların en bedbaht olanı (fesat çıkarmak için) ileri atılınca.
+=== id 108 L3 أَحْيَا (Ehyâ) | kw: Havalandırma | ref: Mürselât Suresi, 26
+VERSE: أَحْيَآءً وَأَمْوَٰتًا
+TR: Diri olanları da, ölü olanları da.
+=== id 109 L3 تَذَكَّرَ (Tezekkere) | kw: Zikir | ref: Sâffât Suresi, 155
+VERSE: أَفَلَا تَذَكَّرُونَ
+TR: Düşünüp öğüt almaz mısınız?
+=== id 110 L3 أَهْلَكَ (Ehleke) | kw: Helak | ref: Hâkka Suresi, 29
+VERSE: هَلَكَ عَنِّى سُلْطَٰنِيَهْ
+TR: "Saltanatım yok olup gitti."
+=== id 111 L3 اِ��ْتَرَىٰ (İfterâ) | kw: Fitil | ref: Nahl Suresi, 116
+VERSE: وَلَا تَقُولُوا۟ لِمَا تَصِفُ أَلْسِنَتُكُمُ ٱلْكَذِبَ هَٰذَا حَلَٰلٌ وَهَٰذَا حَرَامٌ لِّتَفْتَرُوا۟ عَلَى ٱللَّهِ ٱلْكَذِبَ إِنَّ ٱلَّذِينَ يَفْتَرُونَ عَلَى ٱللَّهِ ٱلْكَذِبَ لَا يُفْلِحُونَ
+TR: Dillerinizin yalan yere nitelendirmesi dolayısıyla, “Şuna helal, buna haram” demeyin. Çünkü Allah'a karşı yalan uydurmuş olursunuz. Şüphesiz Allah'a karşı yalan uyduranlar kurtuluşa eremezler.
+=== id 112 L3 زَادَ (Zâde) | kw: Zayiat | ref: Muhammed Suresi, 17
+VERSE: وَٱلَّذِينَ ٱهْتَدَوْا۟ زَادَهُمْ هُدًى وَءَاتَىٰهُمْ تَقْوَىٰهُمْ
+TR: Hidayete (doğru yola) erenler ise, (Allah) onların hidayetlerini artırmış ve onlara takvalarını vermiştir.
+=== id 113 L3 كَتَبَ (Ketebe) | kw: Ketebesi | ref: Mutaffifîn Suresi, 9
+VERSE: كِتَٰبٌ مَّرْقُومٌ
+TR: (O günahkârların yazısı) Amellerinin sayılıp yazıldığı bir kitaptır.
+=== id 114 L3 ظَنَّ (Zanne) | kw: Zan | ref: Kıyâmet Suresi, 28
+VERSE: وَظَنَّ أَنَّهُ ٱلْفِرَاقُ
+TR: Anlar ki, bu bir ayrılış.
+=== id 115 L3 شَكَرَ (Şekere) | kw: Şükür | ref: Zümer Suresi, 66
+VERSE: بَلِ ٱللَّهَ فَٱعْبُدْ وَكُن مِّنَ ٱلشَّٰكِرِينَ
+TR: Öyleyse, yalnızca Allah’a ibadet et ve şükredenlerden ol.
+=== id 116 L3 نَبَّأَ (Nebbe'e) | kw: Nebi | ref: Abese Suresi, 28
+VERSE: وَعِنَبًا وَقَضْبًا
+TR: Üzümler ve yoncalar,
+=== id 117 L3 حَكَمَ (Hekeme) | kw: Hüküm | ref: Sâffât Suresi, 154
+VERSE: مَا لَكُمْ كَيْفَ تَحْكُمُونَ
+TR: Size ne oluyor? Nasıl hüküm veriyorsunuz?
+=== id 118 L3 نَادَىٰ (Nâdâ) | kw: Nida | ref: Nâziât Suresi, 23
+VERSE: فَحَشَرَ فَنَادَىٰ
+TR: Hemen (adamlarını) topladı ve onlara seslendi:
+=== id 119 L3 أَنْذَرَ (Enzere) | kw: Nezir | ref: Müddessir Suresi, 2
+VERSE: قُمْ فَأَنذِرْ
+TR: Kalk ve uyar!
+=== id 120 L3 سَبَّحَ (Sebbehe) | kw: Tespih | ref: Nâziât Suresi, 3
+VERSE: وَٱلسَّٰبِحَٰتِ سَبْحًا
+TR: Andolsun yüzüp yüzüp gidenlere,
+=== id 121 L3 اِسْتَطَاعَ (İstetâa) | kw: İktidar | ref: Tekvîr Suresi, 21
+VERSE: مُّطَاعٍ ثَمَّ أَمِينٍ
+TR: Kendine itaat edilen, üstelik güvenilir.
+=== id 122 L3 حَمَلَ (Hemele) | kw: Hamal | ref: Zâriyât Suresi, 2
+VERSE: فَٱلْحَٰمِلَٰتِ وِقْرًا
+TR: Ağır yük taşıyan (bulut) lara.
+=== id 123 L3 عَلَّمَ (Allemme) | kw: Allame | ref: Rahmân Suresi, 2
+VERSE: عَلَّمَ ٱلْقُرْءَانَ
+TR: Kur’an'ı öğretti.
+=== id 124 L3 بَلَغَ (Belega) | kw: Bülent | ref: Kıyâmet Suresi, 26
+VERSE: كَلَّآ إِذَا بَلَغَتِ ٱلتَّرَاقِىَ
+TR: Hayır! Can, köprücük kemiğine dayandığı zaman.
+=== id 125 L3 تَرَكَ (Tereke) | kw: Terk | ref: İnşikâk Suresi, 19
+VERSE: لَتَرْكَبُنَّ طَبَقًا عَن طَبَقٍ
+TR: Muhakkak ki siz bir halden başka bir hale geçeceksiniz.
+=== id 126 L3 خَشِيَ (Haşiye) | kw: Haşyet | ref: Abese Suresi, 9
+VERSE: وَهُوَ يَخْشَىٰ
+TR: (Allah'tan) korkuğu halde;
+=== id 127 L3 مَلَكَتْ (Meleket) | kw: Mülk | ref: Nâs Suresi, 2
+VERSE: مَلِكِ ٱلنَّاسِ
+TR: İnsanların hükümdarına.
+=== id 128 L3 أُدْخِلَ (Udhile) | kw: Dahil | ref: Fecr Suresi, 30
+VERSE: وَٱدْخُلِى جَنَّتِى
+TR: Ve gir Cennet'ime!
+=== id 129 L3 اِسْتَغْفَرَ (İstiğfere) | kw: İstigfar | ref: Zâriyât Suresi, 18
+VERSE: وَبِٱلْأَسْحَارِ هُمْ يَسْتَغْفِرُونَ
+TR: Seher vakitlerinde istiğfar ederlerdi.
+=== id 130 L3 اِسْتَكْبَرَ (İstekbere) | kw: Kibriya | ref: Müddessir Suresi, 3
+VERSE: وَرَبَّكَ فَكَبِّرْ
+TR: Rabbini tekbir et (yücelt).
+=== id 131 L4 اِهْتَدَىٰ (İhtedâ) | kw: Hidayet | ref: Nahl Suresi, 16
+VERSE: وَعَلَٰمَٰتٍ وَبِٱلنَّجْمِ هُمْ يَهْتَدُونَ
+TR: Daha (başka) işaretler (de yarattı) yıldızlar ile de onlar yollarını bulurlar.
+=== id 132 L4 تَوَكَّلَ (Tevekkele) | kw: Tevekkül | ref: Kamer Suresi, 53
+VERSE: وَكُلُّ صَغِيرٍ وَكَبِيرٍ مُّسْتَطَرٌ
+TR: Ve küçük, büyük her şey satır satır yazılmıştır.
+=== id 133 L4 حَرَّمَ (Harreme) | kw: Haram | ref: Enbiyâ Suresi, 95
+VERSE: وَحَرَٰمٌ عَلَىٰ قَرْيَةٍ أَهْلَكْنَٰهَآ أَنَّهُمْ لَا يَرْجِعُونَ
+TR: Helâk ettiğimiz bir ülke halkının (dünya hayatına geri) dönmeleri imkânsızdır.
+=== id 134 L4 مَاتَ (Mâte) | kw: Meyit | ref: Abese Suresi, 21
+VERSE: ثُمَّ أَمَاتَهُۥ فَأَقْبَرَهُۥ
+TR: Sonra da onu öldürüp kabre koydu.
+=== id 135 L4 بُشِّرَ (Buşşire) | kw: Müjde | ref: Müddessir Suresi, 36
+VERSE: نَذِيرًا لِّلْبَشَرِ
+TR: İnsanlar için bir uyarıcıdır.
+=== id 136 L4 رَضِيَ (Radıye) | kw: Rıza | ref: Leyl Suresi, 21
+VERSE: وَلَسَوْفَ يَرْضَىٰ
+TR: Muhakkak kendisi de ileride razı olacaktır.
+=== id 137 L4 حَزِنَ (Hezine) | kw: Hüzün | ref: Neml Suresi, 70
+VERSE: وَلَا تَحْزَنْ عَلَيْهِمْ وَلَا تَكُن فِى ضَيْقٍ مِّمَّا يَمْكُرُونَ
+TR: Onlar için üzülme, kurdukları tuzaklardan da sıkıntıya düşme!
+=== id 138 L4 حَشَرَ (Heşere) | kw: Mahşer | ref: Nâziât Suresi, 23
+VERSE: فَحَشَرَ فَنَادَىٰ
+TR: Hemen (adamlarını) topladı ve onlara seslendi:
+=== id 139 L4 نَجَّىٰ (Neccâ) | kw: Neccar | ref: Şu'arâ Suresi, 170
+VERSE: فَنَجَّيْنَٰهُ وَأَهْلَهُۥٓ أَجْمَعِينَ
+TR: Bunun üzerine onu ve bütün ailesini kurtardık.
+=== id 140 L4 رَدَّ (Redde) | kw: Red | ref: Vâkıa Suresi, 44
+VERSE: لَّا بَارِدٍ وَلَا كَرِيمٍ
+TR: Ne bir serinlik, ne de bir güzellik!
+=== id 141 L4 اِخْتَلَفَ (Ihtelefe) | kw: İhtilaf | ref: Nebe' Suresi, 3
+VERSE: ٱلَّذِى هُمْ فِيهِ مُخْتَلِفُونَ
+TR: Ki onlar, onda ihtilafa düşmüşlerdir.
+=== id 142 L4 ذَهَبَ (Zehebe) | kw: Zehir | ref: Tekvîr Suresi, 26
+VERSE: فَأَيْنَ تَذْهَبُونَ
+TR: Öyleyse nereye gidiyorsunuz?
+=== id 143 L4 سَجَدَ (Secede) | kw: Secde | ref: Şu'arâ Suresi, 219
+VERSE: وَتَقَلُّبَكَ فِى ٱلسَّٰجِدِينَ
+TR: Secde edenler ile (secdeye) yatıp kalktığın zaman da görür.
+=== id 144 L4 نَسِيَ (Nesiye) | kw: Nisyan | ref: A'lâ Suresi, 6
+VERSE: سَنُقْرِئُكَ فَلَا تَنسَىٰٓ
+TR: Sana (Kur’an’ı) okutacağız ve sen onu unutmayacaksın.
+=== id 145 L4 اِبْتَغَىٰ (İbtegâ) | kw: İbte | ref: Leyl Suresi, 20
+VERSE: إِلَّا ٱبْتِغَآءَ وَجْهِ رَبِّهِ ٱلْأَعْلَىٰ
+TR: (Yaptığı iyiliği) ancak yüce Rabbinin rızasını istediği için (yapar).
+=== id 146 L4 أَعْرَضَ (E'râzı) | kw: Erzurum | ref: Sâd Suresi, 68
+VERSE: أَنتُمْ عَنْهُ مُعْرِضُونَ
+TR: Siz ise ondan yüz çeviriyorsunuz.
+=== id 147 L4 كَفَىٰ (Kefâ) | kw: Kâfi | ref: Hicr Suresi, 95
+VERSE: إِنَّا كَفَيْنَٰكَ ٱلْمُسْتَهْزِءِينَ
+TR: Elbette o alay edenlere karşı biz sana yeteriz.
+=== id 148 L4 نَهَىٰ (Nehâ) | kw: Nehir | ref: Alak Suresi, 9
+VERSE: أَرَءَيْتَ ٱلَّذِى يَنْهَىٰ
+TR: Sen, o engel olanı gördün mü?
+=== id 149 L4 نَفَعَ (Nefe'a) | kw: İcabet | ref: Şu'arâ Suresi, 73
+VERSE: أَوْ يَنفَعُونَكُمْ أَوْ يَضُرُّونَ
+TR: “Yahut size fayda veya zararları dokunur mu?”
+=== id 150 L4 لَبِثَ (Lebise) | kw: Lebis | ref: Nebe' Suresi, 23
+VERSE: لَّٰبِثِينَ فِيهَآ أَحْقَابًا
+TR: Orada çağlar boyu kalacaklardır.
+=== id 151 L4 أَبْصَرَ (Ebsara) | kw: Islahat | ref: Hâkka Suresi, 39
+VERSE: وَمَا لَا تُبْصِرُونَ
+TR: Görmediklerinize de…
+=== id 152 L4 اِسْتَجَابَ (İsticebe) | kw: İcabet | ref: Fecr Suresi, 9
+VERSE: وَثَمُودَ ٱلَّذِينَ جَابُوا۟ ٱلصَّخْرَ بِٱلْوَادِ
+TR: Ve vadideki kayaları oyan Semûd kavmine.
+=== id 153 L4 أَصْبَحَ (Esbeha) | kw: Rütbe | ref: Âdiyât Suresi, 3
+VERSE: فَٱلْمُغِيرَٰتِ صُبْحًا
+TR: Sabah vakti baskın yapanlara.
+=== id 154 L4 أَصْلَحَ (Eslahe) | kw: Sefer | ref: Sâffât Suresi, 100
+VERSE: رَبِّ هَبْ لِى مِنَ ٱلصَّٰلِحِينَ
+TR: "Rabbim, bana salihlerden bir evlat bağışla."
+=== id 155 L4 أَذَاقَ (Ezâka) | kw: Zevk | ref: Talâk Suresi, 9
+VERSE: فَذَاقَتْ وَبَالَ أَمْرِهَا وَكَانَ عَٰقِبَةُ أَمْرِهَا خُسْرًا
+TR: Sonunda onlar yaptıklarının cezasını tatmış oldular. İşlerin sonu da hüsran oldu.
+=== id 156 L4 رَفَعَ (Refea) | kw: Refe | ref: İnşirâh Suresi, 4
+VERSE: وَرَفَعْنَا لَكَ ذِكْرَكَ
+TR: Ve senin şanını yükseltmedik mi?
+=== id 157 L4 سَخَّرَ (Sehhare) | kw: Vehbi | ref: Sâffât Suresi, 12
+VERSE: بَلْ عَجِبْتَ وَيَسْخَرُونَ
+TR: Hayır, sen şaşırdın kaldın; onlar ise alay edip duruyorlar.
+=== id 158 L4 أَسْلَمَ (Eslame) | kw: Teslim | ref: Sâffât Suresi, 109
+VERSE: سَلَٰمٌ عَلَىٰٓ إِبْرَٰهِيمَ
+TR: İbrahim’e selam olsun!
+=== id 159 L4 مَكَرَ (Mekere) | kw: Makara | ref: Abese Suresi, 13
+VERSE: فِى صُحُفٍ مُّكَرَّمَةٍ
+TR: (O) şerefli sahifelerdedir.
+=== id 160 L4 وَهَبَ (Vehebe) | kw: Vehbi | ref: Meryem Suresi, 53
+VERSE: وَوَهَبْنَا لَهُۥ مِن رَّحْمَتِنَآ أَخَاهُ هَٰرُونَ نَبِيًّا
+TR: O’na rahmetimizden kardeşi Hârûn’u peygamber olarak bağışlamıştık.
+=== id 161 L5 أَحْسَنَ (Ehsene) | kw: İhsan | ref: Leyl Suresi, 6
+VERSE: وَصَدَّقَ بِٱلْحُسْنَىٰ
+TR: En güzel sözü (kelime-i tevhidi) tasdik ederse.
+=== id 162 L5 اِشْتَرَىٰ (İşterâ) | kw: İşter | ref: Sâffât Suresi, 33
+VERSE: فَإِنَّهُمْ يَوْمَئِذٍ فِى ٱلْعَذَابِ مُشْتَرِكُونَ
+TR: Hiç şüphe yok ki, o gün onlar azapta ortaktırlar.
+=== id 163 L5 كَتَمَ (Keteme) | kw: Katkı | ref: Enbiyâ Suresi, 110
+VERSE: إِنَّهُۥ يَعْلَمُ ٱلْجَهْرَ مِنَ ٱلْقَوْلِ وَيَعْلَمُ مَا تَكْتُمُونَ
+TR: 'Şüphesiz, Allah sözün açığa vurulanını da bilir, gizlediğinizi de bilir.''
+=== id 164 L5 مَشَىٰ (Meşâ) | kw: Meşk | ref: Lokmân Suresi, 19
+VERSE: وَٱقْصِدْ فِى مَشْيِكَ وَٱغْضُضْ مِن صَوْتِكَ إِنَّ أَنكَرَ ٱلْأَصْوَٰتِ لَصَوْتُ ٱلْحَمِيرِ
+TR: Yürüyüşünde orta bir yol tut, sesini kıs! Çünkü seslerin en çirkini eşeklerin sesidir.
+=== id 165 L5 أَمَاتَ (Emâte) | kw: Emin | ref: Abese Suresi, 21
+VERSE: ثُمَّ أَمَاتَهُۥ فَأَقْبَرَهُۥ
+TR: Sonra da onu öldürüp kabre koydu.
+=== id 166 L5 اُسْتُهْزِئَ (Üstehzie) | kw: İmtihan | ref: Bakara Suresi, 15
+VERSE: ٱللَّهُ يَسْتَهْزِئُ بِهِمْ وَيَمُدُّهُمْ فِى طُغْيَٰنِهِمْ يَعْمَهُونَ
+TR: Allah da onlarla alay eder ve onları taşkınlıkları içinde şaşkın bir halde bırakır.
+=== id 167 L5 وَضَعَ (Vazaa) | kw: Hakikat | ref: İnşirâh Suresi, 2
+VERSE: وَوَضَعْنَا عَنكَ وِزْرَكَ
+TR: Yükünü üzerinden kaldırıp indirmedik mi?
+=== id 168 L5 أَمِنَ (Emine) | kw: Ehli | ref: Hicr Suresi, 46
+VERSE: ٱدْخُلُوهَا بِسَلَٰمٍ ءَامِنِينَ
+TR: Selametle ve güvenle girin oraya!
+=== id 169 L5 بَلَوْا۟ (Belev) | kw: Bilmece | ref: Sâffât Suresi, 94
+VERSE: فَأَقْبَلُوٓا۟ إِلَيْهِ يَزِفُّونَ
+TR: Bunun üzerine hemen koşarak kendisine geldiler.
+=== id 170 L5 حَقَّ (Hakka) | kw: Hakikat | ref: Hâkka Suresi, 51
+VERSE: وَإِنَّهُۥ لَحَقُّ ٱلْيَقِينِ
+TR: Ve şüphesiz o, kesin bir gerçektir.
+=== id 171 L5 أَحَلَّ (Ehalle) | kw: Ehli | ref: Tâhâ Suresi, 27
+VERSE: وَٱحْلُلْ عُقْدَةً مِّن لِّسَانِى
+TR: Dilimdeki düğümü çöz.
+=== id 172 L5 سَبَقَ (Sebeka) | kw: Sebap | ref: Nâziât Suresi, 4
+VERSE: فَٱلسَّٰبِقَٰتِ سَبْقًا
+TR: Yarıştıkça yarışanlara,
+=== id 173 L5 سَعَىٰ (Seâ) | kw: Sevgi | ref: İnşikâk Suresi, 12
+VERSE: وَيَصْلَىٰ سَعِيرًا
+TR: Ve alevli ateşi boylayacaktır.
+=== id 174 L5 أَعَدَّ (E'adde) | kw: Kaside | ref: Âl-i İmrân Suresi, 131
+VERSE: وَٱتَّقُوا۟ ٱلنَّارَ ٱلَّتِىٓ أُعِدَّتْ لِلْكَٰفِرِينَ
+TR: Kâfirler için hazırlanmış ateşten kendinizi koruyun.
+=== id 175 L5 عَرَفَ (Arafe) | kw: İrfan | ref: Muhammed Suresi, 6
+VERSE: وَيُدْخِلُهُمُ ٱلْجَنَّةَ عَرَّفَهَا لَهُمْ
+TR: Onları, kendilerine tanıttığı Cennet'e koyacaktır.
+=== id 176 L5 تَعَالَىٰ (Teâlâ) | kw: Teala | ref: Hâkka Suresi, 22
+VERSE: فِى جَنَّةٍ عَالِيَةٍ
+TR: Yüksek bir Cennet'tedir.
+=== id 177 L5 أَقْسَمَ (Ekseme) | kw: Kasem | ref: Zâriyât Suresi, 4
+VERSE: فَٱلْمُقَسِّمَٰتِ أَمْرًا
+TR: İşleri taksim edenlere (meleklere).
+=== id 178 L5 قَصَّ (Kassâ) | kw: Kasap | ref: Rahmân Suresi, 72
+VERSE: حُورٌ مَّقْصُورَٰتٌ فِى ٱلْخِيَامِ
+TR: Otağlar içerisinde sahiplerine tahsis edilmiş huriler vardır.
+=== id 179 L5 كَلَّمَ (Kellemme) | kw: Acele | ref: Mu'minûn Suresi, 108
+VERSE: قَالَ ٱخْسَـُٔوا۟ فِيهَا وَلَا تُكَلِّمُونِ
+TR: (Allah) "Aşağılık içinde kalın orada, artık benimle konuşmayın!" der.
+=== id 180 L5 أَنْشَأَ (Enşee) | kw: Enşa | ref: Vâkıa Suresi, 35
+VERSE: إِنَّآ أَنشَأْنَٰهُنَّ إِنشَآءً
+TR: Biz, o hurileri yeni bir yaratılışla yarattık.
+=== id 181 L5 يَضُرَّ (Yedurru) | kw: Zarar | ref: Şu'arâ Suresi, 73
+VERSE: أَوْ يَنفَعُونَكُمْ أَوْ يَضُرُّونَ
+TR: “Yahut size fayda veya zararları dokunur mu?”
+=== id 182 L5 اِسْتَعْجَلَ (İsti'cele) | kw: Acele | ref: Şu'arâ Suresi, 204
+VERSE: أَفَبِعَذَابِنَا يَسْتَعْجِلُونَ
+TR: Onlar yine de azabımızın çarçabuk gelmesini mi istiyorlar?
+=== id 183 L5 يَفْقَهُ (Yefkehu) | kw: Fıkıh | ref: Tâhâ Suresi, 28
+VERSE: يَفْقَهُوا۟ قَوْلِى
+TR: Sözümü iyi anlasınlar.
+=== id 184 L5 نَفَخَ (Nefehe) | kw: Nefes | ref: Hâkka Suresi, 13
+VERSE: فَإِذَا نُفِخَ فِى ٱلصُّورِ نَفْخَةٌ وَٰحِدَةٌ
+TR: Sûr’a tek bir üfürüşle üfürüldüğü zaman.
+=== id 185 L5 تَبَيَّنَ (Tebeyyene) | kw: Beyan | ref: İnfitâr Suresi, 11
+VERSE: كِرَامًا كَٰتِبِينَ
+TR: Şerefli yazıcılar/Kiramen, Katibin vardır.
+=== id 186 L5 أُخْفِيَ (Ühfiye) | kw: Hafi | ref: Meryem Suresi, 3
+VERSE: إِذْ نَادَىٰ رَبَّهُۥ نِدَآءً خَفِيًّا
+TR: Hani o, Rabbine gizlice yalvarmıştı.
+=== id 187 L5 ذُكِّرَ (Zükkire) | kw: Zikir | ref: Sâffât Suresi, 155
+VERSE: أَفَلَا تَذَكَّرُونَ
+TR: Düşünüp öğüt almaz mısınız?
+=== id 188 L5 أَسَرَّ (Eserre) | kw: Sersem | ref: Kıyâmet Suresi, 24
+VERSE: وَوُجُوهٌ يَوْمَئِذٍۭ بَاسِرَةٌ
+TR: O gün birtakım yüzler de asıktır.
+=== id 189 L5 عَادَ (Âde) | kw: Adet | ref: Şu'arâ Suresi, 123
+VERSE: كَذَّبَتْ عَادٌ ٱلْمُرْسَلِينَ
+TR: Âd kavmi de peygamberleri yalanlamıştı.
+=== id 190 L5 أُعِيدَ (Üiide) | kw: İade | ref: Meâric Suresi, 6
+VERSE: إِنَّهُمْ يَرَوْنَهُۥ بَعِيدًا
+TR: Doğrusu onlar, o günü çok uzak görüyorlar.
+=== id 191 L6 مَتَّعَ (Mettea) | kw: Vefa | ref: Nâziât Suresi, 33
+VERSE: مَتَٰعًا لَّكُمْ وَلِأَنْعَٰمِكُمْ
+TR: Bunları sizin için ve hayvanlarınız için bir yarar kaynağı yaptı.
+=== id 192 L6 أَمْسَكَ (Emseke) | kw: Emseme | ref: Vâkıa Suresi, 31
+VERSE: وَمَآءٍ مَّسْكُوبٍ
+TR: Çağlayarak akan sular.
+=== id 193 L6 نِعْمَ (Ni'me) | kw: Nimet | ref: Şu'arâ Suresi, 133
+VERSE: أَمَدَّكُم بِأَنْعَٰمٍ وَبَنِينَ
+TR: "Size hayvanlar ve çocuklar (vererek) yardım etti."
+=== id 194 L6 وَفَّىٰ (Veffâ) | kw: Dedektif | ref: Necm Suresi, 37
+VERSE: وَإِبْرَٰهِيمَ ٱلَّذِى وَفَّىٰٓ
+TR: Ve ahdine vefa gösteren İbrahim'in (sahifelerinde)
+=== id 195 L6 أَوْفَىٰ (Evfâ) | kw: Vefâ | ref: Necm Suresi, 37
+VERSE: وَإِبْرَٰهِيمَ ٱلَّذِى وَفَّىٰٓ
+TR: Ve ahdine vefa gösteren İbrahim'in (sahifelerinde)
+=== id 196 L6 أَحَاطَ (Ehâta) | kw: Hâta | ref: Fetih Suresi, 21
+VERSE: وَأُخْرَىٰ لَمْ تَقْدِرُوا۟ عَلَيْهَا قَدْ أَحَاطَ ٱللَّهُ بِهَا وَكَانَ ٱللَّهُ عَلَىٰ كُلِّ شَىْءٍ قَدِيرًا
+TR: Henüz elde edemediğiniz başka ganimetler de vardır ki, onları Allah kuşatmıştır. Allah’ın her şeye gücü yeter.
+=== id 197 L6 أَدْرَىٰ (Edrâ) | kw: Deri | ref: Müddessir Suresi, 27
+VERSE: وَمَآ أَدْرَىٰكَ مَا سَقَرُ
+TR: Sekar’ın ne olduğunu bilir misin sen?
+=== id 198 L6 أُغْرِقَ (Üğrıka) | kw: Eğri | ref: Şu'arâ Suresi, 66
+VERSE: ثُمَّ أَغْرَقْنَا ٱلْـَٔاخَرِينَ
+TR: Sonra ötekileri suda boğduk.
+=== id 199 L6 فَصَّلَ (Fassale) | kw: Fasl | ref: Mürselât Suresi, 13
+VERSE: لِيَوْمِ ٱلْفَصْلِ
+TR: Ayrım (hüküm) gününe (ertelenmiştir).
+=== id 200 L6 فَضَّلَ (Faddale) | kw: Fazlı | ref: Duhân Suresi, 57
+VERSE: فَضْلًا مِّن رَّبِّكَ ذَٰلِكَ هُوَ ٱلْفَوْزُ ٱلْعَظِيمُ
+TR: Rabbinden bir lütuf olarak. İşte büyük kurtuluş budur.
+=== id 201 L6 يَتَفَكَّرُ (Yetefekkeru) | kw: Fikir | ref: A'râf Suresi, 184
+VERSE: أَوَلَمْ يَتَفَكَّرُوا۟ مَا بِصَاحِبِهِم مِّن جِنَّةٍ إِنْ هُوَ إِلَّا نَذِيرٌ مُّبِينٌ
+TR: Onlar düşünmediler mi ki arkadaşlarında (Peygamber’de) delilikten bir eser yoktur. O, ancak apaçık bir uyarıcıdır.
+=== id 202 L6 اِنْقَلَبَ (İnkalebe) | kw: Vedat | ref: Zuhruf Suresi, 14
+VERSE: وَإِنَّآ إِلَىٰ رَبِّنَا لَمُنقَلِبُونَ
+TR: Ve biz elbette Rabbimize döneceğiz."
+(diyesiniz)
+=== id 203 L6 كَرِهَ (Kerihe) | kw: Kireç | ref: Müddessir Suresi, 55
+VERSE: فَمَن شَآءَ ذَكَرَهُۥ
+TR: Artık dileyen kimse ondan öğüt alır.
+=== id 204 L6 أَنْعَمَ (En'ame) | kw: Neşat | ref: Şu'arâ Suresi, 133
+VERSE: أَمَدَّكُم بِأَنْعَٰمٍ وَبَنِينَ
+TR: "Size hayvanlar ve çocuklar (vererek) yardım etti."
+=== id 205 L6 وَدَّ (Vedde) | kw: Veddi | ref: Vâkıa Suresi, 29
+VERSE: وَطَلْحٍ مَّنضُودٍ
+TR: Salkım salkım muz ağaçlarında.
+=== id 206 L6 أُفِكَ (Üfikе) | kw: Fıkra | ref: Zâriyât Suresi, 9
+VERSE: يُؤْفَكُ عَنْهُ مَنْ أُفِكَ
+TR: Ondan döndürülen kimseler döndürülür.
+=== id 207 L6 بَسَطَ (Besata) | kw: Zarar | ref: İsrâ Suresi, 30
+VERSE: إِنَّ رَبَّكَ يَبْسُطُ ٱلرِّزْقَ لِمَن يَشَآءُ وَيَقْدِرُ إِنَّهُۥ كَانَ بِعِبَادِهِۦ خَبِيرًۢا بَصِيرًا
+TR: Rabbin dilediği kimsenin rızkını genişletir ve (dilediği kimsenin de) daraltır. Şüphesiz ki O, kullarından haberdardır, (onları) çok iyi görür.
+=== id 208 L6 أَتْمَمَ (Etmeme) | kw: Sefer | ref: A'râf Suresi, 142
+VERSE: وَوَٰعَدْنَا مُوسَىٰ ثَلَٰثِينَ لَيْلَةً وَأَتْمَمْنَٰهَا بِعَشْرٍ فَتَمَّ مِيقَٰتُ رَبِّهِۦٓ أَرْبَعِينَ لَيْلَةً وَقَالَ مُوسَىٰ لِأَخِيهِ هَٰرُونَ ٱخْلُفْنِى فِى قَوْمِى وَأَصْلِحْ وَلَا تَتَّبِعْ سَبِيلَ ٱلْمُفْسِدِينَ
+TR: Mûsâ’ya otuz gece sözleştik, buna on (gece) daha kattık. Böylece Rabbinin belirlediği vakit kırk geceye tamamlandı. Mûsâ, kardeşi Hârûn’a: “Kavmim arasında benim yerime geç ve ıslah et. Sakın bozguncuların yoluna uyma!” dedi.
+=== id 209 L6 خَسِرَ (Hasire) | kw: Fatura | ref: Asr Suresi, 2
+VERSE: إِنَّ ٱلْإِنسَٰنَ لَفِى خُسْرٍ
+TR: Şüphesiz insanlık hüsran içindedir.
+=== id 210 L6 اِسْتَمَعَ (İstimea) | kw: İstima | ref: Şu'arâ Suresi, 25
+VERSE: قَالَ لِمَنْ حَوْلَهُۥٓ أَلَا تَسْتَمِعُونَ
+TR: (Firavun) Etrafında bulunanlara: “İşitmiyor musunuz” dedi.
+=== id 211 L6 سَارَ (Sâre) | kw: Sefer | ref: Müddessir Suresi, 17
+VERSE: سَأُرْهِقُهُۥ صَعُودًا
+TR: Onu sarp bir yokuşa zorlayıp süreceğim.
+=== id 212 L6 فَتَحَ (Fetehe) | kw: Fethiye | ref: Nebe' Suresi, 19
+VERSE: وَفُتِحَتِ ٱلسَّمَآءُ فَكَانَتْ أَبْوَٰبًا
+TR: Ve gökyüzü açılarak orada pek çok kapılar oluşur.
+=== id 213 L6 فَرِحَ (Ferihе) | kw: Ferah | ref: Mu'minûn Suresi, 53
+VERSE: فَتَقَطَّعُوٓا۟ أَمْرَهُم بَيْنَهُمْ زُبُرًا كُلُّ حِزْبٍۭ بِمَا لَدَيْهِمْ فَرِحُونَ
+TR: Ne var ki (insanlar) işlerini (dinlerini) aralarında bölük pörçük etmişlerdir. Bu sebeple her grup kendi yanındakiyle sevinip böbürlenmektedir.
+=== id 214 L6 قَدَّرَ (Kaddere) | kw: Kader | ref: Müddessir Suresi, 19
+VERSE: فَقُتِلَ كَيْفَ قَدَّرَ
+TR: Kahrolası nasıl da ölçtü, biçti!
+=== id 215 L6 قَرَأَ (Karae) | kw: Kırkambar | ref: Zâriyât Suresi, 2
+VERSE: فَٱلْحَٰمِلَٰتِ وِقْرًا
+TR: Ağır yük taşıyan (bulut) lara.
+=== id 216 L6 مَنَّ (Menne) | kw: Menne | ref: Vâkıa Suresi, 29
+VERSE: وَطَلْحٍ مَّنضُودٍ
+TR: Salkım salkım muz ağaçlarında.
+=== id 217 L6 أَنْبَتَ (Enbete) | kw: Nebe | ref: Abese Suresi, 27
+VERSE: فَأَنۢبَتْنَا فِيهَا حَبًّا
+TR: Ve orada taneler bitirdik.
+=== id 218 L6 اِنْتَهَىٰ (İntehâ) | kw: Ehliyatsız | ref: Necm Suresi, 14
+VERSE: عِندَ سِدْرَةِ ٱلْمُنتَهَىٰ
+TR: Sidre-i Müntehâ’nın yanında.
+=== id 219 L6 هَاجَرَ (Hâcere) | kw: Hicret | ref: Ankebût Suresi, 26
+VERSE: فَـَٔامَنَ لَهُۥ لُوطٌ وَقَالَ إِنِّى مُهَاجِرٌ إِلَىٰ رَبِّىٓ إِنَّهُۥ هُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ
+TR: Sonra Lût ona iman etti. (İbrahim):“Doğrusu ben Rabbime hicret edeceğim.” Şüphesiz O, mutlak güç sahibidir, hüküm ve hikmet sahibidir.” dedi.
+=== id 220 L6 وَقَىٰ (Vekâ) | kw: Vakıf | ref: Kıyâmet Suresi, 27
+VERSE: وَقِيلَ مَنْ رَاقٍ
+TR: Hayır! Can boğaza dayandığı zaman.
+=== id 221 L7 أَخَّرَ (Ehhare) | kw: Ehliyat | ref: Kıyâmet Suresi, 21
+VERSE: وَتَذَرُونَ ٱلْـَٔاخِرَةَ
+TR: Ahireti ise bırakıyorsunuz.
+=== id 222 L7 أُوذِيَ (Ûziye) | kw: Eziyet | ref: A'râf Suresi, 129
+VERSE: قَالُوٓا۟ أُوذِينَا مِن قَبْلِ أَن تَأْتِيَنَا وَمِنۢ بَعْدِ مَا جِئْتَنَا قَالَ عَسَىٰ رَبُّكُمْ أَن يُهْلِكَ عَدُوَّكُمْ وَيَسْتَخْلِفَكُمْ فِى ٱلْأَرْضِ فَيَنظُرَ كَيْفَ تَعْمَلُونَ
+TR: Onlar: “Sen bize gelmezden evvel de geldikten sonra da işkenceye uğratıldık.” dediler. Dedi ki: “Rabbinizin düşmanlarınızı yok etmesi, yeryüzünde sizi onların yerine geçirmesi ve böylece nasıl amel edeceğinize bakması umulur” dedi.
+=== id 223 L7 يُبْدِي (Yübdî) | kw: Beden | ref: Fecr Suresi, 29
+VERSE: فَٱدْخُلِى فِى عِبَٰدِى
+TR: Kullarımın arasına katıl!
+=== id 224 L7 أَتْبَعَ (Etbea) | kw: Tabi | ref: Kehf Suresi, 85
+VERSE: فَأَتْبَعَ سَبَبًا
+TR: O da bir yol tuttu.
+=== id 225 L7 سَكَنَ (Sekene) | kw: İskân | ref: En'âm Suresi, 13
+VERSE: وَلَهُۥ مَا سَكَنَ فِى ٱلَّيْلِ وَٱلنَّهَارِ وَهُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ
+TR: Gecenin ve gündüzün içinde barınan her şey Onundur. O, her şeyi işitendir, her şeyi bilendir.
+=== id 226 L7 شَرِبَ (Şeribe) | kw: Eti | ref: Vâkıa Suresi, 55
+VERSE: فَشَٰرِبُونَ شُرْبَ ٱلْهِيمِ
+TR: Susamış develerin içişi gibi içeceksiniz.
+=== id 227 L7 صَدَقَ (Sadaka) | kw: Sadakat | ref: Leyl Suresi, 6
+VERSE: وَصَدَّقَ بِٱلْحُسْنَىٰ
+TR: En güzel sözü (kelime-i tevhidi) tasdik ederse.
+=== id 228 L7 صَنَعَ (Sanaa) | kw: Sınai | ref: Enbiyâ Suresi, 80
+VERSE: وَعَلَّمْنَٰهُ صَنْعَةَ لَبُوسٍ لَّكُمْ لِتُحْصِنَكُم مِّنۢ بَأْسِكُمْ فَهَلْ أَنتُمْ شَٰكِرُونَ
+TR: Bir de Davûd’a, sizin için, zırh yapma sanatını öğrettik ki, savaşlarınızda sizi korusun. Şimdi siz şükrediyor musunuz?
+=== id 229 L7 اِعْتَدَىٰ (İ'tedâ) | kw: Etiden | ref: Kalem Suresi, 12
+VERSE: مَّنَّاعٍ لِّلْخَيْرِ مُعْتَدٍ أَثِيمٍ
+TR: İyiliğe engel olan, saldırgan günahkâra.
+=== id 230 L7 أَغْرَىٰ (Eğrâ) | kw: Eğri | ref: A'râf Suresi, 119
+VERSE: فَغُلِبُوا۟ هُنَالِكَ وَٱنقَلَبُوا۟ صَٰغِرِينَ
+TR: Orada mağlup oldular ve küçük düştüler.
+=== id 231 L7 غَلَبَ (Ğelebe) | kw: Galeb | ref: Rûm Suresi, 2
+VERSE: غُلِبَتِ ٱلرُّومُ
+TR: Rumlar yenilgiye uğradılar.
+=== id 232 L7 أَغْنَىٰ (Eğnâ) | kw: Eğnede | ref: Rûm Suresi, 2-3
+VERSE: غُلِبَتِ ٱلرُّومُ فِىٓ أَدْنَى ٱلْأَرْضِ وَهُم مِّنۢ بَعْدِ غَلَبِهِمْ سَيَغْلِبُونَ
+TR: Rumlar yenilgiye uğradılar. En yakın yerde. Ancak onlar bu yenilgilerinden sonra yeneceklerdir.
+=== id 233 L7 أَفْسَدَ (Efsede) | kw: Fesat | ref: Ankebût Suresi, 30
+VERSE: قَالَ رَبِّ ٱنصُرْنِى عَلَى ٱلْقَوْمِ ٱلْمُفْسِدِينَ
+TR: O da(Lût): "Rabbim! Şu bozguncu kavme karşı bana yardım et" dedi.
+=== id 234 L7 وَعَظَ (Ve'aze) | kw: Vasiyet | ref: Âl-i İmrân Suresi, 138
+VERSE: هَٰذَا بَيَانٌ لِّلنَّاسِ وَهُدًى وَمَوْعِظَةٌ لِّلْمُتَّقِينَ
+TR: Bu (Kur’an), insanlar için bir açıklama, Takvâ sahipleri için bir hidayet ve öğüttür.
+=== id 235 L7 أَخْلَفَ (Ehlefe) | kw: Halef | ref: Zuhruf Suresi, 60
+VERSE: وَلَوْ نَشَآءُ لَجَعَلْنَا مِنكُم مَّلَٰٓئِكَةً فِى ٱلْأَرْضِ يَخْلُفُونَ
+TR: Eğer dileseydik, yeryüzünde sizin yerinize geçecek melekler var ederdik.
+=== id 236 L7 صَرَفَ (Sarafе) | kw: Halef | ref: En'âm Suresi, 16
+VERSE: مَّن يُصْرَفْ عَنْهُ يَوْمَئِذٍ فَقَدْ رَحِمَهُۥ وَذَٰلِكَ ٱلْفَوْزُ ٱلْمُبِينُ
+TR: O gün kim azaptan kurtarılırsa, gerçekten Allah ona rahmet etmiştir. İşte apaçık kurtuluş budur.
+=== id 237 L7 أَعْتَدَتْ (E'tеdеt) | kw: I'tad | ref: Kalem Suresi, 12
+VERSE: مَّنَّاعٍ لِّلْخَيْرِ مُعْتَدٍ أَثِيمٍ
+TR: İyiliğe engel olan, saldırgan günahkâra.
+=== id 238 L7 عَدَلَ (Adelе) | kw: Adi | ref: İnfitâr Suresi, 7
+VERSE: ٱلَّذِى خَلَقَكَ فَسَوَّىٰكَ فَعَدَلَكَ
+TR: O seni yarattı, sana düzenli şekil verdi ve dengeli kıldı.
+=== id 239 L7 كَشَفَ (Keşefе) | kw: Kaşif | ref: Duhân Suresi, 12
+VERSE: رَّبَّنَا ٱكْشِفْ عَنَّا ٱلْعَذَابَ إِنَّا مُؤْمِنُونَ
+TR: "Rabbimiz! Azabı bizden kaldır. Doğrusu biz iman eden kimseleriz. (derler)"
+=== id 240 L7 كَفَّرَ (Kеffеrе) | kw: Kefaret | ref: Ğâşiye Suresi, 23
+VERSE: إِلَّا مَن تَوَلَّىٰ وَكَفَرَ
+TR: Ancak kim yüz çevirir ve küfre saparsa.
+=== id 241 L7 لَقِيَ (Lekiye) | kw: Lokma | ref: Mürselât Suresi, 5
+VERSE: فَٱلْمُلْقِيَٰتِ ذِكْرًا
+TR: Zikri getirip, bırakanlara.
+=== id 242 L7 نَكَحَ (Nеkеhе) | kw: Nikahta | ref: Nisâ Suresi, 22
+VERSE: وَلَا تَنكِحُوا۟ مَا نَكَحَ ءَابَآؤُكُم مِّنَ ٱلنِّسَآءِ إِلَّا مَا قَدْ سَلَفَ إِنَّهُۥ كَانَ فَٰحِشَةً وَمَقْتًا وَسَآءَ سَبِيلًا
+TR: Kadınlardan babalarınızın nikâhladıklarını nikâhlamayın. Ancak geçmişte olan müstesnâ. Çünkü bu bir hayâsızlık, öfke ve nefret gerektiren bir iştir. Bu, ne kötü bir yoldur.
+=== id 243 L7 أَبَىٰ (Ebâ) | kw: Abi | ref: Abese Suresi, 35
+VERSE: وَأُمِّهِۦ وَأَبِيهِ
+TR: Anasından ve babasından,
+=== id 244 L7 تَرَبَّصَ (Tеrеbbеsе) | kw: Tetikte | ref: Tûr Suresi, 31
+VERSE: قُلْ تَرَبَّصُوا۟ فَإِنِّى مَعَكُم مِّنَ ٱلْمُتَرَبِّصِينَ
+TR: De ki: "Bekleyin, ben de sizinle beraber bekleyenlerdenim."
+=== id 245 L7 زَعَمَ (Zеаmе) | kw: Zan | ref: Kasas Suresi, 62
+VERSE: وَيَوْمَ يُنَادِيهِمْ فَيَقُولُ أَيْنَ شُرَكَآءِىَ ٱلَّذِينَ كُنتُمْ تَزْعُمُونَ
+TR: O gün, onlara seslenerek: “İddia ettiğiniz ortaklarım hani nerede?” der.
+=== id 246 L7 أَسْمَعَ (Esmea) | kw: Makam | ref: Ğâşiye Suresi, 11
+VERSE: لَّا تَسْمَعُ فِيهَا لَٰغِيَةً
+TR: Orada hiçbir boş söz işitmezler.
+=== id 247 L7 سَوَّىٰ (Sevvâ) | kw: Veraset | ref: A'lâ Suresi, 2
+VERSE: ٱلَّذِى خَلَقَ فَسَوَّىٰ
+TR: O; yaratıp şekillendiren, düzene koyandır.
+=== id 248 L7 يَصْلَىٰ (Yeslâ) | kw: Veraset | ref: Müddessir Suresi, 26
+VERSE: سَأُصْلِيهِ سَقَرَ
+TR: Ben onu Sekar’a (Cehennem'e) sokacağım.
+=== id 249 L7 أَطْعَمَ (Et'ame) | kw: Etli | ref: Müddessir Suresi, 44
+VERSE: وَلَمْ نَكُ نُطْعِمُ ٱلْمِسْكِينَ
+TR: “Yoksulları da doyurmazdık.''
+=== id 250 L7 غَشِيَ (Ğaşiye) | kw: İzin | ref: Necm Suresi, 54
+VERSE: فَغَشَّىٰهَا مَا غَشَّىٰ
+TR: Onlara bürüyen (şiddetli bir azap) bürüdü.
+=== id 251 L8 مَدَّ (Medde) | kw: Cehd | ref: Rahmân Suresi, 64
+VERSE: مُدْهَآمَّتَانِ
+TR: İkisi de yemyeşildirler.
+=== id 252 L8 مَكَّنَ (Mekkene) | kw: Makam | ref: Vâkıa Suresi, 78
+VERSE: فِى كِتَٰبٍ مَّكْنُونٍ
+TR: Gizli/korunmuş bir kitaptadır.
+=== id 253 L8 وَرِثَ (Verisе) | kw: Veraset | ref: Mu'minûn Suresi, 10
+VERSE: أُو۟لَٰٓئِكَ هُمُ ٱلْوَٰرِثُونَ
+TR: İşte bunlar varis olanların ta kendileridir.
+=== id 254 L8 يَصِفُ (Yesifу) | kw: Vasıf | ref: Sâffât Suresi, 159
+VERSE: سُبْحَٰنَ ٱللَّهِ عَمَّا يَصِفُونَ
+TR: Allah; onların yakıştırdıkları şeylerden münezzehtir.
+=== id 255 L8 اِسْتَذَنَ (İstezene) | kw: Ezâ | ref: Tevbe Suresi, 45
+VERSE: إِنَّمَا يَسْتَـْٔذِنُكَ ٱلَّذِينَ لَا يُؤْمِنُونَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْـَٔاخِرِ وَٱرْتَابَتْ قُلُوبُهُمْ فَهُمْ فِى رَيْبِهِمْ يَتَرَدَّدُونَ
+TR: Ancak Allah’a ve ahiret gününe iman etmeyen, kalpleri şüpheye düşüp şüphelerinde bocalayan kimseler senden izin isterler.
+=== id 256 L8 بَدَأَ (Bedee) | kw: Bedel | ref: Alak Suresi, 10
+VERSE: عَبْدًا إِذَا صَلَّىٰٓ
+TR: Bir kulu namaz kıldığı vakit.
+=== id 257 L8 جَحَدَ (Cehedе) | kw: Hadım | ref: Mü'min Suresi, 63
+VERSE: كَذَٰلِكَ يُؤْفَكُ ٱلَّذِينَ كَانُوا۟ بِـَٔايَٰتِ ٱللَّهِ يَجْحَدُونَ
+TR: Allah’ın ayetlerini bilerek inkâr edegelenler işte böyle döndürülür.
+=== id 258 L8 حَبِطَ (Habıta) | kw: Hacız | ref: Muhammed Suresi, 9
+VERSE: ذَٰلِكَ بِأَنَّهُمْ كَرِهُوا۟ مَآ أَنزَلَ ٱللَّهُ فَأَحْبَطَ أَعْمَٰلَهُمْ
+TR: Bu, Allah'ın indirdiğini hoşlanmamalarından ötürüdür. O da onların amellerini boşa çıkarmıştır.
+=== id 259 L8 حَاجَّ (Hâccе) | kw: Hiciv | ref: Mü'min Suresi, 80
+VERSE: وَلَكُمْ فِيهَا مَنَٰفِعُ وَلِتَبْلُغُوا۟ عَلَيْهَا حَاجَةً فِى صُدُورِكُمْ وَعَلَيْهَا وَعَلَى ٱلْفُلْكِ تُحْمَلُونَ
+TR: Sizin için onlarda birtakım yararlar vardır. Onların üzerlerinde gönüllerinizdeki bir ihtiyaca ulaşmanız için (onlara binersiniz). Onların ve gemilerin üzerinde taşınırsınız.
+=== id 260 L8 يَحْذَرُ (Yehzerу) | kw: Halef | ref: Şu'arâ Suresi, 56
+VERSE: وَإِنَّا لَجَمِيعٌ حَٰذِرُونَ
+TR: Biz ise şüphesiz uyanık, ihtiyatlı bir topluluğuz."
+=== id 261 L8 حَلَفَ (Halefе) | kw: Har | ref: Tevbe Suresi, 56
+VERSE: وَيَحْلِفُونَ بِٱللَّهِ إِنَّهُمْ لَمِنكُمْ وَمَا هُم مِّنكُمْ وَلَٰكِنَّهُمْ قَوْمٌ يَفْرَقُونَ
+TR: Onlar, sizden olduklarına dair Allah’a yemin ederler. Onlar sizden değillerdir. Aksine onlar korkak bir toplumdur.
+=== id 262 L8 خَرَّ (Harrа) | kw: Hızar | ref: Zâriyât Suresi, 10
+VERSE: قُتِلَ ٱلْخَرَّٰصُونَ
+TR: Kahrolsun o yalancılar!
+=== id 263 L8 أَخْزَىٰ (Ehzâ) | kw: Haz | ref: Zümer Suresi, 40
+VERSE: مَن يَأْتِيهِ عَذَابٌ يُخْزِيهِ وَيَحِلُّ عَلَيْهِ عَذَابٌ مُّقِيمٌ
+TR: Kime rezil edici bir azabın geleceğini, kalıcı azabın kimin üzerine ineceğini ileride bileceksiniz.
+=== id 264 L8 تَدْرِى (Tedrî) | kw: Zekât | ref: Müddessir Suresi, 27
+VERSE: وَمَآ أَدْرَىٰكَ مَا سَقَرُ
+TR: Sekar’ın ne olduğunu bilir misin sen?
+=== id 265 L8 زَكَّىٰ (Zekkâ) | kw: Zekat | ref: A'lâ Suresi, 14
+VERSE: قَدْ أَفْلَحَ مَن تَزَكَّىٰ
+TR: Arınan kimse mutlaka kurtuluşa erer.
+=== id 266 L8 سَقَىٰ (Sekâ) | kw: Seluk | ref: Sâffât Suresi, 89
+VERSE: فَقَالَ إِنِّى سَقِيمٌ
+TR: “Ben hastayım.” dedi.
+=== id 267 L8 سَلَكَ (Selekе) | kw: Sülük | ref: Müddessir Suresi, 42
+VERSE: مَا سَلَكَكُمْ فِى سَقَرَ
+TR: “Sizi Sekara/Cehennem'e sokan nedir?''
+=== id 268 L8 اِصْطَفَىٰ (Isıfâ) | kw: Asıf | ref: Sâffât Suresi, 153
+VERSE: أَصْطَفَى ٱلْبَنَاتِ عَلَى ٱلْبَنِينَ
+TR: Allah kızları, oğullara tercih mi etmiş?
+=== id 269 L8 صَلَّىٰ (Sellâ) | kw: Salat | ref: Müddessir Suresi, 26
+VERSE: سَأُصْلِيهِ سَقَرَ
+TR: Ben onu Sekar’a (Cehennem'e) sokacağım.
+=== id 270 L8 طَغَىٰ (Tağâ) | kw: Tağut | ref: Nâziât Suresi, 37
+VERSE: فَأَمَّا مَن طَغَىٰ
+TR: Artık kim taşkınlık etmiş ise.
+=== id 271 L8 أَعْلَنَ (E'lеnе) | kw: İlan | ref: Vâkıa Suresi, 36
+VERSE: فَجَعَلْنَٰهُنَّ أَبْكَارًا
+TR: Onları bakireler kıldık.
+=== id 272 L8 قُطِعَ (Kutıа) | kw: Kıta | ref: Hâkka Suresi, 46
+VERSE: ثُمَّ لَقَطَعْنَا مِنْهُ ٱلْوَتِينَ
+TR: Sonra da onun can damarını kopartırdık.
+=== id 273 L8 قَطَّعَ (Kattaа) | kw: Yakın | ref: Hâkka Suresi, 46
+VERSE: ثُمَّ لَقَطَعْنَا مِنْهُ ٱلْوَتِينَ
+TR: Sonra da onun can damarını kopartırdık.
+=== id 274 L8 قَعَدَ (Kaadе) | kw: Bedava | ref: Kamer Suresi, 55
+VERSE: فِى مَقْعَدِ صِدْقٍ عِندَ مَلِيكٍ مُّقْتَدِرٍۭ
+TR: Muktedir bir hükümdarın katında, doğruluk meclisindedirler.
+=== id 275 L8 مَنَعَ (Menea) | kw: Nazar | ref: Mâûn Suresi, 7
+VERSE: وَيَمْنَعُونَ ٱلْمَاعُونَ
+TR: Hem de mâûnu da vermeyip, engellerler.
+=== id 276 L8 يُنْظَرُ (Yünzerу) | kw: Zehir | ref: Müddessir Suresi, 21
+VERSE: ثُمَّ نَظَرَ
+TR: Sonra şöyle bir baktı.
+=== id 277 L8 أَوْرَثَ (Eversе) | kw: Seher | ref: Mu'minûn Suresi, 10
+VERSE: أُو۟لَٰٓئِكَ هُمُ ٱلْوَٰرِثُونَ
+TR: İşte bunlar varis olanların ta kendileridir.
+=== id 278 L8 وَقَعَ (Vakaa) | kw: Tabiat | ref: Zâriyât Suresi, 6
+VERSE: وَإِنَّ ٱلدِّينَ لَوَٰقِعٌ
+TR: Ceza (karşılık) günü kuşkusuz vuku bulacaktır.
+=== id 279 L8 يُوقِنُ (Yûkınu) | kw: Yakin | ref: Zâriyât Suresi, 20
+VERSE: وَفِى ٱلْأَرْضِ ءَايَٰتٌ لِّلْمُوقِنِينَ
+TR: Yeryüzünde gerçekten iman edecekler için ayetler vardır.
+=== id 280 L8 بَدَا (Bedâ) | kw: Bedahet | ref: Alak Suresi, 10
+VERSE: عَبْدًا إِذَا صَلَّىٰٓ
+TR: Bir kulu namaz kıldığı vakit.
+=== id 281 L9 بَنَىٰ (Benâ) | kw: Bina | ref: Müddessir Suresi, 13
+VERSE: وَبَنِينَ شُهُودًا
+TR: Gözlerinin önünde duran oğullar verdim.
+=== id 282 L9 أَذْهَبَ (Ezhebе) | kw: Zehir | ref: Tekvîr Suresi, 26
+VERSE: فَأَيْنَ تَذْهَبُونَ
+TR: Öyleyse nereye gidiyorsunuz?
+=== id 283 L9 سَخِرَ (Sehirе) | kw: Seker | ref: Sâffât Suresi, 12
+VERSE: بَلْ عَجِبْتَ وَيَسْخَرُونَ
+TR: Hayır, sen şaşırdın kaldın; onlar ise alay edip duruyorlar.
+=== id 284 L9 طَبَعَ (Tabıа) | kw: Leblebi | ref: Rûm Suresi, 59
+VERSE: كَذَٰلِكَ يَطْبَعُ ٱللَّهُ عَلَىٰ قُلُوبِ ٱلَّذِينَ لَا يَعْلَمُونَ
+TR: İşte bilmeyenlerin kalpleri üzerine Allah böyle mühür vurur.
+=== id 285 L9 أَعْجَبَ (E'cebe) | kw: Acep | ref: Sâffât Suresi, 12
+VERSE: بَلْ عَجِبْتَ وَيَسْخَرُونَ
+TR: Hayır, sen şaşırdın kaldın; onlar ise alay edip duruyorlar.
+=== id 286 L9 عَرَضَ (Aradа) | kw: Arza | ref: Sâd Suresi, 68
+VERSE: أَنتُمْ عَنْهُ مُعْرِضُونَ
+TR: Siz ise ondan yüz çeviriyorsunuz.
+=== id 287 L9 عَاهَدَ (Âhede) | kw: Ahit | ref: Tevbe Suresi, 4
+VERSE: إِلَّا ٱلَّذِينَ عَٰهَدتُّم مِّنَ ٱلْمُشْرِكِينَ ثُمَّ لَمْ يَنقُصُوكُمْ شَيْـًٔا وَلَمْ يُظَٰهِرُوا۟ عَلَيْكُمْ أَحَدًا فَأَتِمُّوٓا۟ إِلَيْهِمْ عَهْدَهُمْ إِلَىٰ مُدَّتِهِمْ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُتَّقِينَ
+TR: Ancak Allah’a ortak koşanlardan, kendileriyle anlaşma yapmış olduğunuz, sonra da anlaşmalarında size karşı hiçbir eksiklik yapmamış ve sizin aleyhinize hiç kimseye yardım etmemiş olanlar, bu hükmün dışındadır. Onların anlaşmalarını, süreleri bitinceye kadar tamamlayın. Şüphesiz Allah, kendine karşı gelmekten sakınanları sever.
+=== id 288 L9 يَقْرَبُ (Yakrabу) | kw: Zayi | ref: Beled Suresi, 15
+VERSE: يَتِيمًا ذَا مَقْرَبَةٍ
+TR: Yakınlığı olan bir yetimi.
+=== id 289 L9 كَذَبَ (Kezabе) | kw: Talak | ref: Nâziât Suresi, 21
+VERSE: فَكَذَّبَ وَعَصَىٰ
+TR: Fakat o, Mûsâ’yı yalanladı ve isyan etti.
+=== id 290 L9 لَبَسَ (Lebesе) | kw: Lebus | ref: Hicr Suresi, 76
+VERSE: وَإِنَّهَا لَبِسَبِيلٍ مُّقِيمٍ
+TR: O (şehir, herkesin gelip geçtiği) bir yol üzerinde durmaktadır.
+=== id 291 L9 تَمَتَّعَ (Temettaa) | kw: Meta | ref: Nâziât Suresi, 33
+VERSE: مَتَٰعًا لَّكُمْ وَلِأَنْعَٰمِكُمْ
+TR: Bunları sizin için ve hayvanlarınız için bir yarar kaynağı yaptı.
+=== id 292 L9 أَنَابَ (Enâbе) | kw: Enab | ref: Sâd Suresi, 34
+VERSE: وَلَقَدْ فَتَنَّا سُلَيْمَٰنَ وَأَلْقَيْنَا عَلَىٰ كُرْسِيِّهِۦ جَسَدًا ثُمَّ أَنَابَ
+TR: Andolsun biz Süleyman'ı imtihan ettik. Tahtının üstüne bir ceset bırakıverdik. Sonra tevbe edip bize yöneldi.
+=== id 293 L9 صَرَّفَ (Sеrrаfе) | kw: Sarraf | ref: En'âm Suresi, 16
+VERSE: مَّن يُصْرَفْ عَنْهُ يَوْمَئِذٍ فَقَدْ رَحِمَهُۥ وَذَٰلِكَ ٱلْفَوْزُ ٱلْمُبِينُ
+TR: O gün kim azaptan kurtarılırsa, gerçekten Allah ona rahmet etmiştir. İşte apaçık kurtuluş budur.
+=== id 294 L9 أَضَاعَ (Edâa) | kw: İstikamet | ref: Meryem Suresi, 59
+VERSE: فَخَلَفَ مِنۢ بَعْدِهِمْ خَلْفٌ أَضَاعُوا۟ ٱلصَّلَوٰةَ وَٱتَّبَعُوا۟ ٱلشَّهَوَٰتِ فَسَوْفَ يَلْقَوْنَ غَيًّا
+TR: Ama onların ardından namazı zayi eden ve şehvetlerine uyan bir nesil geldi. İşte onlar gayy ile karşılaşacaklardır.
+=== id 295 L9 طَلَّقَ (Tallakе) | kw: Talak | ref: Kalem Suresi, 23
+VERSE: فَٱنطَلَقُوا۟ وَهُمْ يَتَخَٰفَتُونَ
+TR: Kendi aralarında fısıldaşarak yola koyuldular.
+=== id 296 L9 ظَهَرَ (Zaharе) | kw: Mermer | ref: İnşirâh Suresi, 3
+VERSE: ٱلَّذِىٓ أَنقَضَ ظَهْرَكَ
+TR: O (yük) senin belini bükmüştü.
+=== id 297 L9 فَسَقَ (Fesakе) | kw: Nane | ref: Âl-i İmrân Suresi, 82
+VERSE: فَمَن تَوَلَّىٰ بَعْدَ ذَٰلِكَ فَأُو۟لَٰٓئِكَ هُمُ ٱلْفَٰسِقُونَ
+TR: Artık kim bundan sonra yüz çevirirse, işte onlar fasıkların ta kendileridir.
+=== id 298 L9 فَطَرَ (Fatarе) | kw: Nezaket | ref: Zuhruf Suresi, 27
+VERSE: إِلَّا ٱلَّذِى فَطَرَنِى فَإِنَّهُۥ سَيَهْدِينِ
+TR: "Ancak beni yaratan müstesna. Muhakkak O, bana hidayet edecektir."
+=== id 299 L9 تَقَبَّلَ (Tekabbele) | kw: Yasemin | ref: Sâffât Suresi, 44
+VERSE: عَلَىٰ سُرُرٍ مُّتَقَٰبِلِينَ
+TR: Tahtlar üzerinde karşılıklı otururlar.
+=== id 300 L9 اِسْتَقَامَ (İstekâme) | kw: Istikamet | ref: Şu'arâ Suresi, 58
+VERSE: وَكُنُوزٍ وَمَقَامٍ كَرِيمٍ
+TR: Hazinelerden ve değerli yerlerden.
+=== id 301 L9 أَمَدَّ (Emeddе) | kw: Amade | ref: Şu'arâ Suresi, 133
+VERSE: أَمَدَّكُم بِأَنْعَٰمٍ وَبَنِينَ
+TR: "Size hayvanlar ve çocuklar (vererek) yardım etti."
+=== id 302 L9 مَرَّ (Merrе) | kw: Merdiven | ref: Müddessir Suresi, 32
+VERSE: كَلَّا وَٱلْقَمَرِ
+TR: Hayır! And olsun Ay’a!
+=== id 303 L9 نَبَذَ (Nebazе) | kw: Ayyuka çıkma | ref: Hümeze Suresi, 4
+VERSE: كَلَّا لَيُنۢبَذَنَّ فِى ٱلْحُطَمَةِ
+TR: Hayır! Andolsun ki o, Hutâme’ye atılacaktır.
+=== id 304 L9 نَزَعَ (Nezaa) | kw: Bereket | ref: A'râf Suresi, 108
+VERSE: وَنَزَعَ يَدَهُۥ فَإِذَا هِىَ بَيْضَآءُ لِلنَّٰظِرِينَ
+TR: Elini çıkardı. Ne görsünler! O bakanlara bembeyaz parlıyordu.
+=== id 305 L9 يَصِلُ (Yesılу) | kw: Selul | ref: İnşikâk Suresi, 12
+VERSE: وَيَصْلَىٰ سَعِيرًا
+TR: Ve alevli ateşi boylayacaktır.
+=== id 306 L9 يُولِجُ (Yûlicu) | kw: Cin | ref: Hadîd Suresi, 6
+VERSE: يُولِجُ ٱلَّيْلَ فِى ٱلنَّهَارِ وَيُولِجُ ٱلنَّهَارَ فِى ٱلَّيْلِ وَهُوَ عَلِيمٌۢ بِذَاتِ ٱلصُّدُورِ
+TR: Geceyi gündüze katar, gündüzü de geceye katar. O, kalplerde olan her şeyi bilir.
+=== id 307 L9 يُؤَاخِذُ (Yuâhızу) | kw: Haya | ref: Kehf Suresi, 73
+VERSE: قَالَ لَا تُؤَاخِذْنِى بِمَا نَسِيتُ وَلَا تُرْهِقْنِى مِنْ أَمْرِى عُسْرًا
+TR: Mûsâ: “Unuttuğum için beni sorgulama ve bu işimde bana güçlük çıkarma!” dedi.
+=== id 308 L9 أَوَّىٰ (Evâ) | kw: Av | ref: Kâria Suresi, 9
+VERSE: فَأُمُّهُۥ هَاوِيَةٌ
+TR: İşte onun varacağı yer Hâviye’dir.
+=== id 309 L9 أَيَّدَ (Eyyedе) | kw: Rekabet | ref: Abese Suresi, 15
+VERSE: بِأَيْدِى سَفَرَةٍ
+TR: Kâtiplerin ellerinde.
+=== id 310 L9 تَبَارَكَ (Tebarеkе) | kw: Remil | ref: Enbiyâ Suresi, 50
+VERSE: وَهَٰذَا ذِكْرٌ مُّبَارَكٌ أَنزَلْنَٰهُ أَفَأَنتُمْ لَهُۥ مُنكِرُونَ
+TR: İşte bu (Kur’an) da bizim indirdiğimiz mübarek bir zikirdir. Şimdi siz bunu mu inkâr ediyorsunuz?
+=== id 311 L10 تَبِعَ (Tebiе) | kw: Tabi | ref: Kehf Suresi, 85
+VERSE: فَأَتْبَعَ سَبَبًا
+TR: O da bir yol tuttu.
+=== id 312 L10 اِجْتَنَبَ (İctenebе) | kw: Haram | ref: Şûrâ Suresi, 37
+VERSE: وَٱلَّذِينَ يَجْتَنِبُونَ كَبَٰٓئِرَ ٱلْإِثْمِ وَٱلْفَوَٰحِشَ وَإِذَا مَا غَضِبُوا۟ هُمْ يَغْفِرُونَ
+TR: Günahın büyüğünden ve fuhşiyattan kaçınanlar, öfkelendikleri zaman bağışlarlar.
+=== id 313 L10 يَسْتَحْيِي (Yestehıyу) | kw: Sarı | ref: Şu'arâ Suresi, 81
+VERSE: وَٱلَّذِى يُمِيتُنِى ثُمَّ يُحْيِينِ
+TR: “O, benim canımı alacak ve sonra diriltecek olandır.”
+=== id 314 L10 خَاضَ (Hâzı) | kw: Havuz | ref: Meryem Suresi, 23
+VERSE: فَأَجَآءَهَا ٱلْمَخَاضُ إِلَىٰ جِذْعِ ٱلنَّخْلَةِ قَالَتْ يَٰلَيْتَنِى مِتُّ قَبْلَ هَٰذَا وَكُنتُ نَسْيًا مَّنسِيًّا
+TR: Doğum sancısı onu bir hurma ağacına yöneltti. “Keşke bundan önce ölseydim de büsbütün unutulup gitmiş olsaydım!” dedi.
+=== id 315 L10 رَكِبَ (Rеkibе) | kw: Rekor | ref: İnşikâk Suresi, 19
+VERSE: لَتَرْكَبُنَّ طَبَقًا عَن طَبَقٍ
+TR: Muhakkak ki siz bir halden başka bir hale geçeceksiniz.
+=== id 316 L10 رَمَىٰ (Remâ) | kw: Remi | ref: Müddessir Suresi, 41
+VERSE: عَنِ ٱلْمُجْرِمِينَ
+TR: Suçlulardan.
+=== id 317 L10 اِرْتَابَ (İrtâbе) | kw: Reybа | ref: Ankebût Suresi, 48
+VERSE: وَمَا كُنتَ تَتْلُوا۟ مِن قَبْلِهِۦ مِن كِتَٰبٍ وَلَا تَخُطُّهُۥ بِيَمِينِكَ إِذًا لَّٱرْتَابَ ٱلْمُبْطِلُونَ
+TR: Daha önce sen, hiçbir kitap okumuş değildin. Onu sağ elinle de yazmıyordun. Öyle olsaydı, batıl peşinde koşanlar şüphe ederlerdi.
+=== id 318 L10 يَتَسَاءَلُ (Yetesâelu) | kw: Selam | ref: Müddessir Suresi, 40
+VERSE: فِى جَنَّٰتٍ يَتَسَآءَلُونَ
+TR: (Onlar) cennetlerdedirler. Birbirlerine sorarlar.
+=== id 319 L10 يُسَارِعُ (Yusâriu) | kw: Sırat | ref: Mu'minûn Suresi, 56
+VERSE: نُسَارِعُ لَهُمْ فِى ٱلْخَيْرَٰتِ بَل لَّا يَشْعُرُونَ
+TR: İyiliklerinde acele ediyoruz. Asla! Fakat onlar anlamıyorlar.
+=== id 320 L10 يُضَاعِفُ (Yudâifu) | kw: Afiş | ref: Bakara Suresi, 245
+VERSE: مَّن ذَا ٱلَّذِى يُقْرِضُ ٱللَّهَ قَرْضًا حَسَنًا فَيُضَٰعِفَهُۥ لَهُۥٓ أَضْعَافًا كَثِيرَةً وَٱللَّهُ يَقْبِضُ وَيَبْصُۜطُ وَإِلَيْهِ تُرْجَعُونَ
+TR: Kim Allah rızası için ( karşılığını beklemeden ) gönlünden bir borç verirse ( veya Allah yolunda harcama yaparsa ) bilsin ki ; Allah bunun karşılığını, mükâfaatını kat kat fazlasıyla öder. Rızkı daraltan da genişleten de Allah’tır ve O ‘na döndürüleceksiniz.
+=== id 321 L10 اِنْطَلَقَ (İntalakе) | kw: Talak | ref: Kalem Suresi, 23
+VERSE: فَٱنطَلَقُوا۟ وَهُمْ يَتَخَٰفَتُونَ
+TR: Kendi aralarında fısıldaşarak yola koyuldular.
+=== id 322 L10 يُوقِنُونَ (Yûkinûn) | kw: Yakın | ref: Zâriyât Suresi, 20
+VERSE: وَفِى ٱلْأَرْضِ ءَايَٰتٌ لِّلْمُوقِنِينَ
+TR: Yeryüzünde gerçekten iman edecekler için ayetler vardır.
+=== id 323 L10 أَعْجَبَ (E'cebe) | kw: Acabe | ref: Sâffât Suresi, 12
+VERSE: بَلْ عَجِبْتَ وَيَسْخَرُونَ
+TR: Hayır, sen şaşırdın kaldın; onlar ise alay edip duruyorlar.
+=== id 324 L10 حَلَفَ (Halefe) | kw: Dahı | ref: Tevbe Suresi, 56
+VERSE: وَيَحْلِفُونَ بِٱللَّهِ إِنَّهُمْ لَمِنكُمْ وَمَا هُم مِّنكُمْ وَلَٰكِنَّهُمْ قَوْمٌ يَفْرَقُونَ
+TR: Onlar, sizden olduklarına dair Allah’a yemin ederler. Onlar sizden değillerdir. Aksine onlar korkak bir toplumdur.
+=== id 325 L10 أَخْزَىٰ (Ehzâ) | kw: Hezyan | ref: Zümer Suresi, 40
+VERSE: مَن يَأْتِيهِ عَذَابٌ يُخْزِيهِ وَيَحِلُّ عَلَيْهِ عَذَابٌ مُّقِيمٌ
+TR: Kime rezil edici bir azabın geleceğini, kalıcı azabın kimin üzerine ineceğini ileride bileceksiniz.
+=== id 326 L10 تَدْرِى (Tedrî) | kw: Derya | ref: Müddessir Suresi, 27
+VERSE: وَمَآ أَدْرَىٰكَ مَا سَقَرُ
+TR: Sekar’ın ne olduğunu bilir misin sen?
+=== id 327 L10 زَكَّىٰ (Zekkâ) | kw: Kebap | ref: A'lâ Suresi, 14
+VERSE: قَدْ أَفْلَحَ مَن تَزَكَّىٰ
+TR: Arınan kimse mutlaka kurtuluşa erer.
+=== id 328 L10 اِصْطَفَىٰ (Istafâ) | kw: Yas | ref: Sâffât Suresi, 153
+VERSE: أَصْطَفَى ٱلْبَنَاتِ عَلَى ٱلْبَنِينَ
+TR: Allah kızları, oğullara tercih mi etmiş?
+=== id 329 L10 صَلَّىٰ (Sellâ) | kw: Salla | ref: Müddessir Suresi, 26
+VERSE: سَأُصْلِيهِ سَقَرَ
+TR: Ben onu Sekar’a (Cehennem'e) sokacağım.
+=== id 330 L10 طَغَىٰ (Tağâ) | kw: Şahit | ref: Nâziât Suresi, 37
+VERSE: فَأَمَّا مَن طَغَىٰ
+TR: Artık kim taşkınlık etmiş ise.
+=== id 331 L10 أَعْلَنَ (E'lene) | kw: Alem | ref: Vâkıa Suresi, 36
+VERSE: فَجَعَلْنَٰهُنَّ أَبْكَارًا
+TR: Onları bakireler kıldık.
+=== id 332 L10 يُنْظَرُ (Yünzeru) | kw: Nazır | ref: Müddessir Suresi, 21
+VERSE: ثُمَّ نَظَرَ
+TR: Sonra şöyle bir baktı.
+=== id 333 L10 يَقْرَبُ (Yakrabu) | kw: Kalp | ref: Beled Suresi, 15
+VERSE: يَتِيمًا ذَا مَقْرَبَةٍ
+TR: Yakınlığı olan bir yetimi.
+=== id 334 L10 تَمَتَّعَ (Temettaa) | kw: Nezle | ref: Nâziât Suresi, 33
+VERSE: مَتَٰعًا لَّكُمْ وَلِأَنْعَٰمِكُمْ
+TR: Bunları sizin için ve hayvanlarınız için bir yarar kaynağı yaptı.
+=== id 335 L10 أَنَابَ (Enâbe) | kw: Nabız | ref: Sâd Suresi, 34
+VERSE: وَلَقَدْ فَتَنَّا سُلَيْمَٰنَ وَأَلْقَيْنَا عَلَىٰ كُرْسِيِّهِۦ جَسَدًا ثُمَّ أَنَابَ
+TR: Andolsun biz Süleyman'ı imtihan ettik. Tahtının üstüne bir ceset bırakıverdik. Sonra tevbe edip bize yöneldi.
+=== id 336 L10 أَضَاعَ (Edâa) | kw: Zayi | ref: Meryem Suresi, 59
+VERSE: فَخَلَفَ مِنۢ بَعْدِهِمْ خَلْفٌ أَضَاعُوا۟ ٱلصَّلَوٰةَ وَٱتَّبَعُوا۟ ٱلشَّهَوَٰتِ فَسَوْفَ يَلْقَوْنَ غَيًّا
+TR: Ama onların ardından namazı zayi eden ve şehvetlerine uyan bir nesil geldi. İşte onlar gayy ile karşılaşacaklardır.
+=== id 337 L10 طَلَّقَ (Tallake) | kw: Elif | ref: Kalem Suresi, 23
+VERSE: فَٱنطَلَقُوا۟ وَهُمْ يَتَخَٰفَتُونَ
+TR: Kendi aralarında fısıldaşarak yola koyuldular.
+=== id 338 L10 تَقَبَّلَ (Tekabbele) | kw: Kabul | ref: Sâffât Suresi, 44
+VERSE: عَلَىٰ سُرُرٍ مُّتَقَٰبِلِينَ
+TR: Tahtlar üzerinde karşılıklı otururlar.
+=== id 339 L10 يُولِجُ (Yûlicu) | kw: Beyendi | ref: Hadîd Suresi, 6
+VERSE: يُولِجُ ٱلَّيْلَ فِى ٱلنَّهَارِ وَيُولِجُ ٱلنَّهَارَ فِى ٱلَّيْلِ وَهُوَ عَلِيمٌۢ بِذَاتِ ٱلصُّدُورِ
+TR: Geceyi gündüze katar, gündüzü de geceye katar. O, kalplerde olan her şeyi bilir.
+=== id 340 L10 يُؤَاخِذُ (Yuâhızu) | kw: Muhasabe | ref: Kehf Suresi, 73
+VERSE: قَالَ لَا تُؤَاخِذْنِى بِمَا نَسِيتُ وَلَا تُرْهِقْنِى مِنْ أَمْرِى عُسْرًا
+TR: Mûsâ: “Unuttuğum için beni sorgulama ve bu işimde bana güçlük çıkarma!” dedi.
+=== id 341 L11 ءَاوَىٰ (Evâ) | kw: Ev | ref: Hûd Suresi, 80
+VERSE: قَالَ لَوْ أَنَّ لِى بِكُمْ قُوَّةً أَوْ ءَاوِىٓ إِلَىٰ رُكْنٍ شَدِيدٍ
+TR: (Lût da:) “Keşke size karşı (koyacak) bir gücüm olsaydı, ya da sağlam bir desteğe dayanabilseydim” dedi.
+=== id 342 L11 أَيَّدَ (Eyyede) | kw: Dayanak | ref: Abese Suresi, 15
+VERSE: بِأَيْدِى سَفَرَةٍ
+TR: Kâtiplerin ellerinde.
+=== id 343 L11 تَبَارَكَ (Tebarake) | kw: Bereket | ref: Enbiyâ Suresi, 50
+VERSE: وَهَٰذَا ذِكْرٌ مُّبَارَكٌ أَنزَلْنَٰهُ أَفَأَنتُمْ لَهُۥ مُنكِرُونَ
+TR: İşte bu (Kur’an) da bizim indirdiğimiz mübarek bir zikirdir. Şimdi siz bunu mu inkâr ediyorsunuz?
+=== id 344 L11 تَبِعَ (Tebie) | kw: Tabiat | ref: Kehf Suresi, 85
+VERSE: فَأَتْبَعَ سَبَبًا
+TR: O da bir yol tuttu.
+=== id 345 L11 اِجْتَنَبَ (İctenebe) | kw: Cinayet | ref: Şûrâ Suresi, 37
+VERSE: وَٱلَّذِينَ يَجْتَنِبُونَ كَبَٰٓئِرَ ٱلْإِثْمِ وَٱلْفَوَٰحِشَ وَإِذَا مَا غَضِبُوا۟ هُمْ يَغْفِرُونَ
+TR: Günahın büyüğünden ve fuhşiyattan kaçınanlar, öfkelendikleri zaman bağışlarlar.
+=== id 346 L11 خَاضَ (Hâzı) | kw: Havuz | ref: Meryem Suresi, 23
+VERSE: فَأَجَآءَهَا ٱلْمَخَاضُ إِلَىٰ جِذْعِ ٱلنَّخْلَةِ قَالَتْ يَٰلَيْتَنِى مِتُّ قَبْلَ هَٰذَا وَكُنتُ نَسْيًا مَّنسِيًّا
+TR: Doğum sancısı onu bir hurma ağacına yöneltti. “Keşke bundan önce ölseydim de büsbütün unutulup gitmiş olsaydım!” dedi.
+=== id 347 L11 رَكِبَ (Rekibe) | kw: Rekor | ref: İnşikâk Suresi, 19
+VERSE: لَتَرْكَبُنَّ طَبَقًا عَن طَبَقٍ
+TR: Muhakkak ki siz bir halden başka bir hale geçeceksiniz.
+=== id 348 L11 اِرْتَابَ (İrtâbe) | kw: Rey | ref: Ankebût Suresi, 48
+VERSE: وَمَا كُنتَ تَتْلُوا۟ مِن قَبْلِهِۦ مِن كِتَٰبٍ وَلَا تَخُطُّهُۥ بِيَمِينِكَ إِذًا لَّٱرْتَابَ ٱلْمُبْطِلُونَ
+TR: Daha önce sen, hiçbir kitap okumuş değildin. Onu sağ elinle de yazmıyordun. Öyle olsaydı, batıl peşinde koşanlar şüphe ederlerdi.
+=== id 349 L11 يَتَسَاءَلُ (Yetesâelu) | kw: Selam | ref: Müddessir Suresi, 40
+VERSE: فِى جَنَّٰتٍ يَتَسَآءَلُونَ
+TR: (Onlar) cennetlerdedirler. Birbirlerine sorarlar.
+=== id 350 L11 يُسَارِعُ (Yusâriu) | kw: Sürat | ref: Mu'minûn Suresi, 56
+VERSE: نُسَارِعُ لَهُمْ فِى ٱلْخَيْرَٰتِ بَل لَّا يَشْعُرُونَ
+TR: İyiliklerinde acele ediyoruz. Asla! Fakat onlar anlamıyorlar.
+=== id 351 L11 يُضَاعِفُ (Yudâifu) | kw: Zarar | ref: Bakara Suresi, 245
+VERSE: مَّن ذَا ٱلَّذِى يُقْرِضُ ٱللَّهَ قَرْضًا حَسَنًا فَيُضَٰعِفَهُۥ لَهُۥٓ أَضْعَافًا كَثِيرَةً وَٱللَّهُ يَقْبِضُ وَيَبْصُۜطُ وَإِلَيْهِ تُرْجَعُونَ
+TR: Kim Allah rızası için ( karşılığını beklemeden ) gönlünden bir borç verirse ( veya Allah yolunda harcama yaparsa ) bilsin ki ; Allah bunun karşılığını, mükâfaatını kat kat fazlasıyla öder. Rızkı daraltan da genişleten de Allah’tır ve O ‘na döndürüleceksiniz.
+=== id 352 L11 رَوَىٰ (Revâ) | kw: Rivayet | ref: Târık Suresi, 17
+VERSE: فَمَهِّلِ ٱلْكَٰفِرِينَ أَمْهِلْهُمْ رُوَيْدًۢا
+TR: Öyleyse kâfirlere mühlet ver, onlara biraz zaman tanı!
+=== id 353 L11 اِزْدَادَ (İzdâde) | kw: Zırhlı | ref: Kehf Suresi, 25
+VERSE: وَلَبِثُوا۟ فِى كَهْفِهِمْ ثَلَٰثَ مِا۟ئَةٍ سِنِينَ وَٱزْدَادُوا۟ تِسْعًا
+TR: Onlar mağaralarında üç yüz yıl kaldılar. Buna dokuz daha kattılar.
+=== id 354 L11 سَمَّىٰ (Semmâ) | kw: İsim | ref: Şu'arâ Suresi, 220
+VERSE: إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ
+TR: Şüphesiz O; hakkıyla işitendir, hakkıyla bilendir.
+=== id 355 L11 اِشْتَهَتْ (İştehet) | kw: İstek | ref: Mürselât Suresi, 42
+VERSE: وَفَوَٰكِهَ مِمَّا يَشْتَهُونَ
+TR: Ve canlarının çekip-arzu ettiği meyveler (arasındadırlar).
+=== id 356 L11 يَطْمَعُ (Yetmau) | kw: Tamah | ref: Müddessir Suresi, 15
+VERSE: ثُمَّ يَطْمَعُ أَنْ أَزِيدَ
+TR: Daha da artırmamı umuyor.
+=== id 357 L11 طَافَ (Tâfe) | kw: Tavaf | ref: Sâffât Suresi, 45
+VERSE: يُطَافُ عَلَيْهِم بِكَأْسٍ مِّن مَّعِينٍۭ
+TR: Etraflarında pınardan (doldurulmuş) kadehler dolaştırılır.
+=== id 358 L11 أَعْطَىٰ (E'tâ) | kw: Atâ | ref: Necm Suresi, 34
+VERSE: وَأَعْطَىٰ قَلِيلًا وَأَكْدَىٰٓ
+TR: Ve az bir şey verip sımsıkı tutanı.
+=== id 359 L11 تَعَالَ (Teâle) | kw: Teala | ref: Hâkka Suresi, 22
+VERSE: فِى جَنَّةٍ عَالِيَةٍ
+TR: Yüksek bir Cennet'tedir.
+=== id 360 L11 أَغْوَىٰ (Eğvâ) | kw: Gönül | ref: Şems Suresi, 11
+VERSE: كَذَّبَتْ ثَمُودُ بِطَغْوَىٰهَآ
+TR: Semûd kavmi de nefislerinin azgınlığıyla (peygamberini) yalanladı.
+=== id 361 L11 تَفَرَّقَ (Teferrake) | kw: Fırın | ref: Mürselât Suresi, 4
+VERSE: فَٱلْفَٰرِقَٰتِ فَرْقًا
+TR: Ayırdıkça ayıranlara.
+=== id 362 L11 كَبُرَ (Kebure) | kw: Kebap | ref: Müddessir Suresi, 3
+VERSE: وَرَبَّكَ فَكَبِّرْ
+TR: Rabbini tekbir et (yücelt).
+=== id 363 L11 كَفَّ (Keffe) | kw: Kefe | ref: Ğâşiye Suresi, 23
+VERSE: إِلَّا مَن تَوَلَّىٰ وَكَفَرَ
+TR: Ancak kim yüz çevirir ve küfre saparsa.
+=== id 364 L11 كَادَ (Kâde) | kw: Kader | ref: Zuhruf Suresi, 52
+VERSE: أَمْ أَنَا۠ خَيْرٌ مِّنْ هَٰذَا ٱلَّذِى هُوَ مَهِينٌ وَلَا يَكَادُ يُبِينُ
+TR: "Yoksa ben, şu hakir ve neredeyse konuşamayan adamdan daha iyi değil miyim?"
+=== id 365 L11 نَفَرَ (Nefere) | kw: Nefes | ref: Müddessir Suresi, 50
+VERSE: كَأَنَّهُمْ حُمُرٌ مُّسْتَنفِرَةٌ
+TR: Onlar adeta ürkütülmüş yaban eşekleri gibidir.
+=== id 366 L11 يَهْبِطُ (Yehbitu) | kw: Ehliyet | ref: A'râf Suresi, 13
+VERSE: قَالَ فَٱهْبِطْ مِنْهَا فَمَا يَكُونُ لَكَ أَن تَتَكَبَّرَ فِيهَا فَٱخْرُجْ إِنَّكَ مِنَ ٱلصَّٰغِرِينَ
+TR: Allah ona dedi ki: "Hemen in oradan. Artık orada büyüklük taslamak senin haddin değildir. Hemen çık git. Zira sen, aşağılık kimselerdensin."
+=== id 367 L11 هَمَّ (Hemme) | kw: Hemdem | ref: Nâziât Suresi, 14
+VERSE: فَإِذَا هُم بِٱلسَّاهِرَةِ
+TR: Birden onlar (dirilmiş halde) bir düzlük üzeredirler.
+=== id 368 L11 هَوَىٰ (Hevâ) | kw: Heves | ref: Necm Suresi, 53
+VERSE: وَٱلْمُؤْتَفِكَةَ أَهْوَىٰ
+TR: O, (Lût kavminin) altüst olan şehirlerini de böyle yaptı
+=== id 369 L11 يَئِسَ (Yeise) | kw: Yas | ref: Ankebût Suresi, 23
+VERSE: وَٱلَّذِينَ كَفَرُوا۟ بِـَٔايَٰتِ ٱللَّهِ وَلِقَآئِهِۦٓ أُو۟لَٰٓئِكَ يَئِسُوا۟ مِن رَّحْمَتِى وَأُو۟لَٰٓئِكَ لَهُمْ عَذَابٌ أَلِيمٌ
+TR: Allah’ın ayetlerine ve O’na kavuşmaya (iman etmeyip) kâfir olanlar var ya; işte onlar benim rahmetimden ümit kesmişlerdir. İşte onlar için elem dolu bir azap vardır.
+=== id 370 L11 يَسْتَبْشِرُ (Yestebşiru) | kw: Müjde | ref: Müddessir Suresi, 36
+VERSE: نَذِيرًا لِّلْبَشَرِ
+TR: İnsanlar için bir uyarıcıdır.
+=== id 371 L12 حَضَرَ (Hadare) | kw: Hazır | ref: Tekvîr Suresi, 14
+VERSE: عَلِمَتْ نَفْسٌ مَّآ أَحْضَرَتْ
+TR: Her nefis önceden ne hazırladığını bilecektir.
+=== id 372 L12 حَفِظَ (Hafıza) | kw: Hafıza | ref: İnfitâr Suresi, 10
+VERSE: وَإِنَّ عَلَيْكُمْ لَحَٰفِظِينَ
+TR: Ve şüphe yok ki, sizin üzerinizde koruyucular/gözetleyiciler vardır.
+=== id 373 L12 دَلَّ (Delle) | kw: Delil | ref: Necm Suresi, 8
+VERSE: ثُمَّ دَنَا فَتَدَلَّىٰ
+TR: Sonra (Muhammed’e) yaklaştı, derken daha da yaklaştı.
+=== id 374 L12 دَامَ (Dâme) | kw: Dayı | ref: Rahmân Suresi, 41
+VERSE: يُعْرَفُ ٱلْمُجْرِمُونَ بِسِيمَٰهُمْ فَيُؤْخَذُ بِٱلنَّوَٰصِى وَٱلْأَقْدَامِ
+TR: Günahkârlar simalarından tanınır, sonra da perçemlerinden ve ayaklarından yakalanır.
+=== id 375 L12 سِيقَ (Sîka) | kw: Sığırcık | ref: Mu'minûn Suresi, 87
+VERSE: سَيَقُولُونَ لِلَّهِ قُلْ أَفَلَا تَتَّقُونَ
+TR: "Allah’ındır." diyecekler. (Onlara:) Hâlâ düşünüp öğüt almaz mısınız? de!
+=== id 376 L12 شَآقَّ (Şâkka) | kw: Şaka | ref: Haşr Suresi, 4
+VERSE: ذَٰلِكَ بِأَنَّهُمْ شَآقُّوا۟ ٱللَّهَ وَرَسُولَهُۥ وَمَن يُشَآقِّ ٱللَّهَ فَإِنَّ ٱللَّهَ شَدِيدُ ٱلْعِقَابِ
+TR: İşte bu, onların Allah’a ve Rasûlüne muhalefet etmeleri sebebiyledir. Allah’a karşı muhalefet eden bilsin ki, Allah’ın azabı şiddetlidir.
+=== id 377 L12 أَشْهَدَ (Eşhede) | kw: Şahit | ref: Mutaffifîn Suresi, 21
+VERSE: يَشْهَدُهُ ٱلْمُقَرَّبُونَ
+TR: Ona, Allah’a yakın olanlar şâhit olur.
+=== id 378 L12 ضَحِكَ (Dahıke) | kw: Dahı | ref: Necm Suresi, 60
+VERSE: وَتَضْحَكُونَ وَلَا تَبْكُونَ
+TR: Gülüyorsunuz da ağlamıyorsunuz!
+=== id 379 L12 ضَاقَ (Dâka) | kw: Dar | ref: Hûd Suresi, 77
+VERSE: وَلَمَّا جَآءَتْ رُسُلُنَا لُوطًا سِىٓءَ بِهِمْ وَضَاقَ بِهِمْ ذَرْعًا وَقَالَ هَٰذَا يَوْمٌ عَصِيبٌ
+TR: Elçilerimiz Lût’a gelince onların yüzünden üzüldü, göğsü daraldı ve; “Bu çok zor bir gün” dedi.
+=== id 380 L12 اِطَّلَعَ (Ittalea) | kw: Talebe | ref: Sâffât Suresi, 54
+VERSE: قَالَ هَلْ أَنتُم مُّطَّلِعُونَ
+TR: (Cennet'e giren) Ona; "Ne olduğunu görüyor musunuz?" der.
+=== id 381 L12 عَدَّ (Adda) | kw: Adet | ref: Zâriyât Suresi, 5
+VERSE: إِنَّمَا تُوعَدُونَ لَصَادِقٌ
+TR: Size vadedilen kesinlikle doğrudur.
+=== id 382 L12 اِعْتَزَلَ (İ'tezele) | kw: İnziva | ref: Duhân Suresi, 21
+VERSE: وَإِن لَّمْ تُؤْمِنُوا۟ لِى فَٱعْتَزِلُونِ
+TR: Eğer bana iman etmediyseniz, benden uzak durun.
+=== id 383 L12 عَمِيَ (Amiye) | kw: Amâ | ref: Abese Suresi, 2
+VERSE: أَن جَآءَهُ ٱلْأَعْمَىٰ
+TR: Kendisine o âmâ geldi diye.
+=== id 384 L12 اِفْتَدَىٰ (İftedâ) | kw: Fide | ref: Necm Suresi, 8
+VERSE: ثُمَّ دَنَا فَتَدَلَّىٰ
+TR: Sonra (Muhammed’e) yaklaştı, derken daha da yaklaştı.
+=== id 385 L12 أَفَاضَ (Efâza) | kw: Fazla | ref: Ahzâb Suresi, 67
+VERSE: وَقَالُوا۟ رَبَّنَآ إِنَّآ أَطَعْنَا سَادَتَنَا وَكُبَرَآءَنَا فَأَضَلُّونَا ٱلسَّبِيلَا۠
+TR: "Rabbimiz! Biz önderlerimize ve büyüklerimize itaat ettik (uyduk), onlar da bizi yoldan saptırdılar." dediler.
+=== id 386 L12 كُلِّفَ (Kullife) | kw: Kefil | ref: Sâd Suresi, 86
+VERSE: قُلْ مَآ أَسْـَٔلُكُمْ عَلَيْهِ مِنْ أَجْرٍ وَمَآ أَنَا۠ مِنَ ٱلْمُتَكَلِّفِينَ
+TR: De ki: "Ben sizden bir ücret istemiyorum. Kendiliğimden bir yükümlülük getirenlerden de değilim."
+=== id 387 L12 اِلْتَقَىٰ (İltekâ) | kw: İletişim | ref: Alak Suresi, 12
+VERSE: أَوْ أَمَرَ بِٱلتَّقْوَىٰٓ
+TR: Yahut takvayı emrettiyse.
+=== id 388 L12 يُجِيرُ (Yucîru) | kw: Sığınak | ref: İnsan Suresi, 6
+VERSE: عَيْنًا يَشْرَبُ بِهَا عِبَادُ ٱللَّهِ يُفَجِّرُونَهَا تَفْجِيرًا
+TR: (O) Allah’ın kullarının kendisinden içtikleri ve diledikleri gibi akıttıkları bir pınardır.
+=== id 389 L12 يَخْفَىٰ (Yehfâ) | kw: Sır | ref: Meryem Suresi, 3
+VERSE: إِذْ نَادَىٰ رَبَّهُۥ نِدَآءً خَفِيًّا
+TR: Hani o, Rabbine gizlice yalvarmıştı.
+=== id 390 L12 أَدْرَكَ (Edrake) | kw: Derin | ref: Hicr Suresi, 97
+VERSE: وَلَقَدْ نَعْلَمُ أَنَّكَ يَضِيقُ صَدْرُكَ بِمَا يَقُولُونَ
+TR: Onların söyledikleri şeyler sebebiyle göğsünün daraldığını bilmekteyiz.
+=== id 391 L12 زَاغَ (Zâğa) | kw: Ziya | ref: Necm Suresi, 17
+VERSE: مَا زَاغَ ٱلْبَصَرُ وَمَا طَغَىٰ
+TR: Göz (gördüğünden) şaşmadı ve (onu) aşmadı.
+=== id 392 L12 أَسْرَفَ (Esrafe) | kw: Sarf | ref: Şu'arâ Suresi, 151
+VERSE: وَلَا تُطِيعُوٓا۟ أَمْرَ ٱلْمُسْرِفِينَ
+TR: "Aşırı olanların emrine uymayın!"
+=== id 393 L12 أَسْرَىٰ (Esrâ) | kw: Seyir | ref: A'lâ Suresi, 8
+VERSE: وَنُيَسِّرُكَ لِلْيُسْرَىٰ
+TR: Ve sana en kolay olanı kolaylaştırırız.
+=== id 394 L12 سَلَّمَ (Selleme) | kw: Selam | ref: Sâffât Suresi, 109
+VERSE: سَلَٰمٌ عَلَىٰٓ إِبْرَٰهِيمَ
+TR: İbrahim’e selam olsun!
+=== id 395 L12 شَدَدَ (Şedede) | kw: İddia | ref: Tâhâ Suresi, 31
+VERSE: ٱشْدُدْ بِهِۦٓ أَزْرِى
+TR: Onunla arkamı güçlendir.
+=== id 396 L12 يَصْفَحُ (Yesfahu) | kw: Sefahat | ref: Zuhruf Suresi, 89
+VERSE: فَٱصْفَحْ عَنْهُمْ وَقُلْ سَلَٰمٌ فَسَوْفَ يَعْلَمُونَ
+TR: Şimdilik sen onlara aldırma/yüz çevir ve selam de. Yakında bilecekler.
+=== id 397 L12 عَاقَبَ (Âkabe) | kw: Akıbet | ref: Nahl Suresi, 126
+VERSE: وَإِنْ عَاقَبْتُمْ فَعَاقِبُوا۟ بِمِثْلِ مَا عُوقِبْتُم بِهِۦ وَلَئِن صَبَرْتُمْ لَهُوَ خَيْرٌ لِّلصَّٰبِرِينَ
+TR: Eğer ceza verecekseniz, size yapılanın misliyle cezalandırın. Eğer sabrederseniz; elbette bu, sabredenler için daha hayırlıdır.
+=== id 398 L12 غَضِبَ (Ğazıbe) | kw: Gazap | ref: Nûr Suresi, 9
+VERSE: وَٱلْخَٰمِسَةَ أَنَّ غَضَبَ ٱللَّهِ عَلَيْهَآ إِن كَانَ مِنَ ٱلصَّٰدِقِينَ
+TR: Beşincisinde; eğer o (kocası) doğru söyleyenlerdense Allah'ın lanetinin muhakkak kendi üzerine olmasını (diler).
+=== id 399 L12 فُجِّرَتْ (Fücciret) | kw: Fıçır | ref: İnfitâr Suresi, 3
+VERSE: وَإِذَا ٱلْبِحَارُ فُجِّرَتْ
+TR: Denizler birbirine karıştırıldığı zaman.
+=== id 400 L12 فَرَّتْ (Ferret) | kw: Fırr | ref: Müddessir Suresi, 51
+VERSE: فَرَّتْ مِن قَسْوَرَةٍۭ
+TR: Aslandan ürküp, kaçan.
+=== id 401 L13 قَلَّبَ (Kallabe) | kw: Kalp | ref: Şu'arâ Suresi, 219
+VERSE: وَتَقَلُّبَكَ فِى ٱلسَّٰجِدِينَ
+TR: Secde edenler ile (secdeye) yatıp kalktığın zaman da görür.
+=== id 402 L13 مُلِئَتْ (Müliet) | kw: Mal | ref: Cin Suresi, 8
+VERSE: وَأَنَّا لَمَسْنَا ٱلسَّمَآءَ فَوَجَدْنَٰهَا مُلِئَتْ حَرَسًا شَدِيدًا وَشُهُبًا
+TR: Doğrusu biz (cinler) göğü yokladık, fakat onu güçlü bekçilerle, alev hüzmeleriyle (yıldızlarla) doldurulmuş bulduk.
+=== id 403 L13 يَتَمَنَّ (Yetemenne) | kw: İstek | ref: Müddessir Suresi, 6
+VERSE: وَلَا تَمْنُن تَسْتَكْثِرُ
+TR: (Yaptığını) çok görerek minnet etme!
+=== id 404 L13 نَزَلَ (Nezele) | kw: Göze | ref: Vâkıa Suresi, 93
+VERSE: فَنُزُلٌ مِّنْ حَمِيمٍ
+TR: İşte ona da kaynar sudan bir ziyafet vardır.
+=== id 405 L13 نَقَضَ (Nakaza) | kw: Mukayese | ref: İnşirâh Suresi, 3
+VERSE: ٱلَّذِىٓ أَنقَضَ ظَهْرَكَ
+TR: O (yük) senin belini bükmüştü.
+=== id 406 L13 نَكَثَ (Nekese) | kw: Dalama | ref: Zuhruf Suresi, 50
+VERSE: فَلَمَّا كَشَفْنَا عَنْهُمُ ٱلْعَذَابَ إِذَا هُمْ يَنكُثُونَ
+TR: Fakat biz azabı üzerlerinden kaldırınca hemen verdikleri sözü bozdular.
+=== id 407 L13 وَسِعَ (Vesia) | kw: Kasa | ref: Kamer Suresi, 47
+VERSE: إِنَّ ٱلْمُجْرِمِينَ فِى ضَلَٰلٍ وَسُعُرٍ
+TR: Şüphesiz günahkârlar sapıklık ve azap içindedirler.
+=== id 408 L13 آثَرَ (Âsere) | kw: Tercih | ref: Âdiyât Suresi, 4
+VERSE: فَأَثَرْنَ بِهِۦ نَقْعًا
+TR: Tozu dumana katanlara.
+=== id 409 L13 أَلَّفَ (Ellefe) | kw: Alâka | ref: Mürselât Suresi, 13
+VERSE: لِيَوْمِ ٱلْفَصْلِ
+TR: Ayrım (hüküm) gününe (ertelenmiştir).
+=== id 410 L13 ءَانَسَ (Ênese) | kw: Ülfet | ref: Neml Suresi, 7
+VERSE: إِذْ قَالَ مُوسَىٰ لِأَهْلِهِۦٓ إِنِّىٓ ءَانَسْتُ نَارًا سَـَٔاتِيكُم مِّنْهَا بِخَبَرٍ أَوْ ءَاتِيكُم بِشِهَابٍ قَبَسٍ لَّعَلَّكُمْ تَصْطَلُونَ
+TR: Hani Mûsâ aile halkına demişti ki: "Ben gerçekten bir ateş gördüm. Size ondan bir haber getirir yahut ısınmanız için size bir kor ateş getiririm."
+=== id 411 L13 بَثَّ (Besse) | kw: Bülten | ref: Ğâşiye Suresi, 16
+VERSE: وَزَرَابِىُّ مَبْثُوثَةٌ
+TR: Ve döşenmiş nefis halılar vardır.
+=== id 412 L13 يَبْخَسُ (Yebhasu) | kw: Bahşiş | ref: Şu'arâ Suresi, 183
+VERSE: وَلَا تَبْخَسُوا۟ ٱلنَّاسَ أَشْيَآءَهُمْ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ
+TR: “İnsanların mal ve haklarını eksiltmeyin. Yeryüzünde bozgunculuk yaparak karışıklık çıkarmayın.”
+=== id 413 L13 تَبَرَّأَ (Teberrea) | kw: Teberri | ref: Meâric Suresi, 5
+VERSE: فَٱصْبِرْ صَبْرًا جَمِيلًا
+TR: Öyleyse sen de güzel bir sabırla sabret!
+=== id 414 L13 بَرَزَ (Bereze) | kw: Bariz | ref: Şu'arâ Suresi, 91
+VERSE: وَبُرِّزَتِ ٱلْجَحِيمُ لِلْغَاوِينَ
+TR: Cehennem de azgınlar için ortaya çıkarılıverir.
+=== id 415 L13 بَطَشَ (Bataşe) | kw: Batarya | ref: Burûc Suresi, 12
+VERSE: إِنَّ بَطْشَ رَبِّكَ لَشَدِيدٌ
+TR: Şüphesiz, Rabbinin tutup, yakalaması çok çetindir.
+=== id 416 L13 بَكَتْ (Beket) | kw: Bebe | ref: Sâffât Suresi, 157
+VERSE: فَأْتُوا۟ بِكِتَٰبِكُمْ إِن كُنتُمْ صَٰدِقِينَ
+TR: Eğer doğru söylüyorsanız, haydi kitabınızı getirin.
+=== id 417 L13 اِنْتَصَرَ (İntasare) | kw: İntisar | ref: Kamer Suresi, 44
+VERSE: أَمْ يَقُولُونَ نَحْنُ جَمِيعٌ مُّنتَصِرٌ
+TR: Yoksa onlar, “Biz yardımlaşan (güçlü) bir topluluğuz” mu diyorlar?
+=== id 418 L13 يُنْقَصُ (Yünkasu) | kw: Noksan | ref: Müzzemmil Suresi, 3
+VERSE: نِّصْفَهُۥٓ أَوِ ٱنقُصْ مِنْهُ قَلِيلًا
+TR: Yarısı kadar yahut ondan biraz eksilt.
+=== id 419 L13 يَزِرُ (Yeziru) | kw: Vezir | ref: Nahl Suresi, 25
+VERSE: لِيَحْمِلُوٓا۟ أَوْزَارَهُمْ كَامِلَةً يَوْمَ ٱلْقِيَٰمَةِ وَمِنْ أَوْزَارِ ٱلَّذِينَ يُضِلُّونَهُم بِغَيْرِ عِلْمٍ أَلَا سَآءَ مَا يَزِرُونَ
+TR: Böylece kıyamet gününde kendi günahlarını tam olarak, bilgisizce saptırdıkları kimselerin günahlarının da bir kısmını yüklenirler. Bak ki yüklenecekleri şey ne kötüdür!
+=== id 420 L13 يَسْتَأْخِرُ (Yeste'hiru) | kw: Tehir | ref: Kıyâmet Suresi, 21
+VERSE: وَتَذَرُونَ ٱلْـَٔاخِرَةَ
+TR: Ahireti ise bırakıyorsunuz.
+=== id 421 L13 يَنْبَغِى (Yenbağî) | kw: Yakışır | ref: Şu'arâ Suresi, 211
+VERSE: وَمَا يَنۢبَغِى لَهُمْ وَمَا يَسْتَطِيعُونَ
+TR: Zaten bu onların harcı değildir, buna güçleri de yetmez.
+=== id 422 L13 بَلَّغَ (Belleğe) | kw: Bellek | ref: Kıyâmet Suresi, 26
+VERSE: كَلَّآ إِذَا بَلَغَتِ ٱلتَّرَاقِىَ
+TR: Hayır! Can, köprücük kemiğine dayandığı zaman.
+=== id 423 L13 بَآءَ (Bâe) | kw: Bâki | ref: Vâkıa Suresi, 6
+VERSE: فَكَانَتْ هَبَآءً مُّنۢبَثًّا
+TR: Derken toz toprak halinde dağılıp savrulduğu zaman.
+=== id 424 L13 بَايَعَ (Bâyaa) | kw: Bayi | ref: Fetih Suresi, 18
+VERSE: لَّقَدْ رَضِىَ ٱللَّهُ عَنِ ٱلْمُؤْمِنِينَ إِذْ يُبَايِعُونَكَ تَحْتَ ٱلشَّجَرَةِ فَعَلِمَ مَا فِى قُلُوبِهِمْ فَأَنزَلَ ٱلسَّكِينَةَ عَلَيْهِمْ وَأَثَٰبَهُمْ فَتْحًا قَرِيبًا
+TR: Muhakkak o ağacın altında sana biat ederlerken Allah, o Müminlerden razı olmuştur. Kalplerinde olanı bilmiş, üzerlerine huzur indirmiş ve onlara yakın bir fetih vermiştir.
+=== id 425 L13 ثُقِفَ (Sukıfe) | kw: Sıkı | ref: Ahzâb Suresi, 61
+VERSE: مَّلْعُونِينَ أَيْنَمَا ثُقِفُوٓا۟ أُخِذُوا۟ وَقُتِّلُوا۟ تَقْتِيلًا
+TR: Lanete uğramış kimselerdir. Onlar nerede bulunurlarsa yakalanırlar ve oracıkta öldürülürler.
+=== id 426 L13 ذَرَأَ (Zerea) | kw: Zorba | ref: Mürselât Suresi, 6
+VERSE: عُذْرًا أَوْ نُذْرًا
+TR: Gerek özür için olsun, gerek uyarı için.
+=== id 427 L13 يُؤَدِّ (Yüeddi) | kw: Eda | ref: Bakara Suresi, 283
+VERSE: وَإِن كُنتُمْ عَلَىٰ سَفَرٍ وَلَمْ تَجِدُوا۟ كَاتِبًا فَرِهَٰنٌ مَّقْبُوضَةٌ فَإِنْ أَمِنَ بَعْضُكُم بَعْضًا فَلْيُؤَدِّ ٱلَّذِى ٱؤْتُمِنَ أَمَٰنَتَهُۥ وَلْيَتَّقِ ٱللَّهَ رَبَّهُۥ وَلَا تَكْتُمُوا۟ ٱلشَّهَٰدَةَ وَمَن يَكْتُمْهَا فَإِنَّهُۥٓ ءَاثِمٌ قَلْبُهُۥ وَٱللَّهُ بِمَا تَعْمَلُونَ عَلِيمٌ
+TR: Eğer yolculukta iseniz bir kâtip de bulamazsanız, (borca karşılık) alınmış rehinler yeterlidir. Eğer birbirinize güvenirseniz, kendisine güvenilen kimse emanetini ödesin. Şahitliği gizlemeyin; kim onu gizlerse, o mutlaka kalben günahkârdır. Allah, yapmakta olduklarınızı bilendir.
+=== id 428 L13 بَثَّ (Besse) | kw: Basın | ref: Ğâşiye Suresi, 16
+VERSE: وَزَرَابِىُّ مَبْثُوثَةٌ
+TR: Ve döşenmiş nefis halılar vardır.
+=== id 429 L13 بَطَشَ (Bataşe) | kw: Zorbalar | ref: Burûc Suresi, 12
+VERSE: إِنَّ بَطْشَ رَبِّكَ لَشَدِيدٌ
+TR: Şüphesiz, Rabbinin tutup, yakalaması çok çetindir.
+=== id 430 L13 أَثَارَ (Esâre) | kw: Eser | ref: Kehf Suresi, 64
+VERSE: قَالَ ذَٰلِكَ مَا كُنَّا نَبْغِ فَٱرْتَدَّا عَلَىٰٓ ءَاثَارِهِمَا قَصَصًا
+TR: Mûsâ: "İşte, aradığımız buydu." dedi. Hemen izlerini takip ederek gerisin geriye döndüler.
+=== id 431 L14 أَجْرَمَ (Ecreme) | kw: Cürüm | ref: Müddessir Suresi, 41
+VERSE: عَنِ ٱلْمُجْرِمِينَ
+TR: Suçlulardan.
+=== id 432 L14 جَهَرَ (Cehere) | kw: Cehr | ref: Tâhâ Suresi, 7
+VERSE: وَإِن تَجْهَرْ بِٱلْقَوْلِ فَإِنَّهُۥ يَعْلَمُ ٱلسِّرَّ وَأَخْفَى
+TR: Sen sözünü açığa vursan bile muhakkak O saklı olanı da gizli olanı da bilir.
+=== id 433 L14 يَجْهَلُ (Yechel) | kw: Cehl | ref: A'râf Suresi, 199
+VERSE: خُذِ ٱلْعَفْوَ وَأْمُرْ بِٱلْعُرْفِ وَأَعْرِضْ عَنِ ٱلْجَٰهِلِينَ
+TR: Af yolunu tut, iyiliği emret, cahillerden de yüz çevir!
+=== id 434 L14 أَحْصَنَ (Ehsıne) | kw: İffet | ref: Enbiyâ Suresi, 80
+VERSE: وَعَلَّمْنَٰهُ صَنْعَةَ لَبُوسٍ لَّكُمْ لِتُحْصِنَكُم مِّنۢ بَأْسِكُمْ فَهَلْ أَنتُمْ شَٰكِرُونَ
+TR: Bir de Davûd’a, sizin için, zırh yapma sanatını öğrettik ki, savaşlarınızda sizi korusun. Şimdi siz şükrediyor musunuz?
+=== id 435 L14 خَتَمَ (Hateme) | kw: Hatim | ref: Mutaffifîn Suresi, 26
+VERSE: خِتَٰمُهُۥ مِسْكٌ وَفِى ذَٰلِكَ فَلْيَتَنَافَسِ ٱلْمُتَنَٰفِسُونَ
+TR: Onun (içiminin) sonu bir misktir. İşte yarışanlar bunun için yarışsınlar.
+=== id 436 L14 خَلَفَ (Halefe) | kw: Halef | ref: Zuhruf Suresi, 60
+VERSE: وَلَوْ نَشَآءُ لَجَعَلْنَا مِنكُم مَّلَٰٓئِكَةً فِى ٱلْأَرْضِ يَخْلُفُونَ
+TR: Eğer dileseydik, yeryüzünde sizin yerinize geçecek melekler var ederdik.
+=== id 437 L14 اِسْتَخْلَفَ (İstehlefе) | kw: İstihalef | ref: Zuhruf Suresi, 60
+VERSE: وَلَوْ نَشَآءُ لَجَعَلْنَا مِنكُم مَّلَٰٓئِكَةً فِى ٱلْأَرْضِ يَخْلُفُونَ
+TR: Eğer dileseydik, yeryüzünde sizin yerinize geçecek melekler var ederdik.
+=== id 438 L14 خَانَ (Hânе) | kw: Hain | ref: Duhân Suresi, 10
+VERSE: فَٱرْتَقِبْ يَوْمَ تَأْتِى ٱلسَّمَآءُ بِدُخَانٍ مُّبِينٍ
+TR: Göğün apaçık bir duman getireceği günü gözle!
+=== id 439 L14 دَرَسَ (Deresе) | kw: Silgi | ref: Kalem Suresi, 37
+VERSE: أَمْ لَكُمْ كِتَٰبٌ فِيهِ تَدْرُسُونَ
+TR: Yoksa sizin bir kitabınız var da ondan mı okuyorsunuz?
+=== id 440 L14 دَفَعَ (Defea) | kw: Dift | ref: Mu'minûn Suresi, 96
+VERSE: ٱدْفَعْ بِٱلَّتِى هِىَ أَحْسَنُ ٱلسَّيِّئَةَ نَحْنُ أَعْلَمُ بِمَا يَصِفُونَ
+TR: Sen, kötülüğü en güzel bir tutumla sav. Biz onların yakıştırmakta oldukları şeyi çok iyi bilmekteyiz.
+=== id 441 L14 ذُبِحَ (Zübıhе) | kw: Zebiha | ref: Sâffât Suresi, 107
+VERSE: وَفَدَيْنَٰهُ بِذِبْحٍ عَظِيمٍ
+TR: Biz ona fidye olarak büyük bir kurbanlık verdik.
+=== id 442 L14 رَجَمَ (Recemе) | kw: Recm | ref: Duhân Suresi, 20
+VERSE: وَإِنِّى عُذْتُ بِرَبِّى وَرَبِّكُمْ أَن تَرْجُمُونِ
+TR: Ve ben, beni taşlamanızdan sizin de Rabbiniz olan Rabbime sığındım.
+=== id 443 L14 أَرْضَعَتْ (Erdıaт) | kw: Erzık | ref: Hac Suresi, 2
+VERSE: يَوْمَ تَرَوْنَهَا تَذْهَلُ كُلُّ مُرْضِعَةٍ عَمَّآ أَرْضَعَتْ وَتَضَعُ كُلُّ ذَاتِ حَمْلٍ حَمْلَهَا وَتَرَى ٱلنَّاسَ سُكَٰرَىٰ وَمَا هُم بِسُكَٰرَىٰ وَلَٰكِنَّ عَذَابَ ٱللَّهِ شَدِيدٌ
+TR: Onu göreceğiniz gün, her emzikli kadın emzirmekte olduğu çocuğundan geçer ve her hamile kadın da karnındaki çocuğunu düşürür. İnsanları sarhoş görürsün; hâlbuki onlar sarhoş değillerdir. Ne var ki, Allah’ın azabı çok şiddetlidir.
+=== id 444 L14 يَرْكَعُ (Yerkeu) | kw: Rekü | ref: Mürselât Suresi, 48
+VERSE: وَإِذَا قِيلَ لَهُمُ ٱرْكَعُوا۟ لَا يَرْكَعُونَ
+TR: Onlara; “Rükû edin!” denildiği zaman rükû etmezlerdi.
+=== id 445 L14 يَرْهَقُ (Yerhakу) | kw: Rehak | ref: Abese Suresi, 41
+VERSE: تَرْهَقُهَا قَتَرَةٌ
+TR: Onları bir siyahlık bürür.
+=== id 446 L14 زُوِّجَتْ (Züvvicеt) | kw: Zevc | ref: Nebe' Suresi, 8
+VERSE: وَخَلَقْنَٰكُمْ أَزْوَٰجًا
+TR: Sizleri (erkekli dişili) eşler halinde yarattık.
+=== id 447 L14 اِسْتَبَقَ (İstebakе) | kw: İstebk | ref: Yâsîn Suresi, 66
+VERSE: وَلَوْ نَشَآءُ لَطَمَسْنَا عَلَىٰٓ أَعْيُنِهِمْ فَٱسْتَبَقُوا۟ ٱلصِّرَٰطَ فَأَنَّىٰ يُبْصِرُونَ
+TR: Dileseydik; gözlerini silme kör ederdik de, o zaman doğru yolu bulmaya koşuşurlardı. Fakat nasıl görecekler ki?
+=== id 448 L14 سَلَفَ (Selefе) | kw: Selefi | ref: Zuhruf Suresi, 56
+VERSE: فَجَعَلْنَٰهُمْ سَلَفًا وَمَثَلًا لِّلْـَٔاخِرِينَ
+TR: Böylece onları sonradan geleceklere (ibret olarak) selef ve örnek kıldık.
+=== id 449 L14 أَسَاءَ (Esâe) | kw: Esât | ref: Müddessir Suresi, 40
+VERSE: فِى جَنَّٰتٍ يَتَسَآءَلُونَ
+TR: (Onlar) cennetlerdedirler. Birbirlerine sorarlar.
+=== id 450 L14 سُيِّرَتْ (Süyyirеt) | kw: Seyr | ref: Tûr Suresi, 10
+VERSE: وَتَسِيرُ ٱلْجِبَالُ سَيْرًا
+TR: Dağlar yürüdükçe yürür.
+=== id 451 L14 شَرَحَ (Şerahе) | kw: Şerh | ref: Tâhâ Suresi, 25
+VERSE: قَالَ رَبِّ ٱشْرَحْ لِى صَدْرِى
+TR: "Rabbim gönlüme ferahlık ver!" dedi.
+=== id 452 L14 يَشْفَعُ (Yeşfeu) | kw: Şefaat | ref: Fecr Suresi, 3
+VERSE: وَٱلشَّفْعِ وَٱلْوَتْرِ
+TR: Çifte ve teke andolsun.
+=== id 453 L14 اِنْشَقَّ (İnşakkа) | kw: İnşıkak | ref: Hâkka Suresi, 16
+VERSE: وَٱنشَقَّتِ ٱلسَّمَآءُ فَهِىَ يَوْمَئِذٍ وَاهِيَةٌ
+TR: Gökyüzü yarılır ve artık o gün zayıf ve güçsüzdür.
+=== id 454 L14 طَعِمَ (Taimе) | kw: Taam | ref: Müddessir Suresi, 44
+VERSE: وَلَمْ نَكُ نُطْعِمُ ٱلْمِسْكِينَ
+TR: “Yoksulları da doyurmazdık.''
+=== id 455 L14 طُمِسَتْ (Tümisеt) | kw: Tüms | ref: Mürselât Suresi, 8
+VERSE: فَإِذَا ٱلنُّجُومُ طُمِسَتْ
+TR: Yıldızların ışığı söndüğü zaman.
+=== id 456 L14 تَطَهَّرَ (Tetahharе) | kw: Taharet | ref: Müddessir Suresi, 4
+VERSE: وَثِيَابَكَ فَطَهِّرْ
+TR: Elbiseni de temizle/Rabbini tekbir et (yücelt).
+=== id 457 L14 عَتَىٰ (Atâ) | kw: Ata | ref: Kâf Suresi, 23
+VERSE: وَقَالَ قَرِينُهُۥ هَٰذَا مَا لَدَىَّ عَتِيدٌ
+TR: Beraberindeki (melek) şöyle der: “İşte bu yanımdaki hazırdır.”
+=== id 458 L14 تَعَثَّ (Teassе) | kw: Taass | ref: Şu'arâ Suresi, 183
+VERSE: وَلَا تَبْخَسُوا۟ ٱلنَّاسَ أَشْيَآءَهُمْ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ
+TR: “İnsanların mal ve haklarını eksiltmeyin. Yeryüzünde bozgunculuk yaparak karışıklık çıkarmayın.”
+=== id 459 L14 عَجِلَ (Acilе) | kw: Acil | ref: Şu'arâ Suresi, 204
+VERSE: أَفَبِعَذَابِنَا يَسْتَعْجِلُونَ
+TR: Onlar yine de azabımızın çarçabuk gelmesini mi istiyorlar?
+=== id 460 L14 يَعْتَذِرُ (Yea'tızır) | kw: Özür | ref: Mürselât Suresi, 36
+VERSE: وَلَا يُؤْذَنُ لَهُمْ فَيَعْتَذِرُونَ
+TR: Onların özür dilemelerine dahi izin verilmez.
+=== id 461 L15 يَعْرُجُ (Yearucу) | kw: Arıç | ref: Yâsîn Suresi, 39
+VERSE: وَٱلْقَمَرَ قَدَّرْنَٰهُ مَنَازِلَ حَتَّىٰ عَادَ كَٱلْعُرْجُونِ ٱلْقَدِيمِ
+TR: Ay için de birtakım menziller (yörüngeler) tayin ettik. Nihayet o, eğri hurma dalı gibi (hilâl) olur da geri döner.
+=== id 462 L15 اِعْتَصَمَ (İ'tesamе) | kw: İ'tisem | ref: Nisâ Suresi, 175
+VERSE: فَأَمَّا ٱلَّذِينَ ءَامَنُوا۟ بِٱللَّهِ وَٱعْتَصَمُوا۟ بِهِۦ فَسَيُدْخِلُهُمْ فِى رَحْمَةٍ مِّنْهُ وَفَضْلٍ وَيَهْدِيهِمْ إِلَيْهِ صِرَٰطًا مُّسْتَقِيمًا
+TR: Allah, kendisine iman edip, Kur’an’a sarılanları rahmetine ve bol nimetlerine girdirecek ve onları kendisine (götüren) dosdoğru bir yola iletecektir.
+=== id 463 L15 عَقَرَ (Akаrе) | kw: Akur | ref: Şu'arâ Suresi, 157
+VERSE: فَعَقَرُوهَا فَأَصْبَحُوا۟ نَٰدِمِينَ
+TR: Derken onu kestiler de pişman oluverdiler.
+=== id 464 L15 يُعَمَّرُ (Yüammerу) | kw: Ömür | ref: Hicr Suresi, 72
+VERSE: لَعَمْرُكَ إِنَّهُمْ لَفِى سَكْرَتِهِمْ يَعْمَهُونَ
+TR: (Ey Muhammed!) Hayatına yemin olsun ki onlar sarhoşlukları içerisinde bocalayıp duruyorlar.
+=== id 465 L15 غَلَّ (Gellе) | kw: Goll | ref: Âl-i İmrân Suresi, 161
+VERSE: وَمَا كَانَ لِنَبِىٍّ أَن يَغُلَّ وَمَن يَغْلُلْ يَأْتِ بِمَا غَلَّ يَوْمَ ٱلْقِيَٰمَةِ ثُمَّ تُوَفَّىٰ كُلُّ نَفْسٍ مَّا كَسَبَتْ وَهُمْ لَا يُظْلَمُونَ
+TR: Bir peygamberin (ganimet malına) hıyanet etmesi olur şey değildir. Kim emanete hıyanet ederse, kıyamet günü hıyanet ettiği malı yüklenerek gelir. Sonra da hiçbir haksızlığa uğratılmaksızın herkese kazandığının karşılığı tastamam ödenir.
+=== id 466 L15 يُفْتِي (Yüftî) | kw: Fetva | ref: Nisâ Suresi, 176
+VERSE: يَسْتَفْتُونَكَ قُلِ ٱللَّهُ يُفْتِيكُمْ فِى ٱلْكَلَٰلَةِ إِنِ ٱمْرُؤٌا۟ هَلَكَ لَيْسَ لَهُۥ وَلَدٌ وَلَهُۥٓ أُخْتٌ فَلَهَا نِصْفُ مَا تَرَكَ وَهُوَ يَرِثُهَآ إِن لَّمْ يَكُن لَّهَا وَلَدٌ فَإِن كَانَتَا ٱثْنَتَيْنِ فَلَهُمَا ٱلثُّلُثَانِ مِمَّا تَرَكَ وَإِن كَانُوٓا۟ إِخْوَةً رِّجَالًا وَنِسَآءً فَلِلذَّكَرِ مِثْلُ حَظِّ ٱلْأُنثَيَيْنِ يُبَيِّنُ ٱللَّهُ لَكُمْ أَن تَضِلُّوا۟ وَٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمٌۢ
+TR: Senden fetva isterler. De ki: Allah size kelâle/babasız ve çocuksuz miras bırakan kimse hakkında hükmü açıklıyor. Eğer çocuğu olmayıp bir kız kardeşi bulunan kimse ölürse, bıraktığının yarısı kız kardeşinindir. Eğer kız kardeş ölür de çocuğu da bulunmazsa, erkek kardeş malının tümüne varis olur. Eğer iki kız kardeşi varsa bu ikisine (erkek kardeşin bıraktığı) mirasın üçte ikisi düşer. Eğer mirasçılar erkek ve kadın kardeşler ise, erkeğe iki kadının hissesi kadar düşer. Sapmayasınız diye Allah size (hükmünü) açıklıyor. Allah her şeyi hakkıyla bilendir.
+=== id 467 L15 فَرَّطَ (Ferratı) | kw: Ferah | ref: Tâhâ Suresi, 45
+VERSE: قَالَا رَبَّنَآ إِنَّنَا نَخَافُ أَن يَفْرُطَ عَلَيْنَآ أَوْ أَن يَطْغَىٰ
+TR: “Rabbimiz, biz, bize karşı aşırı gitmesinden yahut azgınlığını arttırmasından korkarız” dediler.
+=== id 468 L15 فَصَلَ (Fasalе) | kw: Fasl | ref: Mürselât Suresi, 13
+VERSE: لِيَوْمِ ٱلْفَصْلِ
+TR: Ayrım (hüküm) gününe (ertelenmiştir).
+=== id 469 L15 قَبَضَ (Kabаzı) | kw: Kabza | ref: Furkan Suresi, 46
+VERSE: ثُمَّ قَبَضْنَٰهُ إِلَيْنَا قَبْضًا يَسِيرًا
+TR: Sonra onu yavaş yavaş kendimize çektik.
+=== id 470 L15 قَرَّبَ (Karrаbе) | kw: Kurban | ref: Beled Suresi, 15
+VERSE: يَتِيمًا ذَا مَقْرَبَةٍ
+TR: Yakınlığı olan bir yetimi.
+=== id 471 L15 اِقْتَرَبَ (Iktarabе) | kw: Yaklaştı | ref: Alak Suresi, 19
+VERSE: كَلَّا لَا تُطِعْهُ وَٱسْجُدْ وَٱقْتَرِب
+TR: Hayır ona itaat etme! Allah’a secde et ve (yalnızca) O’na yaklaş.
+=== id 472 L15 تَقَرَّ (Tekarrа) | kw: Tekarruf | ref: Kıyâmet Suresi, 12
+VERSE: إِلَىٰ رَبِّكَ يَوْمَئِذٍ ٱلْمُسْتَقَرُّ
+TR: O gün varıp durulacak yer Rabbinin huzurudur.
+=== id 473 L15 تَقَطَّعَ (Tekattаа) | kw: Kâğıt | ref: Hâkka Suresi, 46
+VERSE: ثُمَّ لَقَطَعْنَا مِنْهُ ٱلْوَتِينَ
+TR: Sonra da onun can damarını kopartırdık.
+=== id 474 L15 اِكْتَسَبَ (İktesebе) | kw: İktisap | ref: Ahzâb Suresi, 58
+VERSE: وَٱلَّذِينَ يُؤْذُونَ ٱلْمُؤْمِنِينَ وَٱلْمُؤْمِنَٰتِ بِغَيْرِ مَا ٱكْتَسَبُوا۟ فَقَدِ ٱحْتَمَلُوا۟ بُهْتَٰنًا وَإِثْمًا مُّبِينًا
+TR: Mümin erkeklere ve Mümin kadınlara yapmadıkları bir şeyden dolayı eziyet edenler, şüphesiz bir iftira ve apaçık bir günah yüklenmişlerdir.
+=== id 475 L15 يَمْتَرُ (Yemterу) | kw: Şüphe | ref: Beled Suresi, 16
+VERSE: أَوْ مِسْكِينًا ذَا مَتْرَبَةٍ
+TR: Yahut yerde sürünen bir yoksulu doyurmaktır.
+=== id 476 L15 نَصَحَ (Nesаhе) | kw: Nasihat | ref: A'râf Suresi, 21
+VERSE: وَقَاسَمَهُمَآ إِنِّى لَكُمَا لَمِنَ ٱلنَّٰصِحِينَ
+TR: Ve: “Şüphesiz ben size öğüt verenlerdenim.” diye de onlara yemin etti.
+=== id 477 L15 اِهْجُرْ (İhcür) | kw: Hicret | ref: Müddessir Suresi, 5
+VERSE: وَٱلرُّجْزَ فَٱهْجُرْ
+TR: Pisliklerden de uzak dur!
+=== id 478 L15 أَوْصَىٰ (Evşâ) | kw: Vasiyet | ref: Yâsîn Suresi, 50
+VERSE: فَلَا يَسْتَطِيعُونَ تَوْصِيَةً وَلَآ إِلَىٰٓ أَهْلِهِمْ يَرْجِعُونَ
+TR: İşte o anda onlar; ne bir vasiyette bulunabilirler, ne de ailelerine dönebilirler.
+=== id 479 L15 تَوَاصَىٰ (Tevâsе) | kw: Tavsiye | ref: Tâhâ Suresi, 41
+VERSE: وَٱصْطَنَعْتُكَ لِنَفْسِى
+TR: Ve seni kendim için (rasûl olarak) seçtim.
+=== id 480 L15 أَوْقَدَ (Evkadе) | kw: Vakıf | ref: Müddessir Suresi, 18
+VERSE: إِنَّهُۥ فَكَّرَ وَقَدَّرَ
+TR: Çünkü o; düşündü, ölçtü, biçti.
+=== id 481 L15 وَهَنَ (Vehеnе) | kw: Vehne | ref: Enfâl Suresi, 18
+VERSE: ذَٰلِكُمْ وَأَنَّ ٱللَّهَ مُوهِنُ كَيْدِ ٱلْكَٰفِرِينَ
+TR: İşte durum bu. Bir de Allah, kâfirlerin tuzağını zayıf düşürendir.
+=== id 482 L15 تَأَسَّىٰ (Teessе) | kw: Tees | ref: Sâffât Suresi, 130
+VERSE: سَلَٰمٌ عَلَىٰٓ إِلْ يَاسِينَ
+TR: İlyas’a selam olsun!
+=== id 483 L15 يُبْطِلُ (Yübtılу) | kw: Batal | ref: A'râf Suresi, 118
+VERSE: فَوَقَعَ ٱلْحَقُّ وَبَطَلَ مَا كَانُوا۟ يَعْمَلُونَ
+TR: Böylece hak yerini buldu ve onların yapmış oldukları şeylerin hepsi boşa çıktı.
+=== id 484 L15 بَيَّتَ (Bеyyеtе) | kw: Beyt | ref: Tûr Suresi, 4
+VERSE: وَٱلْبَيْتِ ٱلْمَعْمُورِ
+TR: Beyt-i Ma'mur'a.
+=== id 485 L15 تَمَّ (Tеmmе) | kw: Tamam | ref: Necm Suresi, 61
+VERSE: وَأَنتُمْ سَٰمِدُونَ
+TR: Ve siz gaflet içinde oyalanmaktasınız.
+=== id 486 L15 ثَقُلَ (Sеkulе) | kw: Sekul | ref: Kâria Suresi, 6
+VERSE: فَأَمَّا مَن ثَقُلَتْ مَوَٰزِينُهُۥ
+TR: İşte o vakit, kimin tartıları ağır gelmişse.
+=== id 487 L15 جَاوَزَ (Câvezе) | kw: Câviz | ref: Kehf Suresi, 62
+VERSE: فَلَمَّا جَاوَزَا قَالَ لِفَتَىٰهُ ءَاتِنَا غَدَآءَنَا لَقَدْ لَقِينَا مِن سَفَرِنَا هَٰذَا نَصَبًا
+TR: O yeri geçtikleri zaman genç arkadaşına: "Kahvaltımızı getir, bu yolculuğumuzda bir hayli yorgun düştük." dedi.
+=== id 488 L15 اِسْتَحَبَّ (İstehabbе) | kw: İstihsal | ref: Nahl Suresi, 107
+VERSE: ذَٰلِكَ بِأَنَّهُمُ ٱسْتَحَبُّوا۟ ٱلْحَيَوٰةَ ٱلدُّنْيَا عَلَى ٱلْـَٔاخِرَةِ وَأَنَّ ٱللَّهَ لَا يَهْدِى ٱلْقَوْمَ ٱلْكَٰفِرِينَ
+TR: Bunun sebebi, onların dünya hayatını âhiretten daha çok sevmeleri ve Allah’ın hiç şüphesiz kâfirler topluluğuna hidayet vermemesidir.
+=== id 489 L15 يُحَرِّفُ (Yüherrifу) | kw: Hurafat | ref: Bakara Suresi, 75
+VERSE: أَفَتَطْمَعُونَ أَن يُؤْمِنُوا۟ لَكُمْ وَقَدْ كَانَ فَرِيقٌ مِّنْهُمْ يَسْمَعُونَ كَلَٰمَ ٱللَّهِ ثُمَّ يُحَرِّفُونَهُۥ مِنۢ بَعْدِ مَا عَقَلُوهُ وَهُمْ يَعْلَمُونَ
+TR: Şimdi (ey Müminler) size iman edeceklerini mi umuyorsunuz? Oysa onlardan bir grup vardı ki, Allah’ın sözünü işitirlerdi de düşünüp akıl erdirdikten sonra, bile bile onu tahrif ederlerdi.
+=== id 490 L15 اِسْتَخْرَجَ (İstehrece) | kw: İstihrec | ref: A'lâ Suresi, 4
+VERSE: وَٱلَّذِىٓ أَخْرَجَ ٱلْمَرْعَىٰ
+TR: Otlağı çıkarandır.

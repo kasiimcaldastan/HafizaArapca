@@ -1,0 +1,49 @@
+HAFIZA ARAPCA - NASIL CALISTIRILIR?
+====================================
+
+Bu proje React + Vite + Tailwind + PWA teknolojileriyle yazilmistir.
+Tamamen yerel calisir, internet gerekmez.
+
+------------------------------------
+1) GELISTIRME MODU (kod duzenlerken)
+------------------------------------
+
+PowerShell veya CMD acip:
+
+    cd C:\Users\glb90018569\Desktop\Hafiza_Arapca\app
+    npm install          (ilk kez ya da node_modules silinmisse; su an kurulu, gerek yok)
+    npm run dev
+
+Terminalde "Local: http://localhost:5173/" yazar.
+Tarayicida bu adresi acmaniz yeterli.
+Kod degistirdiginizde sayfa otomatik guncellenir (HMR).
+
+Durdurmak icin terminalde Ctrl+C.
+
+------------------------------------
+2) URETIM MODU (dagitima hazir hali)
+------------------------------------
+
+    cd C:\Users\glb90018569\Desktop\Hafiza_Arapca\app
+    npm run build        (dist/ klasorune derler)
+    npm run preview      (derlenen halini http://localhost:4173 adresinde sunar)
+
+NOT: "npm run preview" yalnizca yerel test icindir.
+dist/ klasorunu gercekten yayinlamak isterseniz (PWA oldugu icin
+HTTPS gereklidir) Netlify, Vercel, GitHub Pages gibi bir hostinge
+atmaniz gerekir.
+
+------------------------------------
+NOTLAR
+------------------------------------
+
+- PWA ozelligi: Uygulama "yuklenebilir" (installable) bir web uygulamasidir.
+  "npm run dev" altinda service worker duzgun calismaz; PWA davranisini
+  test etmek icin "npm run build" ve "npm run preview" kullanin.
+
+- Kontrol komutlari:
+    npm run lint         (kod kalitesi)
+    node validate.mjs    (icerik dosyalarini dogrular)
+
+- Internet gerekmez: Tum bagimliliklar kurulu oldugu icin uygulama
+  tamamen yerel calisir.

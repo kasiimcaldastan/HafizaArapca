@@ -1,0 +1,450 @@
+1|قَالَ|Kaale|Dedi
+2|كَانَ|Kaane|Oldu
+3|آمَنَ|Âmene|İnandı
+4|عَلِمَ|Alime|Bildi
+5|جَعَلَ|Ceale|Yaptı
+6|كَفَرَ|Kefere|İnkâr etti
+7|جَاءَ|Câe|Geldi
+8|عَمِلَ|Amile|Amel etti
+9|آتَىٰ|Âtâ|Verdi
+10|رَأَىٰ|Reâ|Gördü
+11|أَتَىٰ|Ete|Geldi
+12|شَاءَ|Şâe|Diledi
+13|خَلَقَ|Halaka|Yarattı
+14|أَنْزَلَ|Enzele|İndirdi
+15|كَذَّبَ|Kezzabe|Yalanladı
+16|دَعَا|Deâ|Dua etti / çağırdı
+17|ٱتَّقَىٰ|İttaka|Korundu / sakındı
+18|هَدَىٰ|Hedâ|Yol gösterdi
+19|أَرَادَ|Erâde|İstedi
+20|ٱتَّبَعَ|İttebea|İzledi
+21|أَرْسَلَ|Ersele|Gönderdi
+22|أَخَذَ|Ehaze|Aldı
+23|ٱتَّخَذَ|İttehaze|Edindi
+24|عَبَدَ|Abede|Kulluk etti
+25|ظَلَمَ|Zaleme|Zulmetti
+26|سَأَلَ|Seele|Sordu
+27|وَجَدَ|Vejede|Buldu
+28|أَخْرَجَ|Ehrece|Çıkardı
+29|أَكَلَ|Ekele|Yedi
+30|لَيْسَ|Leyse|Değildir
+34|فَعَلَ|Feale|Yaptı / etti
+35|نَظَرَ|Nazara|Baktı
+36|ذَكَرَ|Zekere|Andı / anmaya getirdi
+37|خَافَ|Hâfe|Korktu
+38|قَتَلَ|Katele|Öldürdü
+39|رَجَعَ|Recea|Döndü
+40|سَمِعَ|Semie|Duydu
+41|تَوَلَّىٰ|Tevellea|Yüz çevirdi
+42|أَمَرَ|Emere|Emretti
+43|دَخَلَ|Dehale|Girdi
+44|جَزَىٰ|Ceza|Karşılığını verdi
+45|أَطَاعَ|E tâa|İtaat etti
+46|أَوْحَىٰ|Evha|Vahyetti
+47|أَشْرَكَ|Eşreke|Ortak koştu
+48|أَلْقَىٰ|Elka|Attı
+49|وَعَدَ|Veade|Vaat etti
+50|أَنْفَقَ|Enfeka|Harcadı
+51|غَفَرَ|Gafere|Bağışladı
+52|أَحَبَّ|Ehebbe|Sevdi
+53|أَصَابَ|Esâbe|Isabet etti / etti
+54|أَضَلَّ|Edalle|Saptırdı
+55|تَابَ|Tâbe|Tövbe etti
+56|كَسَبَ|Kesabe|Kazandı
+57|نَزَّلَ|Nezzele|Aşama aşama indirdi
+58|تَلَا|Tela|Okudu / tilavet etti
+59|رَزَقَ|Rezeka|Rızık verdi
+60|قَضَىٰ|Kazâ|Hüküm verdi / yerine getirdi
+61|نَصَرَ|Nesere|Yardımcı oldu
+62|صَبَرَ|Sabere|Sabretti
+63|جَرَىٰ|Cera|Aktı / sürdü
+101|مَسَّ|Messe|Dokundu
+102|ضَرَبَ|Darabe|Vurdu / örnek verdi
+103|قَٰتَلَ|Kâtele|Savaştı
+104|أَقَامَ|Ekâme|Dikildi / ayaklandı
+105|خَرَجَ|Harece|Çıktı
+106|ضَلَّ|Dalle|Şaşırdı / yoldan çıktı
+107|بَعَثَ|Bease|Diriltti / kaldırdı
+108|أَحْيَا|Ehyâ|Can verdi / diriltti
+109|تَذَكَّرَ|Tezekkere|Hatırladı / andı
+110|أَهْلَكَ|Ehleke|Yok etti
+111|اِ��ْتَرَىٰ|İfterâ|Uydurdu
+112|زَادَ|Zâde|Artırdı
+113|كَتَبَ|Ketebe|Yazdı
+114|ظَنَّ|Zanne|Sandı / zannetti
+115|شَكَرَ|Şekere|Şükretti
+116|نَبَّأَ|Nebbe'e|Haberi verdi
+117|حَكَمَ|Hekeme|Hükmetti
+118|نَادَىٰ|Nâdâ|Seslendi / çağırdı
+119|أَنْذَرَ|Enzere|Korkuttu / uyardı
+120|سَبَّحَ|Sebbehe|Tespih etti
+121|اِسْتَطَاعَ|İstetâa|Gücü yetti
+122|حَمَلَ|Hemele|Taşıdı
+123|عَلَّمَ|Allemme|Öğretti
+124|بَلَغَ|Belega|Ulaştı / yetişti
+125|تَرَكَ|Tereke|Bıraktı
+126|خَشِيَ|Haşiye|Saygı duydu / çekindi
+127|مَلَكَتْ|Meleket|Sahip oldu / hükmetti
+128|أُدْخِلَ|Udhile|İçeri alındı
+129|اِسْتَغْفَرَ|İstiğfere|Af diledi
+130|اِسْتَكْبَرَ|İstekbere|Kibirlendi
+131|اِهْتَدَىٰ|İhtedâ|Doğru yolu buldu
+132|تَوَكَّلَ|Tevekkele|Güvendi / bağlandı
+133|حَرَّمَ|Harreme|Haram kıldı
+134|مَاتَ|Mâte|Öldü
+135|بُشِّرَ|Buşşire|Müjde aldı
+136|رَضِيَ|Radıye|Razı oldu
+137|حَزِنَ|Hezine|Üzüldü
+138|حَشَرَ|Heşere|Toplandı
+139|نَجَّىٰ|Neccâ|Kurtardı
+140|رَدَّ|Redde|İtiraz etti / çevirdi
+141|اِخْتَلَفَ|Ihtelefe|Ayrıldı / ihtilaf oldu
+142|ذَهَبَ|Zehebe|Gitti / yok oldu
+143|سَجَدَ|Secede|Secde etti
+144|نَسِيَ|Nesiye|Unuttu
+145|اِبْتَغَىٰ|İbtegâ|Aradı / istedi
+146|أَعْرَضَ|E'râzı|Yüz çevirdi
+147|كَفَىٰ|Kefâ|Yetti / kâfi geldi
+148|نَهَىٰ|Nehâ|Yasakladı
+149|نَفَعَ|Nefe'a|Cevap verdi
+150|لَبِثَ|Lebise|Bekledi / kaldı
+151|أَبْصَرَ|Ebsara|Düzeltti / iyileştirdi
+152|اِسْتَجَابَ|İsticebe|Cevap verdi
+153|أَصْبَحَ|Esbeha|Yükseltti
+154|أَصْلَحَ|Eslahe|Hizmete sundu / boyun eğdirdi
+155|أَذَاقَ|Ezâka|Tattırdı
+156|رَفَعَ|Refea|Yükseltti
+157|سَخَّرَ|Sehhare|Armağan etti
+158|أَسْلَمَ|Eslame|Teslim oldu / boyun eğdi
+159|مَكَرَ|Mekere|Tuzak kurdu
+160|وَهَبَ|Vehebe|Bağışladı / hediye etti
+161|أَحْسَنَ|Ehsene|Güzel yaptı / iyilik etti
+162|اِشْتَرَىٰ|İşterâ|Satın aldı
+163|كَتَمَ|Keteme|Gizledi / sakladı
+164|مَشَىٰ|Meşâ|Yürüdü
+165|أَمَاتَ|Emâte|Güvende hissetti
+166|اُسْتُهْزِئَ|Üstehzie|Sınandı
+167|وَضَعَ|Vazaa|Hak oldu / gerçekleşti
+168|أَمِنَ|Emine|Helal kıldı
+169|بَلَوْا۟|Belev|Sınandı
+170|حَقَّ|Hakka|Gerçekleşti / hak oldu
+171|أَحَلَّ|Ehalle|Helal kıldı / açtı
+172|سَبَقَ|Sebeka|Önden gitti / geçti
+173|سَعَىٰ|Seâ|Çalıştı / çaba harcadı
+174|أَعَدَّ|E'adde|Yemin etti
+175|عَرَفَ|Arafe|Tanıdı / bildi
+176|تَعَالَىٰ|Teâlâ|Yüceldi / aşıp geçti
+177|أَقْسَمَ|Ekseme|Yemin etti
+178|قَصَّ|Kassâ|Anlattı / anlattı durdu
+179|كَلَّمَ|Kellemme|Acele etti
+180|أَنْشَأَ|Enşee|Yarattı / var etti
+181|يَضُرَّ|Yedurru|Zarar verdi
+182|اِسْتَعْجَلَ|İsti'cele|Acele etti
+183|يَفْقَهُ|Yefkehu|Anladı / kavradı
+184|نَفَخَ|Nefehe|Üfledi
+185|تَبَيَّنَ|Tebeyyene|Aydınlandı / anlaşıldı
+186|أُخْفِيَ|Ühfiye|Gizlendi / örtüldü
+187|ذُكِّرَ|Zükkire|Hatırlatıldı
+188|أَسَرَّ|Eserre|Gizlice katıldı
+189|عَادَ|Âde|Geri döndü
+190|أُعِيدَ|Üiide|İade edildi / döndürüldü
+191|مَتَّعَ|Mettea|Ödedi / eksiksiz verdi
+192|أَمْسَكَ|Emseke|Tutup alıkoydu
+193|نِعْمَ|Ni'me|Nimet verdi / ikram etti
+194|وَفَّىٰ|Veffâ|Bildirdi / gösterdi
+195|أَوْفَىٰ|Evfâ|Eksiksiz ödedi / vefâ etti
+196|أَحَاطَ|Ehâta|Kuşattı / sardı
+197|أَدْرَىٰ|Edrâ|Haber verdi
+198|أُغْرِقَ|Üğrıka|Saptırdı
+199|فَصَّلَ|Fassale|Ayrıntılarıyla anlattı
+200|فَضَّلَ|Faddale|Üstün kıldı
+201|يَتَفَكَّرُ|Yetefekkeru|Derin düşünür
+202|اِنْقَلَبَ|İnkalebe|İstedi / arzu etti
+203|كَرِهَ|Kerihe|Nefret etti
+204|أَنْعَمَ|En'ame|Nimetlendirip gezdirdi
+205|وَدَّ|Vedde|İstedi / arzu etti
+206|أُفِكَ|Üfikе|İğfal edildi
+207|بَسَطَ|Besata|Zarar etti / kaybetti
+208|أَتْمَمَ|Etmeme|Yolculuk etti
+209|خَسِرَ|Hasire|Açtı / fethetti
+210|اِسْتَمَعَ|İstimea|Dinledi
+211|سَارَ|Sâre|Yolculuk etti
+212|فَتَحَ|Fetehe|Açtı / fethetti
+213|فَرِحَ|Ferihе|Sevindi / neşelendi
+214|قَدَّرَ|Kaddere|Takdir etti / ölçtü
+215|قَرَأَ|Karae|Okudu
+216|مَنَّ|Menne|Kerem gösterdi
+217|أَنْبَتَ|Enbete|Bitirdi
+218|اِنْتَهَىٰ|İntehâ|Geciktirdi / erteledi
+219|هَاجَرَ|Hâcere|Göç etti / taşındı
+220|وَقَىٰ|Vekâ|Korudu / siper etti
+221|أَخَّرَ|Ehhare|Geciktirdi / erteledi
+222|أُوذِيَ|Ûziye|Ezâ gördü / incindi
+223|يُبْدِي|Yübdî|Ortaya çıkardı / gösterdi
+224|أَتْبَعَ|Etbea|Tâbi etti / uydurdu
+225|سَكَنَ|Sekene|Yerleşti / durdu
+226|شَرِبَ|Şeribe|Saldırdı / tecavüz etti
+227|صَدَقَ|Sadaka|Doğru dedi / tasdik etti
+228|صَنَعَ|Sanaa|Yaptı
+229|اِعْتَدَىٰ|İ'tedâ|Saldırdı / sınırı aştı
+230|أَغْرَىٰ|Eğrâ|Kışkırttı / saptırdı
+231|غَلَبَ|Ğelebe|Galip geldi
+232|أَغْنَىٰ|Eğnâ|Zengin etti
+233|أَفْسَدَ|Efsede|Bozdu
+234|وَعَظَ|Ve'aze|Öğüt verdi
+235|أَخْلَفَ|Ehlefe|Sözünden döndü / ihlal etti
+236|صَرَفَ|Sarafе|Sözünden döndü / ihlal etti
+237|أَعْتَدَتْ|E'tеdеt|Hazırladı
+238|عَدَلَ|Adelе|Saptı / eğildi
+239|كَشَفَ|Keşefе|Kaldırdı / giderdi
+240|كَفَّرَ|Kеffеrе|Örttü / kefaret etti
+241|لَقِيَ|Lekiye|Karşılaştı / rastladı
+242|نَكَحَ|Nеkеhе|Evlendi
+243|أَبَىٰ|Ebâ|Baş çevirdi
+244|تَرَبَّصَ|Tеrеbbеsе|Gözetledi / bekledi
+245|زَعَمَ|Zеаmе|İdda etti
+246|أَسْمَعَ|Esmea|Güçlendirdi / sağladı
+247|سَوَّىٰ|Sevvâ|Miras aldı
+248|يَصْلَىٰ|Yeslâ|Miras aldı
+249|أَطْعَمَ|Et'ame|Yedirdi
+250|غَشِيَ|Ğaşiye|İzin aldı / soru sordu
+251|مَدَّ|Medde|İnkar etti / bilmedi
+252|مَكَّنَ|Mekkene|Yurt verdi / sağlam kıldı
+253|وَرِثَ|Verisе|Miras aldı
+254|يَصِفُ|Yesifу|Sayıp anlatır / betimler
+255|اِسْتَذَنَ|İstezene|Ezâ verdi
+256|بَدَأَ|Bedee|Başladı
+257|جَحَدَ|Cehedе|Yedi (safına geçti)
+258|حَبِطَ|Habıta|Bastı / baskı yaptı
+259|حَاجَّ|Hâccе|Çekişti / tartıştı
+260|يَحْذَرُ|Yehzerу|Yemin etti
+261|حَلَفَ|Halefе|Yığıldı / serildi
+262|خَرَّ|Harrа|Utandırdı / rezil etti
+263|أَخْزَىٰ|Ehzâ|Rezil etti
+264|تَدْرِى|Tedrî|Saflığını artırdı / temizledi
+265|زَكَّىٰ|Zekkâ|Arıttı / arındı
+266|سَقَىٰ|Sekâ|Yürüdü / ilerledi
+267|سَلَكَ|Selekе|Yol tuttu
+268|اِصْطَفَىٰ|Isıfâ|Seçkinleştirdi
+269|صَلَّىٰ|Sellâ|Namaz kıldı
+270|طَغَىٰ|Tağâ|Azdı
+271|أَعْلَنَ|E'lеnе|İlan etti
+272|قُطِعَ|Kutıа|Pare pare kesti
+273|قَطَّعَ|Kattaа|Yakînen bilir
+274|قَعَدَ|Kaadе|Ortaya çıktı
+275|مَنَعَ|Menea|Baktı / göz önüne alındı
+276|يُنْظَرُ|Yünzerу|Giderdi, yok etti
+277|أَوْرَثَ|Eversе|Alay etti
+278|وَقَعَ|Vakaa|Damgasını vurdu
+279|يُوقِنُ|Yûkınu|Yakın bilir / inandı
+280|بَدَا|Bedâ|Göründü / ortaya çıktı
+281|بَنَىٰ|Benâ|İnşa etti
+282|أَذْهَبَ|Ezhebе|Götürüp yok etti
+283|سَخِرَ|Sehirе|Alay etti
+284|طَبَعَ|Tabıа|Giyindi / karıştırdı
+285|أَعْجَبَ|E'cebe|Beğendirdi
+286|عَرَضَ|Aradа|Arz etti / sundu
+287|عَاهَدَ|Âhede|Ahit etti
+288|يَقْرَبُ|Yakrabу|Zayi etti
+289|كَذَبَ|Kezabе|Bıraktı, boşadı
+290|لَبَسَ|Lebesе|Giydi / karıştırdı
+291|تَمَتَّعَ|Temettaa|Faydalandı
+292|أَنَابَ|Enâbе|Dönüp yöneldi
+293|صَرَّفَ|Sеrrаfе|Çeşitlendirdi
+294|أَضَاعَ|Edâa|Dosdoğru durdu
+295|طَلَّقَ|Tallakе|Boşadı
+296|ظَهَرَ|Zaharе|Geçti, uğradı
+297|فَسَقَ|Fesakе|Attı, fırlattı
+298|فَطَرَ|Fatarе|Çekip aldı, çıkardı
+299|تَقَبَّلَ|Tekabbele|Ulaşır, erişir
+300|اِسْتَقَامَ|İstekâme|Dosdoğru durdu
+301|أَمَدَّ|Emeddе|Uzadı
+302|مَرَّ|Merrе|Geçti / uğradı
+303|نَبَذَ|Nebazе|Güçlendirdi, destekledi
+304|نَزَعَ|Nezaa|Kutladı, bereketledi
+305|يَصِلُ|Yesılу|Ulaşır
+306|يُولِجُ|Yûlicu|Sakındı, uzak durdu
+307|يُؤَاخِذُ|Yuâhızу|Utanır, haya eder
+308|أَوَّىٰ|Evâ|Barındırdı
+309|أَيَّدَ|Eyyedе|Bindi
+310|تَبَارَكَ|Tebarеkе|Attı, fırlattı
+311|تَبِعَ|Tebiе|Uydu
+312|اِجْتَنَبَ|İctenebе|Kaçındı
+313|يَسْتَحْيِي|Yestehıyу|Koşar, yarışır
+314|خَاضَ|Hâzı|Daldı
+315|رَكِبَ|Rеkibе|Bindi
+316|رَمَىٰ|Remâ|Attı
+317|اِرْتَابَ|İrtâbе|Şüphe etti
+318|يَتَسَاءَلُ|Yetesâelu|Soruştular
+319|يُسَارِعُ|Yusâriu|Yarıştı
+320|يُضَاعِفُ|Yudâifu|Açıkça bildirdi
+321|اِنْطَلَقَ|İntalakе|Fırladı
+322|يُوقِنُونَ|Yûkinûn|Yakinen bilirler
+323|أَعْجَبَ|E'cebe|Beğendirdi
+324|حَلَفَ|Halefe|Güldü
+325|أَخْزَىٰ|Ehzâ|Rezil etti
+326|تَدْرِى|Tedrî|Bilmez / haberim yok
+327|زَكَّىٰ|Zekkâ|Büyük oldu / büyüdü
+328|اِصْطَفَىٰ|Istafâ|Umudunu kesti / ümitsizleşti
+329|صَلَّىٰ|Sellâ|Namaz kıldı
+330|طَغَىٰ|Tağâ|Tanıklık etti
+331|أَعْلَنَ|E'lene|İlan etti
+332|يُنْظَرُ|Yünzeru|Bekletilir / mühlet
+333|يَقْرَبُ|Yakrabu|Çevirdi / ters düz etti
+334|تَمَتَّعَ|Temettaa|İndi / kondu
+335|أَنَابَ|Enâbe|Dönüp yöneldi
+336|أَضَاعَ|Edâa|Zayi etti
+337|طَلَّقَ|Tallake|Kalpleri kaynaştırdı / birleştirdi
+338|تَقَبَّلَ|Tekabbele|Kabul etti
+339|يُولِجُ|Yûlicu|Layık olur / yaraşır
+340|يُؤَاخِذُ|Yuâhızu|Hesabını sordu
+341|ءَاوَىٰ|Evâ|Sığındı / barındırdı
+342|أَيَّدَ|Eyyede|Güçlendirdi / destekledi
+343|تَبَارَكَ|Tebarake|Çok bereketli / yüce
+344|تَبِعَ|Tebie|Uydu / tabi oldu
+345|اِجْتَنَبَ|İctenebe|Uzak durdu / kaçındı
+346|خَاضَ|Hâzı|Daldı / koyuldu
+347|رَكِبَ|Rekibe|Bindi
+348|اِرْتَابَ|İrtâbe|Şüpheye düştü
+349|يَتَسَاءَلُ|Yetesâelu|Birbirine sorar
+350|يُسَارِعُ|Yusâriu|Yarışır / hızlanır
+351|يُضَاعِفُ|Yudâifu|Katlar / artırır
+352|رَوَىٰ|Revâ|Aktardı / rivayet etti
+353|اِزْدَادَ|İzdâde|Donandı / güçlendi
+354|سَمَّىٰ|Semmâ|Ad koydu / adlandı
+355|اِشْتَهَتْ|İştehet|İstedi / şehvet duydu
+356|يَطْمَعُ|Yetmau|Tamah etti / çıkar peşinde koştu
+357|طَافَ|Tâfe|Turladı / dolaştı
+358|أَعْطَىٰ|E'tâ|Bağışladı / verdi
+359|تَعَالَ|Teâle|Çok yücedir / yücelir
+360|أَغْوَىٰ|Eğvâ|Saptırdı / yoldan çıkardı
+361|تَفَرَّقَ|Teferrake|Ayrıldı / bölündü
+362|كَبُرَ|Kebure|Büyük oldu / büyüdü
+363|كَفَّ|Keffe|Elini kesti / durdurdu
+364|كَادَ|Kâde|Neredeyse oldu
+365|نَفَرَ|Nefere|Kaçtı / firar etti
+366|يَهْبِطُ|Yehbitu|İndi / iner
+367|هَمَّ|Hemme|Kastetti / niyetlendi
+368|هَوَىٰ|Hevâ|Sevdi / heveslendi
+369|يَئِسَ|Yeise|Umudunu kesti
+370|يَسْتَبْشِرُ|Yestebşiru|Müjde alır / sevınır
+371|حَضَرَ|Hadare|Huzura geldi / katıldı
+372|حَفِظَ|Hafıza|Ezberledi / korudu
+373|دَلَّ|Delle|Gösterdi / delâlet etti
+374|دَامَ|Dâme|Sürdü / devam etti
+375|سِيقَ|Sîka|Sürüldü / götürüldü
+376|شَآقَّ|Şâkka|Çekişti / tartıştı
+377|أَشْهَدَ|Eşhede|Tanıklık etti
+378|ضَحِكَ|Dahıke|Güldü
+379|ضَاقَ|Dâka|Daraldı / sıkıştı
+380|اِطَّلَعَ|Ittalea|Haberdar oldu / çıktı
+381|عَدَّ|Adda|Saydı / addetti
+382|اِعْتَزَلَ|İ'tezele|Uzaklaştı / inzivaya çekildi
+383|عَمِيَ|Amiye|Kör oldu / gözden yoksun kaldı
+384|اِفْتَدَىٰ|İftedâ|Fidye verdi / kurtardı
+385|أَفَاضَ|Efâza|Coştu / taştı
+386|كُلِّفَ|Kullife|Sorumlu tutuldu / görev verildi
+387|اِلْتَقَىٰ|İltekâ|Buluştu / karşılaştı
+388|يُجِيرُ|Yucîru|Sığındı / barındırdı
+389|يَخْفَىٰ|Yehfâ|Gizli kaldı / saklandı
+390|أَدْرَكَ|Edrake|Anladı / idrak etti
+391|زَاغَ|Zâğa|Şaştı / yol değiştirdi
+392|أَسْرَفَ|Esrafe|Aşırıya gitti / israf etti
+393|أَسْرَىٰ|Esrâ|Gece yürüyüşü yaptı
+394|سَلَّمَ|Selleme|Teslim etti / selam verdi
+395|شَدَدَ|Şedede|Bağladı / sımsıkı yaptı
+396|يَصْفَحُ|Yesfahu|Yüz çevirdi / aldırmadı
+397|عَاقَبَ|Âkabe|Sonunu getirdi / cezalandırdı
+398|غَضِبَ|Ğazıbe|Kızdı / öfkelendi
+399|فُجِّرَتْ|Fücciret|Patlatıldı / yarıldı
+400|فَرَّتْ|Ferret|Kaçtı / kaçınarak çekildi
+401|قَلَّبَ|Kallabe|Devirdi / alt üst etti
+402|مُلِئَتْ|Müliet|Dolduruldu
+403|يَتَمَنَّ|Yetemenne|Diledi / istedi
+404|نَزَلَ|Nezele|İndi / baktı
+405|نَقَضَ|Nakaza|Bozdu / feshetti
+406|نَكَثَ|Nekese|Sözünden döndü / caydı
+407|وَسِعَ|Vesia|Sığdı / doldu
+408|آثَرَ|Âsere|Tercih etti / üstün kıldı
+409|أَلَّفَ|Ellefe|Kaynaştırdı / birleştirdi
+410|ءَانَسَ|Ênese|Şefkatle yaklaştı / dost oldu
+411|بَثَّ|Besse|Yaydı / duyurdu
+412|يَبْخَسُ|Yebhasu|Eksiltti / hakkını yedi
+413|تَبَرَّأَ|Teberrea|Uzak durdu / kendini akladı
+414|بَرَزَ|Bereze|Ortaya çıktı / meydana geldi
+415|بَطَشَ|Bataşe|Saldırdı / gücünü gösterdi
+416|بَكَتْ|Beket|Ağladı
+417|اِنْتَصَرَ|İntasare|Yardım diledi / destek buldu
+418|يُنْقَصُ|Yünkasu|Eksilir / azalır
+419|يَزِرُ|Yeziru|Yük taşır / kefaret olur
+420|يَسْتَأْخِرُ|Yeste'hiru|Geciktirir / tehir eder
+421|يَنْبَغِى|Yenbağî|Yakışır / münasip olur
+422|بَلَّغَ|Belleğe|Ulaştırdı / bildirdi
+423|بَآءَ|Bâe|Döndü / varıp kaldı
+424|بَايَعَ|Bâyaa|Sattı / biat etti
+425|ثُقِفَ|Sukıfe|Yakalandı / ele geçirildi
+426|ذَرَأَ|Zerea|Kötülüğe azmetti / yeltendi
+427|يُؤَدِّ|Yüeddi|Ödedi / yerine getirdi
+428|بَثَّ|Besse|Yaydı / duyurdu
+429|بَطَشَ|Bataşe|Saldırdı / zulmetti
+430|أَثَارَ|Esâre|Kaldırdı / topraktan çıkardı
+431|أَجْرَمَ|Ecreme|Suç işledi / günaha girdi
+432|جَهَرَ|Cehere|Açığa vurdu / ilan etti
+433|يَجْهَلُ|Yechel|Cahillik etti / bilmezlikten geldi
+434|أَحْصَنَ|Ehsıne|İffetli kıldı / korudu
+435|خَتَمَ|Hateme|Mühürledi / damga vurdu
+436|خَلَفَ|Halefe|Arkadan geldi / yerine geçti
+437|اِسْتَخْلَفَ|İstehlefе|Vekil bıraktı / yerine bıraktı
+438|خَانَ|Hânе|Hainlik etti / ihanet etti
+439|دَرَسَ|Deresе|Sildi / geçersiz kıldı
+440|دَفَعَ|Defea|Dürttü / itti
+441|ذُبِحَ|Zübıhе|Kesildi / boğazlandı
+442|رَجَمَ|Recemе|Taşladı / taş attı
+443|أَرْضَعَتْ|Erdıaт|Emzirdi
+444|يَرْكَعُ|Yerkeu|Eğildi / secde etti
+445|يَرْهَقُ|Yerhakу|Bastırdı / ezdi
+446|زُوِّجَتْ|Züvvicеt|Evli kıldı / evlendirdi
+447|اِسْتَبَقَ|İstebakе|Yarıştı / öne geçti
+448|سَلَفَ|Selefе|Geçti / önce geldi
+449|أَسَاءَ|Esâe|Kötülük etti
+450|سُيِّرَتْ|Süyyirеt|Sürüldü / yola çıkarıldı
+451|شَرَحَ|Şerahе|Genişletti / açtı
+452|يَشْفَعُ|Yeşfeu|Şefaat etti / aracılık etti
+453|اِنْشَقَّ|İnşakkа|Yarıldı / split oldu
+454|طَعِمَ|Taimе|Yedi / lokma tattı
+455|طُمِسَتْ|Tümisеt|Örtüldü / kapandı
+456|تَطَهَّرَ|Tetahharе|Temizlendi / arındı
+457|عَتَىٰ|Atâ|Aştı / sınırı geçti
+458|تَعَثَّ|Teassе|Sekti / takıldı
+459|عَجِلَ|Acilе|Acele etti
+460|يَعْتَذِرُ|Yea'tızır|Özür diledi
+461|يَعْرُجُ|Yearucу|Yükseldi / tırmandı
+462|اِعْتَصَمَ|İ'tesamе|Sarıldı / tutundu
+463|عَقَرَ|Akаrе|Deldi / yaraladı
+464|يُعَمَّرُ|Yüammerу|Ömür verdi / uzun ömürlü kıldı
+465|غَلَّ|Gellе|Aldattı / zincirledi
+466|يُفْتِي|Yüftî|Dini soruşturdu / fetva sordu
+467|فَرَّطَ|Ferratı|Boşa harcadı / savurdu
+468|فَصَلَ|Fasalе|Ayırdı / ayırt etti
+469|قَبَضَ|Kabаzı|Topladı / aldı
+470|قَرَّبَ|Karrаbе|Yaklaştırdı / yakın kıldı
+471|اِقْتَرَبَ|Iktarabе|Yaklaştı / sokuldu
+472|تَقَرَّ|Tekarrа|Yakın oldu / yaklaşan
+473|تَقَطَّعَ|Tekattаа|Kesildi / doğradı
+474|اِكْتَسَبَ|İktesebе|Kazandı / servet edindi
+475|يَمْتَرُ|Yemterу|Şüphe etti / emin olamadı
+476|نَصَحَ|Nesаhе|Nasihatte bulundu / öğüt verdi
+477|اِهْجُرْ|İhcür|Hicret etti / göç etti
+478|أَوْصَىٰ|Evşâ|Vasiyet etti / tavsiye etti
+479|تَوَاصَىٰ|Tevâsе|Vasıf emretti / peş peşe emretti
+480|أَوْقَدَ|Evkadе|Ateş yaktı / tutuşturdu
+481|وَهَنَ|Vehеnе|Zayıfladı / gücü azaldı
+482|تَأَسَّىٰ|Teessе|Ümitsizlik etti / yasa boğuldu
+483|يُبْطِلُ|Yübtılу|Geçersiz kıldı / iptal etti
+484|بَيَّتَ|Bеyyеtе|Gece karanlığında karar kıldı
+485|تَمَّ|Tеmmе|Tamamlandı / bitirdi
+486|ثَقُلَ|Sеkulе|Ağır geldi / zorladı
+487|جَاوَزَ|Câvezе|Aştı / geçti
+488|اِسْتَحَبَّ|İstehabbе|Sevdi / benimsedi
+489|يُحَرِّفُ|Yüherrifу|Çarpıttı / bozdu
+490|اِسْتَخْرَجَ|İstehrece|Çıkardı / dışarı getirdi

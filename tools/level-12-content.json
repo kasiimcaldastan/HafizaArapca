@@ -1,0 +1,152 @@
+[
+ {
+  "meaning": "Huzura geldi / katıldı",
+  "keyword": "Hazır",
+  "story": "Toplantıya tam **hazır** olmuştu; huzura **geldi** ve ilk sözü o aldı."
+ },
+ {
+  "meaning": "Ezberledi / korudu",
+  "keyword": "Hafıza",
+  "story": "Şiiri tek gecede **hafıza**sına koydu; satır satır **ezberledi**, sahnede söyledi."
+ },
+ {
+  "meaning": "Gösterdi / delâlet etti",
+  "keyword": "Delil",
+  "story": "Avukat masaya belgeleri serdi: '**delil** burada' diyerek gerçeği **gösterdi**."
+ },
+ {
+  "meaning": "Sürdü / devam etti",
+  "keyword": "Dayı",
+  "story": "**Dayı**sının çiftliğinde at arabasını gün boyu **sürdü**; akşam yorgun ama mutlu döndü."
+ },
+ {
+  "meaning": "Sürüldü / götürüldü",
+  "keyword": "Sığırcık",
+  "story": "Küçük **sığırcık** yuvadan **sürüldü**: rüzgâr onu götürdü, başka tarafa kondurdu."
+ },
+ {
+  "meaning": "Çekişti / tartıştı",
+  "keyword": "Şaka",
+  "story": "Erkekler dizinin dibinde **şaka**yı **tartıştı**: hangisi daha komikti, orada karar kılındı."
+ },
+ {
+  "meaning": "Tanıklık ettirdi / şahit kıldı",
+  "keyword": "Şahit",
+  "story": "Mahkemede **şahit** olarak **tanıklık etti**: gerçeği söyledi, vicdanı rahattı."
+ },
+ {
+  "meaning": "Güldü",
+  "keyword": "Dahı",
+  "story": "Kardeşimin esprisi güzel geldi, tüm aile **güldü**: '**dahı** anlat!' dedi nine."
+ },
+ {
+  "meaning": "Daraldı / sıkıştı",
+  "keyword": "Dar",
+  "story": "Koridor o kadar **dar**dı ki geçerken nefesi **sıkıştı**; yanıp geniş salona vardı."
+ },
+ {
+  "meaning": "Haberdar oldu / çıktı",
+  "keyword": "Talebe",
+  "story": "Okul müdürü **talebe**nin başarıdan **haberdar oldu**; müjdeyle sınıfa **çıktı**."
+ },
+ {
+  "meaning": "Saydı / addetti",
+  "keyword": "Adet",
+  "story": "Kumbaradaki paraları tek tek **saydı**: **adet** hesabı sürpriz birikim ortaya çıkardı."
+ },
+ {
+  "meaning": "Uzaklaştı / inzivaya çekildi",
+  "keyword": "İnziva",
+  "story": "Kalabalıktan **inzivaya** çekildi; şehirden **uzaklaştı**, dağdaki kabinde rüyasını çizdi."
+ },
+ {
+  "meaning": "Kör oldu / gözden yoksun kaldı",
+  "keyword": "Amâ",
+  "story": "Yaşlı nine gözlerini **kör oldu** dercesine kapatmıştı: **amâ** değil, duada kapanmıştı."
+ },
+ {
+  "meaning": "Fidye verdi / kurtardı",
+  "keyword": "Fide",
+  "story": "Bahçıvan solmuş çiçekleri suyla **kurtardı**: her **fide**ye **fidye** gibi özen gösterdi."
+ },
+ {
+  "meaning": "Coştu / taştı",
+  "keyword": "Fazla",
+  "story": "Neşe bir anda coştu; **fazla** coşkunluk **taştı**, komşulara sıçradı."
+ },
+ {
+  "meaning": "Sorumlu tutuldu / görev verildi",
+  "keyword": "Kefil",
+  "story": "Dükkân açarken bir **kefil** gösterildi: sorumluluk **verildi**, güven sağlandı."
+ },
+ {
+  "meaning": "Buluştu / karşılaştı",
+  "keyword": "İletişim",
+  "story": "Eski arkadaşıyla kavşakta **karşılaştı**; **iletişim** yıllar sonra yeniden kuruldu."
+ },
+ {
+  "meaning": "Sığındırdı / barındırdı",
+  "keyword": "Sığınak",
+  "story": "**Civar** mahalledeki ev komşusuna **sığınak** oldu; kapısı hep açık kaldı."
+ },
+ {
+  "meaning": "Gizli kaldı / saklandı",
+  "keyword": "Sır",
+  "story": "Sürpriz partiyi **sır** gibi **sakladılar**: doğum günü sesi kimsenin bilmediği gibi patladı."
+ },
+ {
+  "meaning": "Anladı / idrak etti",
+  "keyword": "Derin",
+  "story": "Hocanın sözü **derin**di; genç sesi **anladı**, kalbinde bir kapı açıldı."
+ },
+ {
+  "meaning": "Şaştı / yol değiştirdi",
+  "keyword": "Ziya",
+  "story": "**Ziya** derler bir adama; birden ışığı görüp **şaştı**, yolunu değiştirdi."
+ },
+ {
+  "meaning": "Aşırıya gitti / israf etti",
+  "keyword": "Sarf",
+  "story": "Alışverişte kontrolsüz **sarf** etti: sepeti doldurup **israf etti**, hesabı görünce durdu."
+ },
+ {
+  "meaning": "Gece yürüyüşü yaptı",
+  "keyword": "Seyir",
+  "story": "Gemiler gece **seyir**e çıktı: ordu **gece yürüyüşü**yle kaleye vardı."
+ },
+ {
+  "meaning": "Teslim etti / selam verdi",
+  "keyword": "Selam",
+  "story": "Görevli mektubu **teslim etti** ve elini göğsüne koyup **selam verdi**."
+ },
+ {
+  "meaning": "Bağladı / sımsıkı yaptı",
+  "keyword": "İddia",
+  "story": "Kayışları **sımsıkı** **bağladı**; '**iddia** ediyorum, bu motor şimdi çalışır' dedi."
+ },
+ {
+  "meaning": "Yüz çevirdi / aldırmadı",
+  "keyword": "Sefahat",
+  "story": "**Sefahat** eline teklif getirdi; o yüzünü çevirip **aldırmadı**."
+ },
+ {
+  "meaning": "Sonunu getirdi / cezalandırdı",
+  "keyword": "Akıbet",
+  "story": "Kötülüğün **akıbeti** ağır olur: doğru ve yanlış arasındaki duruşunu **sonunu getirdi**."
+ },
+ {
+  "meaning": "Kızdı / öfkelendi",
+  "keyword": "Gazap",
+  "story": "Yalan duyunca **gazap** bastı: **kızdı** ama sözünü kırmadı."
+ },
+ {
+  "meaning": "Patlatıldı / yarıldı",
+  "keyword": "Fıçır",
+  "story": "Kayalar arasından su **fıçır** fıçır **fışkırdı**: kanyon yarıldı, şelale aktı."
+ },
+ {
+  "meaning": "Kaçtı / kaçınarak çekildi",
+  "keyword": "Fırr",
+  "story": "Hırçın arıya **fırr** deyip uzaklaştı: hem **kaçtı** hem gülüyordu."
+ }
+]

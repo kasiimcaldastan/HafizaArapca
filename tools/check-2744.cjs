@@ -1,0 +1,5 @@
+const { verses } = require('./verse-finder.cjs')
+const v = verses.find(x => x.surah === 27 && x.ayah === 44)
+console.log('27:44 full:', v.text.slice(0, 140))
+const m2 = verses.filter(x => /م\S{0,2}ر\S{0,2}تْ/.test(x.text.replace(/[^؀-ۿ ]/g, '')) && x.text.includes('مَرَّ'))
+console.log('مَرَّ raw hits:', verses.filter(x => x.text.includes('مَرَّ')).slice(0, 4).map(x => x.surah + ':' + x.ayah + ' ' + x.text.slice(0, 50)).join('\n'))
