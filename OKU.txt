@@ -10,7 +10,7 @@ Tamamen yerel calisir, internet gerekmez.
 
 PowerShell veya CMD acip:
 
-    cd C:\Users\glb90018569\Desktop\Hafiza_Arapca\app
+    cd C:\[DosyaYolu]\Hafiza_Arapca\app
     npm install          (ilk kez ya da node_modules silinmisse; su an kurulu, gerek yok)
     npm run dev
 
@@ -24,7 +24,7 @@ Durdurmak icin terminalde Ctrl+C.
 2) URETIM MODU (dagitima hazir hali)
 ------------------------------------
 
-    cd C:\Users\glb90018569\Desktop\Hafiza_Arapca\app
+    cd C:\[DosyaYolu]\Hafiza_Arapca\app
     npm run build        (dist/ klasorune derler)
     npm run preview      (derlenen halini http://localhost:4173 adresinde sunar)
 
